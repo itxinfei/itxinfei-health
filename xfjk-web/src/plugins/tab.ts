@@ -44,7 +44,7 @@ export default {
   closeOpenPage(obj: RouteLocationRaw): void {
     useTagsViewStore().delView(router.currentRoute.value);
     if (obj !== undefined) {
-      router.push(obj);
+      router.push(obj as any);
     }
   },
   // 关闭指定tab页签

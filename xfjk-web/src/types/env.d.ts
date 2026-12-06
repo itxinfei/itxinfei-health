@@ -4,6 +4,9 @@ declare module '*.vue' {
   export default Component;
 }
 
+// svg 图标注册虚拟模块
+declare module 'virtual:svg-icons-register';
+
 // 环境变量
 interface ImportMetaEnv {
   VITE_APP_TITLE: string;
