@@ -9,7 +9,7 @@
 | Gitee 仓库 | <https://gitee.com/itxinfei/xfjk> |
 | 版本发布 | <https://gitee.com/itxinfei/xfjk/releases>（v3.0.0 含部署工具包附件） |
 | 项目官网 | <https://itxinfei.github.io/xfjk/> |
-| GitHub 镜像 | <https://github.com/itxinfei/xfjk> |
+| GitHub 镜像 | <https://github.com/itxinfei/itxinfei-health> |
 
 ## Wiki
 

@@ -17,7 +17,7 @@
   <img src="https://img.shields.io/badge/%E4%B8%9A%E5%8A%A1-%E4%BD%93%E6%A3%80%E9%A2%84%E7%BA%A6%20%7C%20%E5%81%A5%E5%BA%B7%E8%AF%84%E4%BC%B0-important.svg" alt="business">
   <img src="https://img.shields.io/badge/license-Apache--2.0-blue.svg" alt="license">
   <a href="https://gitee.com/itxinfei/xfjk/releases"><img src="https://img.shields.io/badge/release-v3.0.0-6DB33F.svg" alt="release"></a>
-  <a href="https://github.com/itxinfei/xfjk"><img src="https://img.shields.io/badge/GitHub-mirror-181717.svg?logo=github" alt="github"></a>
+  <a href="https://github.com/itxinfei/itxinfei-health"><img src="https://img.shields.io/badge/GitHub-mirror-181717.svg?logo=github" alt="github"></a>
   <a href="https://itxinfei.github.io/xfjk/"><img src="https://img.shields.io/badge/%E9%A1%B9%E7%9B%AE%E5%AE%98%E7%BD%91-GitHub%20Pages-E1642B.svg" alt="site"></a>
 </p>
 
@@ -175,7 +175,7 @@ Apache-2.0，见 [LICENSE](LICENSE)。
 
 - 仓库：<https://gitee.com/itxinfei/xfjk>
 - 项目官网（GitHub Pages）：<https://itxinfei.github.io/xfjk/>
-- GitHub 镜像：<https://github.com/itxinfei/xfjk>
+- GitHub 镜像：<https://github.com/itxinfei/itxinfei-health>
 
 ## 联系
 
