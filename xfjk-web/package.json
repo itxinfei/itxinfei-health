@@ -1,6 +1,6 @@
 {
   "$schema": "https://json.schemastore.org/package",
-  "name": "xfjk-web",
+  "name": "itxinfei-health-web",
   "version": "2.17.0",
   "description": "心飞健康体检管理系统后台",
   "author": "LionLi",
