@@ -12,11 +12,11 @@
     </parent>
 
     <groupId>com.itxinfei</groupId>
-    <artifactId>xfjk-vue-plus</artifactId>
+    <artifactId>itxinfei-health-vue-plus</artifactId>
     <version>${revision}</version>
 
     <name>心飞健康管理系统（底座 RuoYi-Vue-Plus 5.6.2，已升级 Spring Boot 4.0.10 / JDK 25）</name>
-    <url>https://gitee.com/itxinfei/xfjk</url>
+    <url>https://gitee.com/itxinfei/health</url>
     <description>心飞健康 · 完整健康管理平台后端，底座 RuoYi-Vue-Plus 5.6.2，本项目已升级 Spring Boot 4.0.10 / JDK 25（决策记录见 docs/requirements/17 决策 20/48，版本基线见 docs/技术选型与版本基线.md）</description>
 
     <properties>
@@ -115,122 +115,122 @@
             </dependency>
 
             <!-- common 模块版本在本 POM 直接管理。
-                 原来 import 自己的 xfjk-common-bom 会在解析根 POM 阶段要求该 BOM 已安装，
+                 原来 import 自己的 itxinfei-health-common-bom 会在解析根 POM 阶段要求该 BOM 已安装，
                  而它属于同一 reactor、此时尚未构建，导致 clone 后首次 mvn 直接失败（鸡生蛋）。
-                 这里内联，模块间版本统一用 ${revision}；xfjk-common-bom 仍保留作为对外导出入口。 -->
+                 这里内联，模块间版本统一用 ${revision}；itxinfei-health-common-bom 仍保留作为对外导出入口。 -->
             <dependency>
                 <groupId>com.itxinfei</groupId>
-                <artifactId>xfjk-common-core</artifactId>
+                <artifactId>itxinfei-health-common-core</artifactId>
                 <version>${revision}</version>
             </dependency>
             <dependency>
                 <groupId>com.itxinfei</groupId>
-                <artifactId>xfjk-common-doc</artifactId>
+                <artifactId>itxinfei-health-common-doc</artifactId>
                 <version>${revision}</version>
             </dependency>
             <dependency>
                 <groupId>com.itxinfei</groupId>
-                <artifactId>xfjk-common-excel</artifactId>
+                <artifactId>itxinfei-health-common-excel</artifactId>
                 <version>${revision}</version>
             </dependency>
             <dependency>
                 <groupId>com.itxinfei</groupId>
-                <artifactId>xfjk-common-idempotent</artifactId>
+                <artifactId>itxinfei-health-common-idempotent</artifactId>
                 <version>${revision}</version>
             </dependency>
             <dependency>
                 <groupId>com.itxinfei</groupId>
-                <artifactId>xfjk-common-job</artifactId>
+                <artifactId>itxinfei-health-common-job</artifactId>
                 <version>${revision}</version>
             </dependency>
             <dependency>
                 <groupId>com.itxinfei</groupId>
-                <artifactId>xfjk-common-log</artifactId>
+                <artifactId>itxinfei-health-common-log</artifactId>
                 <version>${revision}</version>
             </dependency>
             <dependency>
                 <groupId>com.itxinfei</groupId>
-                <artifactId>xfjk-common-mail</artifactId>
+                <artifactId>itxinfei-health-common-mail</artifactId>
                 <version>${revision}</version>
             </dependency>
             <dependency>
                 <groupId>com.itxinfei</groupId>
-                <artifactId>xfjk-common-mybatis</artifactId>
+                <artifactId>itxinfei-health-common-mybatis</artifactId>
                 <version>${revision}</version>
             </dependency>
             <dependency>
                 <groupId>com.itxinfei</groupId>
-                <artifactId>xfjk-common-oss</artifactId>
+                <artifactId>itxinfei-health-common-oss</artifactId>
                 <version>${revision}</version>
             </dependency>
             <dependency>
                 <groupId>com.itxinfei</groupId>
-                <artifactId>xfjk-common-ratelimiter</artifactId>
+                <artifactId>itxinfei-health-common-ratelimiter</artifactId>
                 <version>${revision}</version>
             </dependency>
             <dependency>
                 <groupId>com.itxinfei</groupId>
-                <artifactId>xfjk-common-redis</artifactId>
+                <artifactId>itxinfei-health-common-redis</artifactId>
                 <version>${revision}</version>
             </dependency>
             <dependency>
                 <groupId>com.itxinfei</groupId>
-                <artifactId>xfjk-common-satoken</artifactId>
+                <artifactId>itxinfei-health-common-satoken</artifactId>
                 <version>${revision}</version>
             </dependency>
             <dependency>
                 <groupId>com.itxinfei</groupId>
-                <artifactId>xfjk-common-security</artifactId>
+                <artifactId>itxinfei-health-common-security</artifactId>
                 <version>${revision}</version>
             </dependency>
             <dependency>
                 <groupId>com.itxinfei</groupId>
-                <artifactId>xfjk-common-sms</artifactId>
+                <artifactId>itxinfei-health-common-sms</artifactId>
                 <version>${revision}</version>
             </dependency>
             <dependency>
                 <groupId>com.itxinfei</groupId>
-                <artifactId>xfjk-common-social</artifactId>
+                <artifactId>itxinfei-health-common-social</artifactId>
                 <version>${revision}</version>
             </dependency>
             <dependency>
                 <groupId>com.itxinfei</groupId>
-                <artifactId>xfjk-common-web</artifactId>
+                <artifactId>itxinfei-health-common-web</artifactId>
                 <version>${revision}</version>
             </dependency>
             <dependency>
                 <groupId>com.itxinfei</groupId>
-                <artifactId>xfjk-common-translation</artifactId>
+                <artifactId>itxinfei-health-common-translation</artifactId>
                 <version>${revision}</version>
             </dependency>
             <dependency>
                 <groupId>com.itxinfei</groupId>
-                <artifactId>xfjk-common-sensitive</artifactId>
+                <artifactId>itxinfei-health-common-sensitive</artifactId>
                 <version>${revision}</version>
             </dependency>
             <dependency>
                 <groupId>com.itxinfei</groupId>
-                <artifactId>xfjk-common-json</artifactId>
+                <artifactId>itxinfei-health-common-json</artifactId>
                 <version>${revision}</version>
             </dependency>
             <dependency>
                 <groupId>com.itxinfei</groupId>
-                <artifactId>xfjk-common-encrypt</artifactId>
+                <artifactId>itxinfei-health-common-encrypt</artifactId>
                 <version>${revision}</version>
             </dependency>
             <dependency>
                 <groupId>com.itxinfei</groupId>
-                <artifactId>xfjk-common-tenant</artifactId>
+                <artifactId>itxinfei-health-common-tenant</artifactId>
                 <version>${revision}</version>
             </dependency>
             <dependency>
                 <groupId>com.itxinfei</groupId>
-                <artifactId>xfjk-common-websocket</artifactId>
+                <artifactId>itxinfei-health-common-websocket</artifactId>
                 <version>${revision}</version>
             </dependency>
             <dependency>
                 <groupId>com.itxinfei</groupId>
-                <artifactId>xfjk-common-sse</artifactId>
+                <artifactId>itxinfei-health-common-sse</artifactId>
                 <version>${revision}</version>
             </dependency>
 
@@ -429,31 +429,31 @@
 
             <dependency>
                 <groupId>com.itxinfei</groupId>
-                <artifactId>xfjk-health-appointment</artifactId>
+                <artifactId>itxinfei-health-health-appointment</artifactId>
                 <version>${revision}</version>
             </dependency>
 
             <dependency>
                 <groupId>com.itxinfei</groupId>
-                <artifactId>xfjk-health-assessment</artifactId>
+                <artifactId>itxinfei-health-health-assessment</artifactId>
                 <version>${revision}</version>
             </dependency>
 
             <dependency>
                 <groupId>com.itxinfei</groupId>
-                <artifactId>xfjk-system</artifactId>
+                <artifactId>itxinfei-health-system</artifactId>
                 <version>${revision}</version>
             </dependency>
 
             <dependency>
                 <groupId>com.itxinfei</groupId>
-                <artifactId>xfjk-job</artifactId>
+                <artifactId>itxinfei-health-job</artifactId>
                 <version>${revision}</version>
             </dependency>
 
             <dependency>
                 <groupId>com.itxinfei</groupId>
-                <artifactId>xfjk-generator</artifactId>
+                <artifactId>itxinfei-health-generator</artifactId>
                 <version>${revision}</version>
             </dependency>
 
@@ -461,10 +461,10 @@
     </dependencyManagement>
 
     <modules>
-        <module>xfjk-admin</module>
-        <module>xfjk-common</module>
-        <module>xfjk-extend</module>
-        <module>xfjk-modules</module>
+        <module>itxinfei-health-admin</module>
+        <module>itxinfei-health-common</module>
+        <module>itxinfei-health-extend</module>
+        <module>itxinfei-health-modules</module>
     </modules>
     <packaging>pom</packaging>
 

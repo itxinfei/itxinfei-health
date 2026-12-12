@@ -47,12 +47,12 @@
 - 替换 Swagger 联系人与代码生成器默认作者为心飞
 - 许可协议由 MIT 统一为 Apache-2.0 并补 NOTICE
 - 移除 Vue DevTools 开发浮窗插件
-- 移除 xfjk-demo 演示模块与若依前端残留（17 §1.13）
+- 移除 itxinfei-health-demo 演示模块与若依前端残留（17 §1.13）
 - dev 代理改指 8083（8081 被 reggie 占用导致全站 401）
 - 首页改自有品牌页并删除若依演示/租户功能（17 §1.7）
 - plus-ui 骨架裁剪工作流残留模块并清空登录页硬编码凭据
-- xfjk-web 原地替换为 plus-ui v5.6.2-v2.6.2 骨架并完成 env 对齐
-- 删除 xfjk-web 静态页（决策 47 原地替换第一步，历史可取回）
+- itxinfei-health-web 原地替换为 plus-ui v5.6.2-v2.6.2 骨架并完成 env 对齐
+- 删除 itxinfei-health-web 静态页（决策 47 原地替换第一步，历史可取回）
 - 取消跟踪 legacy 旧工程、.run 与 scripts 本地脚本
 - .gitignore 排除 legacy、.run、scripts 与本地工具目录
 

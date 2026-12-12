@@ -1,0 +1,13 @@
+package com.itxinfei.health.health.appointment.mapper;
+
+import com.itxinfei.health.common.mybatis.core.mapper.BaseMapperPlus;
+import com.itxinfei.health.health.appointment.domain.HealthReportItem;
+
+/**
+ * HealthReportItem 数据层
+ *
+ * @author xinfei
+ */
+public interface HealthReportItemMapper extends BaseMapperPlus<HealthReportItem, HealthReportItem> {
+
+}

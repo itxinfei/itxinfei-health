@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <parent>
+        <artifactId>itxinfei-health-vue-plus</artifactId>
+        <groupId>com.itxinfei</groupId>
+        <version>${revision}</version>
+    </parent>
+    <modelVersion>4.0.0</modelVersion>
+
+    <modules>
+        <module>itxinfei-health-common-bom</module>
+        <module>itxinfei-health-common-social</module>
+        <module>itxinfei-health-common-core</module>
+        <module>itxinfei-health-common-doc</module>
+        <module>itxinfei-health-common-excel</module>
+        <module>itxinfei-health-common-idempotent</module>
+        <module>itxinfei-health-common-job</module>
+        <module>itxinfei-health-common-log</module>
+        <module>itxinfei-health-common-mail</module>
+        <module>itxinfei-health-common-mybatis</module>
+        <module>itxinfei-health-common-oss</module>
+        <module>itxinfei-health-common-ratelimiter</module>
+        <module>itxinfei-health-common-redis</module>
+        <module>itxinfei-health-common-satoken</module>
+        <module>itxinfei-health-common-security</module>
+        <module>itxinfei-health-common-sms</module>
+        <module>itxinfei-health-common-web</module>
+        <module>itxinfei-health-common-translation</module>
+        <module>itxinfei-health-common-sensitive</module>
+        <module>itxinfei-health-common-json</module>
+        <module>itxinfei-health-common-encrypt</module>
+        <module>itxinfei-health-common-tenant</module>
+        <module>itxinfei-health-common-websocket</module>
+        <module>itxinfei-health-common-sse</module>
+    </modules>
+
+    <artifactId>itxinfei-health-common</artifactId>
+    <packaging>pom</packaging>
+
+    <description>
+        common 通用模块
+    </description>
+
+</project>

@@ -10,40 +10,40 @@ jobs:
     steps:
       - name: 拉取代码
         run: |
-          git clone --depth 1 ${{ gitea.server_url }}/${{ gitea.repository }}.git /workspace/xfjk
-          cd /workspace/xfjk && git checkout ${{ gitea.sha }}
+          git clone --depth 1 ${{ gitea.server_url }}/${{ gitea.repository }}.git /workspace/itxinfei-health
+          cd /workspace/itxinfei-health && git checkout ${{ gitea.sha }}
 
       - name: 构建 Docker 镜像
-        run: cd /workspace/xfjk && docker build -t xinfei/xfjk-admin:latest .
+        run: cd /workspace/itxinfei-health && docker build -t xinfei/itxinfei-health-admin:latest .
 
       - name: 部署容器
         run: |
-          docker network create xfjk-net 2>/dev/null || true
-          docker rm -f xfjk-admin 2>/dev/null || true
-          docker run -d --name xfjk-admin --restart always \
-            --network xfjk-net \
+          docker network create itxinfei-health-net 2>/dev/null || true
+          docker rm -f itxinfei-health-admin 2>/dev/null || true
+          docker run -d --name itxinfei-health-admin --restart always \
+            --network itxinfei-health-net \
             -p 8180:8080 \
             -e TZ=Asia/Shanghai \
-            -e SPRING_DATASOURCE_DYNAMIC_DATASOURCE_MASTER_URL="jdbc:mysql://192.168.20.88:3306/xfjk?useUnicode=true&characterEncoding=utf8&serverTimezone=Asia/Shanghai&allowPublicKeyRetrieval=true" \
-            -e SPRING_DATASOURCE_DYNAMIC_DATASOURCE_MASTER_USERNAME=xfjk \
+            -e SPRING_DATASOURCE_DYNAMIC_DATASOURCE_MASTER_URL="jdbc:mysql://192.168.20.88:3306/itxinfei-health?useUnicode=true&characterEncoding=utf8&serverTimezone=Asia/Shanghai&allowPublicKeyRetrieval=true" \
+            -e SPRING_DATASOURCE_DYNAMIC_DATASOURCE_MASTER_USERNAME=itxinfei-health \
             -e SPRING_DATASOURCE_DYNAMIC_DATASOURCE_MASTER_PASSWORD=123456 \
             -e SPRING_DATA_REDIS_HOST=192.168.20.88 \
             -e SPRING_DATA_REDIS_PORT=6379 \
             -e SPRING_DATA_REDIS_PASSWORD=123456 \
             -e SNAIL_JOB_ENABLED=false \
             -e SPRING_BOOT_ADMIN_CLIENT_ENABLED=false \
-            xinfei/xfjk-admin:latest
+            xinfei/itxinfei-health-admin:latest
 
       - name: 健康检查
-        run: sleep 30 && docker ps --filter name=xfjk-admin --format '{{.Status}}'
+        run: sleep 30 && docker ps --filter name=itxinfei-health-admin --format '{{.Status}}'
 
       - name: 构建前端镜像
-        run: cd /workspace/xfjk && docker build -f Dockerfile.web -t xinfei/xfjk-web:latest .
+        run: cd /workspace/itxinfei-health && docker build -f Dockerfile.web -t xinfei/itxinfei-health-web:latest .
 
       - name: 部署前端容器
         run: |
-          docker rm -f xfjk-web 2>/dev/null || true
-          docker run -d --name xfjk-web --restart always \
-            --network xfjk-net \
+          docker rm -f itxinfei-health-web 2>/dev/null || true
+          docker run -d --name itxinfei-health-web --restart always \
+            --network itxinfei-health-net \
             -p 8181:80 \
-            xinfei/xfjk-web:latest
+            xinfei/itxinfei-health-web:latest

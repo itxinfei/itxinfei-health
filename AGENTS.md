@@ -1,6 +1,6 @@
-# AGENTS.md — xfjk 协作约定（AI / 人 通用）
+# AGENTS.md — itxinfei-health 协作约定（AI / 人 通用）
 
-本仓库是「心飞健康」（xfjk），底座 RuoYi-Vue-Plus 5.6.2。任何 agent 接手前先读这两份，再动手：
+本仓库是「心飞健康」（itxinfei-health），底座 RuoYi-Vue-Plus 5.6.2。任何 agent 接手前先读这两份，再动手：
 
 1. **`docs/技术选型与版本基线.md`** —— 版本基线，**锁死**。改 `pom.xml` / `package.json` / `docker-compose*.yml` 的版本前必读。
 2. **`docs/requirements/README.md`** —— 需求与开发规范总纲索引；实现进度只看 `docs/requirements/STATUS.md`。
@@ -14,7 +14,7 @@
 
 ## 代码与门禁
 
-- 包路径：`com.itxinfei.xfjk.health.<module>`；跨模块只经 `service` 接口。
+- 包路径：`com.itxinfei.health.health.<module>`；跨模块只经 `service` 接口。
 - 日期用 `java.time`，禁止 `java.util.Date`（Entity 映射除外）。
 - 提交前跑门禁：`powershell -ExecutionPolicy Bypass -File scripts\check-deny.ps1`，要求 **ERROR 0**。
 - 新测试类须加 `@Tag("dev")`，跑测试用 `-DskipTests=false`（根 pom 默认 `skipTests=true`）。
@@ -22,7 +22,7 @@
 ## 工装
 
 - JDK：`D:\Program Files\Java\jdk-25.0.5.1`；Maven：`D:\devops\apache-maven-3.9.16\bin\mvn.cmd`。
-- 后端 dev：`xfjk-admin` 8083（8081 常被占）；前端 dev：`xfjk-web` 8080（`/dev-api` → 8083）。
+- 后端 dev：`itxinfei-health-admin` 8083（8081 常被占）；前端 dev：`itxinfei-health-web` 8080（`/dev-api` → 8083）。
 - 跑含中文的 SQL 必须显式 `--default-character-set=utf8mb4`，否则菜单名会双重编码乱码。
 
 ## 提交

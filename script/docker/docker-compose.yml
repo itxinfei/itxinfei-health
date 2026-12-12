@@ -98,9 +98,9 @@ services:
     privileged: true
     network_mode: "host"
 
-  xfjk-server1:
-    image: xinfei/xfjk-server:5.6.2
-    container_name: xfjk-server1
+  itxinfei-health-server1:
+    image: xinfei/itxinfei-health-server:5.6.2
+    container_name: itxinfei-health-server1
     environment:
       # 时区上海
       TZ: Asia/Shanghai
@@ -114,9 +114,9 @@ services:
     privileged: true
     network_mode: "host"
 
-  xfjk-server2:
-    image: xinfei/xfjk-server:5.6.2
-    container_name: xfjk-server2
+  itxinfei-health-server2:
+    image: xinfei/itxinfei-health-server:5.6.2
+    container_name: itxinfei-health-server2
     environment:
       # 时区上海
       TZ: Asia/Shanghai
@@ -130,9 +130,9 @@ services:
     privileged: true
     network_mode: "host"
 
-  xfjk-monitor-admin:
-    image: xinfei/xfjk-monitor-admin:5.6.2
-    container_name: xfjk-monitor-admin
+  itxinfei-health-monitor-admin:
+    image: xinfei/itxinfei-health-monitor-admin:5.6.2
+    container_name: itxinfei-health-monitor-admin
     environment:
       # 时区上海
       TZ: Asia/Shanghai
@@ -142,9 +142,9 @@ services:
     privileged: true
     network_mode: "host"
 
-  xfjk-snailjob-server:
-    image: xinfei/xfjk-snailjob-server:5.6.2
-    container_name: xfjk-snailjob-server
+  itxinfei-health-snailjob-server:
+    image: xinfei/itxinfei-health-snailjob-server:5.6.2
+    container_name: itxinfei-health-snailjob-server
     environment:
       # 时区上海
       TZ: Asia/Shanghai

@@ -12,10 +12,10 @@
 
 ## 线上入口
 
-- 仓库：<https://gitee.com/itxinfei/xfjk>
-- 版本发布：<https://gitee.com/itxinfei/xfjk/releases>（v3.0.0 含部署工具包附件）
-- 项目官网：<https://itxinfei.github.io/xfjk/>
-- 仓库规范（版本基线 / 门禁 / 约定）：[AGENTS.md](https://gitee.com/itxinfei/xfjk/blob/master/AGENTS.md)
+- 仓库：<https://gitee.com/itxinfei/health>
+- 版本发布：<https://gitee.com/itxinfei/health/releases>（v3.0.0 含部署工具包附件）
+- 项目官网：<https://itxinfei.github.io/itxinfei-health/>
+- 仓库规范（版本基线 / 门禁 / 约定）：[AGENTS.md](https://gitee.com/itxinfei/health/blob/master/AGENTS.md)
 
 ## 相关仓库
 

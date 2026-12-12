@@ -1,10 +1,10 @@
-# xfjk · Xinfei Health
+# itxinfei-health · Xinfei Health
 
 [简体中文](README.md) · **English**
 
 <p>
-  <a href="https://gitee.com/itxinfei/xfjk/stargazers"><img src="https://gitee.com/itxinfei/xfjk/badge/star.svg?theme=gvp" alt="star"></a>
-  <a href="https://gitee.com/itxinfei/xfjk/members"><img src="https://gitee.com/itxinfei/xfjk/badge/fork.svg?theme=gvp" alt="fork"></a>
+  <a href="https://gitee.com/itxinfei/health/stargazers"><img src="https://gitee.com/itxinfei/health/badge/star.svg?theme=gvp" alt="star"></a>
+  <a href="https://gitee.com/itxinfei/health/members"><img src="https://gitee.com/itxinfei/health/badge/fork.svg?theme=gvp" alt="fork"></a>
   <img src="https://img.shields.io/badge/license-Apache--2.0-blue" alt="License">
   <img src="https://img.shields.io/badge/business-medical%20exam-important" alt="Business">
   <br>
@@ -42,16 +42,16 @@ Both lines share one database: a single checkup yields both a report and assessm
 ## 2. Modules
 
 ```
-xfjk-admin       admin entry point and web layer
-xfjk-app         mobile API layer (end users)
-xfjk-web         web layer wrapper
-xfjk-common      shared utilities
-xfjk-extend      extensions
-xfjk-modules
-├── xfjk-health-appointment    appointments (14 controllers)
-├── xfjk-health-assessment     assessments (8 controllers)
-├── xfjk-system                system management
-└── xfjk-job                   scheduled jobs
+itxinfei-health-admin       admin entry point and web layer
+itxinfei-health-app         mobile API layer (end users)
+itxinfei-health-web         web layer wrapper
+itxinfei-health-common      shared utilities
+itxinfei-health-extend      extensions
+itxinfei-health-modules
+├── itxinfei-health-health-appointment    appointments (14 controllers)
+├── itxinfei-health-health-assessment     assessments (8 controllers)
+├── itxinfei-health-system                system management
+└── itxinfei-health-job                   scheduled jobs
 ```
 
 Admin and mobile run on separate API layers because their permission models and data shapes differ: the back office sees and edits everything, end users see only their own records and can only submit.
