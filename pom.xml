@@ -21,7 +21,6 @@
 
     <properties>
         <revision>5.6.2</revision>
-        <spring-boot.version>4.0.10</spring-boot.version>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
         <java.version>25</java.version>
@@ -491,7 +490,6 @@
                         <path>
                             <groupId>org.springframework.boot</groupId>
                             <artifactId>spring-boot-configuration-processor</artifactId>
-                            <version>${spring-boot.version}</version>
                         </path>
                         <path>
                             <groupId>io.github.linpeilie</groupId>
