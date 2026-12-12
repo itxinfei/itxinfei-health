@@ -28,9 +28,9 @@
 </p>
 
 <p align="center">
-  <b>Cloudflare</b> <a href="https://itxinfei-xfjk.pages.dev/itxinfei-health/"><b>🌐 官网</b></a> ·
-  <a href="https://itxinfei-xfjk.pages.dev/itxinfei-health/demo/admin/"><b>🖥 后台演示</b></a> ·
-  <a href="https://itxinfei-xfjk.pages.dev/itxinfei-health/demo/app/"><b>📱 用户端</b></a>
+  <b>Cloudflare</b> <a href="https://itxinfei-health.pages.dev/itxinfei-health/"><b>🌐 官网</b></a> ·
+  <a href="https://itxinfei-health.pages.dev/itxinfei-health/demo/admin/"><b>🖥 后台演示</b></a> ·
+  <a href="https://itxinfei-health.pages.dev/itxinfei-health/demo/app/"><b>📱 用户端</b></a>
 </p>
 
 <p align="center">
