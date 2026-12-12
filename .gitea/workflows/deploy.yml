@@ -24,7 +24,7 @@ jobs:
             --network itxinfei-health-net \
             -p 8180:8080 \
             -e TZ=Asia/Shanghai \
-            -e SPRING_DATASOURCE_DYNAMIC_DATASOURCE_MASTER_URL="jdbc:mysql://192.168.20.88:3306/itxinfei-health?useUnicode=true&characterEncoding=utf8&serverTimezone=Asia/Shanghai&allowPublicKeyRetrieval=true" \
+            -e SPRING_DATASOURCE_DYNAMIC_DATASOURCE_MASTER_URL="192.168.20.88:3306itxinfei_health?useUnicode=true&characterEncoding=utf8&serverTimezone=Asia/Shanghai&allowPublicKeyRetrieval=true" \
             -e SPRING_DATASOURCE_DYNAMIC_DATASOURCE_MASTER_USERNAME=itxinfei-health \
             -e SPRING_DATASOURCE_DYNAMIC_DATASOURCE_MASTER_PASSWORD=123456 \
             -e SPRING_DATA_REDIS_HOST=192.168.20.88 \
