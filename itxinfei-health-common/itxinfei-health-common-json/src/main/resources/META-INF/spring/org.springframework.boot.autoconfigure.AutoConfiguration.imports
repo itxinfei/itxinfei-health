@@ -1,2 +1,2 @@
-com.itxinfei.xfjk.common.json.config.JacksonConfig
-com.itxinfei.xfjk.common.json.config.JsonEnhancementConfig
+com.itxinfei.health.common.json.config.JacksonConfig
+com.itxinfei.health.common.json.config.JsonEnhancementConfig

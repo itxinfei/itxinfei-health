@@ -1,6 +1,6 @@
-com.itxinfei.xfjk.common.translation.config.TranslationConfig
-com.itxinfei.xfjk.common.translation.core.impl.DeptNameTranslationImpl
-com.itxinfei.xfjk.common.translation.core.impl.DictTypeTranslationImpl
-com.itxinfei.xfjk.common.translation.core.impl.OssUrlTranslationImpl
-com.itxinfei.xfjk.common.translation.core.impl.UserNameTranslationImpl
-com.itxinfei.xfjk.common.translation.core.impl.NicknameTranslationImpl
+com.itxinfei.health.common.translation.config.TranslationConfig
+com.itxinfei.health.common.translation.core.impl.DeptNameTranslationImpl
+com.itxinfei.health.common.translation.core.impl.DictTypeTranslationImpl
+com.itxinfei.health.common.translation.core.impl.OssUrlTranslationImpl
+com.itxinfei.health.common.translation.core.impl.UserNameTranslationImpl
+com.itxinfei.health.common.translation.core.impl.NicknameTranslationImpl

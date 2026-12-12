@@ -1,4 +1,4 @@
-com.itxinfei.xfjk.common.core.config.ApplicationConfig
-com.itxinfei.xfjk.common.core.config.ThreadPoolConfig
-com.itxinfei.xfjk.common.core.config.ValidatorConfig
-com.itxinfei.xfjk.common.core.utils.SpringUtils
+com.itxinfei.health.common.core.config.ApplicationConfig
+com.itxinfei.health.common.core.config.ThreadPoolConfig
+com.itxinfei.health.common.core.config.ValidatorConfig
+com.itxinfei.health.common.core.utils.SpringUtils

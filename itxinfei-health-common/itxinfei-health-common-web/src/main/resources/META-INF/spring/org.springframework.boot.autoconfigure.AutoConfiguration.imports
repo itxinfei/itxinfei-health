@@ -1,4 +1,4 @@
-com.itxinfei.xfjk.common.web.config.CaptchaConfig
-com.itxinfei.xfjk.common.web.config.FilterConfig
-com.itxinfei.xfjk.common.web.config.I18nConfig
-com.itxinfei.xfjk.common.web.config.ResourcesConfig
+com.itxinfei.health.common.web.config.CaptchaConfig
+com.itxinfei.health.common.web.config.FilterConfig
+com.itxinfei.health.common.web.config.I18nConfig
+com.itxinfei.health.common.web.config.ResourcesConfig

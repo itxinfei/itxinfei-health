@@ -1,2 +1,2 @@
-com.itxinfei.xfjk.common.security.handler.AllUrlHandler
-com.itxinfei.xfjk.common.security.config.SecurityConfig
+com.itxinfei.health.common.security.handler.AllUrlHandler
+com.itxinfei.health.common.security.config.SecurityConfig
