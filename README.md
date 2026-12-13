@@ -7,8 +7,8 @@
 <h4 align="center">体检中心的业务后台 —— 从检查项维护到危急值提醒，一条链路走通</h4>
 
 <p align="center">
-  <a href="https://gitee.com/itxinfei/health/stargazers"><img src="https://gitee.com/itxinfei/health/badge/star.svg?theme=gvp" alt="star"></a>
-  <a href="https://gitee.com/itxinfei/health/members"><img src="https://gitee.com/itxinfei/health/badge/fork.svg?theme=gvp" alt="fork"></a>
+  <a href="https://gitee.com/itxinfei/itxinfei-health/stargazers"><img src="https://gitee.com/itxinfei/itxinfei-health/badge/star.svg?theme=gvp" alt="star"></a>
+  <a href="https://gitee.com/itxinfei/itxinfei-health/members"><img src="https://gitee.com/itxinfei/itxinfei-health/badge/fork.svg?theme=gvp" alt="fork"></a>
   <img src="https://img.shields.io/badge/JDK-25-orange.svg" alt="jdk">
   <img src="https://img.shields.io/badge/Spring%20Boot-4.0.10-6DB33F.svg?logo=springboot&logoColor=white" alt="spring">
   <img src="https://img.shields.io/badge/MyBatis--Plus-3.5.18.1-2176AE.svg" alt="mp">
@@ -16,19 +16,19 @@
   <img src="https://img.shields.io/badge/Redis-8.10.3-DC382D.svg?logo=redis&logoColor=white" alt="redis">
   <img src="https://img.shields.io/badge/%E4%B8%9A%E5%8A%A1-%E4%BD%93%E6%A3%80%E9%A2%84%E7%BA%A6%20%7C%20%E5%81%A5%E5%BA%B7%E8%AF%84%E4%BC%B0-important.svg" alt="business">
   <img src="https://img.shields.io/badge/license-Apache--2.0-blue.svg" alt="license">
-  <a href="https://gitee.com/itxinfei/health/releases"><img src="https://img.shields.io/badge/release-v3.0.0-6DB33F.svg" alt="release"></a>
+  <a href="https://gitee.com/itxinfei/itxinfei-health/releases"><img src="https://img.shields.io/badge/release-v3.0.0-6DB33F.svg" alt="release"></a>
   <a href="https://github.com/itxinfei/itxinfei-health"><img src="https://img.shields.io/badge/GitHub-mirror-181717.svg?logo=github" alt="github"></a>
   <a href="https://itxinfei.github.io/itxinfei-health/"><img src="https://img.shields.io/badge/%E9%A1%B9%E7%9B%AE%E5%AE%98%E7%BD%91-GitHub%20Pages-E1642B.svg" alt="site"></a>
 </p>
 
 <p align="center">
-  <b>GitHub Pages</b> <a href="https://itxinfei.github.io/itxinfei-health/"><b>🌐 官网</b></a> ·
+  <b>GitHub Pages</b>　<a href="https://itxinfei.github.io/itxinfei-health/"><b>🌐 官网</b></a> ·
   <a href="https://itxinfei.github.io/itxinfei-health/demo/admin/"><b>🖥 后台演示</b></a> ·
   <a href="https://itxinfei.github.io/itxinfei-health/demo/app/"><b>📱 用户端</b></a>
 </p>
 
 <p align="center">
-  <b>Cloudflare</b> <a href="https://itxinfei-health.pages.dev/itxinfei-health/"><b>🌐 官网</b></a> ·
+  <b>Cloudflare</b>　<a href="https://itxinfei-health.pages.dev/itxinfei-health/"><b>🌐 官网</b></a> ·
   <a href="https://itxinfei-health.pages.dev/itxinfei-health/demo/admin/"><b>🖥 后台演示</b></a> ·
   <a href="https://itxinfei-health.pages.dev/itxinfei-health/demo/app/"><b>📱 用户端</b></a>
 </p>
@@ -43,7 +43,7 @@
   <a href="#三模块结构">模块</a> ·
   <a href="#五快速开始">快速开始</a> ·
   <a href="#六常见问题">常见问题</a> ·
-  <a href="https://gitee.com/itxinfei/health/releases">版本发布</a> ·
+  <a href="https://gitee.com/itxinfei/itxinfei-health/releases">版本发布</a> ·
   <a href="https://itxinfei.github.io/itxinfei-health/">项目官网</a> ·
   <a href="docs/wiki/README.md"> Wiki</a>
 </p>
