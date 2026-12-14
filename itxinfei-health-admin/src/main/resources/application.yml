@@ -182,7 +182,7 @@ springdoc:
     contact:
       name: 心飞
       email: itxinfei@gmail.com
-      url: https://gitee.com/itxinfei/health
+      url: https://gitee.com/itxinfei/itxinfei-health
   #这里定义了两个分组，可定义多个，也可以不定义
   group-configs:
     - group: 1.演示模块

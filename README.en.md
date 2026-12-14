@@ -3,8 +3,8 @@
 [简体中文](README.md) · **English**
 
 <p>
-  <a href="https://gitee.com/itxinfei/health/stargazers"><img src="https://gitee.com/itxinfei/health/badge/star.svg?theme=gvp" alt="star"></a>
-  <a href="https://gitee.com/itxinfei/health/members"><img src="https://gitee.com/itxinfei/health/badge/fork.svg?theme=gvp" alt="fork"></a>
+  <a href="https://gitee.com/itxinfei/itxinfei-health/stargazers"><img src="https://gitee.com/itxinfei/itxinfei-health/badge/star.svg?theme=gvp" alt="star"></a>
+  <a href="https://gitee.com/itxinfei/itxinfei-health/members"><img src="https://gitee.com/itxinfei/itxinfei-health/badge/fork.svg?theme=gvp" alt="fork"></a>
   <img src="https://img.shields.io/badge/license-Apache--2.0-blue" alt="License">
   <img src="https://img.shields.io/badge/business-medical%20exam-important" alt="Business">
   <br>

@@ -16,7 +16,7 @@
     <version>${revision}</version>
 
     <name>心飞健康管理系统（底座 RuoYi-Vue-Plus 5.6.2，已升级 Spring Boot 4.0.10 / JDK 25）</name>
-    <url>https://gitee.com/itxinfei/health</url>
+    <url>https://gitee.com/itxinfei/itxinfei-health</url>
     <description>心飞健康 · 完整健康管理平台后端，底座 RuoYi-Vue-Plus 5.6.2，本项目已升级 Spring Boot 4.0.10 / JDK 25（决策记录见 docs/requirements/17 决策 20/48，版本基线见 docs/技术选型与版本基线.md）</description>
 
     <properties>

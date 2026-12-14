@@ -6,8 +6,8 @@
 
 | 入口 | 地址 |
 |---|---|
-| Gitee 仓库 | <https://gitee.com/itxinfei/health> |
-| 版本发布 | <https://gitee.com/itxinfei/health/releases>（v3.0.0 含部署工具包附件） |
+| Gitee 仓库 | <https://gitee.com/itxinfei/itxinfei-health> |
+| 版本发布 | <https://gitee.com/itxinfei/itxinfei-health/releases>（v3.0.0 含部署工具包附件） |
 | 项目官网 | <https://itxinfei.github.io/itxinfei-health/> |
 | GitHub 镜像 | <https://github.com/itxinfei/itxinfei-health> |
 
