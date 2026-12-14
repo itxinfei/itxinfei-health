@@ -173,7 +173,7 @@ Apache-2.0，见 [LICENSE](LICENSE)。
 
 ---
 
-- 仓库：<https://gitee.com/itxinfei/health>
+- 仓库：<https://gitee.com/itxinfei/itxinfei-health>
 - 项目官网（GitHub Pages）：<https://itxinfei.github.io/itxinfei-health/>
 - GitHub 镜像：<https://github.com/itxinfei/itxinfei-health>
 
