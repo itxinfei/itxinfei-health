@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>心飞健康 · 医生端 演示</title>
+<meta name="description" content="心飞健康 医生端 演示环境，数据为本地虚构。">
+<meta name="robots" content="noindex,nofollow">
+<link rel="stylesheet" href="../assets/demo.css">
+<script src="../assets/gate/demo-gate.js" data-demo-project="itxinfei-health" data-demo-title="心飞健康 · 医生端" data-demo-code="itxinfei" data-demo-qrcode="../assets/gate/qrcode.jpg" data-demo-mp-name="心飞为你飞" data-demo-login="login.html"></script>
+</head>
+<body>
+<div id="app"></div>
+<script id="demo-data" type="application/json">{"name":"心飞健康","menu":["今日接诊","患者与随访"],"subtitle":"医生工作台 · 演示","views":[{"kpis":[{"delta":"已约 32","unit":"个","value":"36","label":"今日号源"},{"unit":"人","value":"18","label":"已接诊"},{"unit":"人","value":"5","label":"候诊"},{"delta":"高血压为主","unit":"人","value":"12","label":"待随访","tone":"warn"}],"chart":{"bars":[{"v":32,"l":"周三"},{"v":36,"l":"周四"},{"v":38,"l":"周五"},{"v":18,"l":"周六"},{"v":12,"l":"周日"},{"v":34,"l":"周一"},{"v":18,"l":"今日"}],"note":"单位：人","title":"近 7 日接诊量"},"lines":{"note":"按时间","title":"待处理","items":[{"meta":"158/96 · 建议调整用药","time":"11:20","title":"陈桂芳 · 血压复诊"},{"meta":"空腹 7.8 · 偏高","time":"11:02","title":"王德明 · 血糖复查"},{"meta":"降压药 1 盒","time":"10:40","title":"刘桂英 · 处方待签发"},{"meta":"血脂四项 · 需解读","time":"10:12","title":"赵磊 · 报告已出"},{"meta":"12 位高血压患者本月未随访","time":"09:30","title":"随访提醒"}]},"title":"今日接诊","sub":"张医生 · 内科 · 上午"},{"kpis":[{"unit":"人","value":"286","label":"签约患者"},{"delta":"需干预","unit":"人","value":"8","label":"异常指标","tone":"warn"},{"unit":"次","value":"162","label":"本月随访"}],"table":{"rows":[["陈桂芳","头晕、血压高","158/96","09:12",{"t":"候诊中","tone":"warn"}],["王德明","口渴、多尿","空腹 7.8","09:20",{"t":"候诊中","tone":"warn"}],["刘桂英","续方","128/82","09:26",{"t":"待签发","tone":"warn"}],["孙丽","咳嗽 5 天","体温 36.8","09:34",{"t":"已接诊","tone":"ok"}],["周涛","复查","正常","09:40",{"t":"已接诊","tone":"ok"}],["吴倩","咽痛","正常","09:48",{"t":"已接诊","tone":"ok"}],["郑强","腰疼","—","09:56",{"t":"候诊中","tone":"warn"}],["钱多","体检解读","血脂偏高","10:04",{"t":"已接诊","tone":"ok"}]],"note":"按签到时间","title":"候诊队列","cols":["患者","主诉","指标","签到","状态"]},"title":"患者与随访","sub":"异常指标优先"}],"updated":"数据截至 12-15 12:40","glyph":"DOC","module":"医生工作台","brand":"#E1642B","mode":"admin","project":"itxinfei-health"}</script>
+<script>(function(){if(document.getElementById('demo-data')&&!document.getElementById('demo-app-js')){var s=document.createElement('script');s.id='demo-app-js';s.src="../assets/demo.js";document.body.appendChild(s);}})();</script>
+</body></html>
