@@ -28,9 +28,9 @@
 </p>
 
 <p align="center">
-  <b>Cloudflare</b>　<a href="https://itxinfei-health.pages.dev/itxinfei-health/"><b>🌐 官网</b></a> ·
-  <a href="https://itxinfei-health.pages.dev/itxinfei-health/demo/admin/"><b>🖥 后台演示</b></a> ·
-  <a href="https://itxinfei-health.pages.dev/itxinfei-health/demo/app/"><b>📱 用户端</b></a>
+  <b>Cloudflare</b>　<a href="https://itxinfei-health.pages.dev/"><b>🌐 官网</b></a> ·
+  <a href="https://itxinfei-health.pages.dev/demo/admin/"><b>🖥 后台演示</b></a> ·
+  <a href="https://itxinfei-health.pages.dev/demo/app/"><b>📱 用户端</b></a>
 </p>
 
 <p align="center">
@@ -57,6 +57,15 @@
 底座是 RuoYi-Vue-Plus，但业务层重写过——体检这个行业有自己的规矩：套餐是按检查组拼的，预约要卡每日容量，报告里出现危急值必须立刻推到医生那儿，客户体检完还要给一份能看懂的评估建议。这些东西通用后台给不了，只能在业务层一条一条磨出来。
 
 两条业务线共用一个库：用户一次体检的数据既能出报告，也能进评估，不用在两个系统之间导数据。
+
+## 60 秒看懂：痛点 → 系统怎么解
+
+| 你关心的 | 心飞健康怎么解 |
+| --- | --- |
+| 通用后台套不上体检行业 | 业务层重写：套餐按检查组拼、预约卡每日容量 |
+| 报告出现危急值要马上通知医生 | 危急值实时提醒，不走普通消息排队 |
+| 体检数据要出报告又要做评估 | 两条业务线共用一个库，一次数据两处用，免导数据 |
+| 客户看不懂专业报告 | 体检完生成一份能看懂的健康评估建议 |
 
 ## 二、两条业务线
 
@@ -113,6 +122,14 @@ itxinfei-health/
 
 底座遵循 MIT 协议，文档见 [plus-doc.dromara.org](https://plus-doc.dromara.org)。
 
+## 关键数字
+
+以下数字来自本 README 技术栈表与业务描述，可核对（结构/版本统计，非压测数据）：
+
+- **2** 条业务线（体检报告 / 健康评估），共用 **1** 个库
+- 技术栈：**Spring Boot 4.0.10 / JDK 25 / MySQL 8.4.13 LTS**
+- 底座 **RuoYi-Vue-Plus**（MIT），认证用 **Sa-Token + JWT**
+
 ## 五、快速开始
 
 1. 准备 JDK 25、Maven、MySQL 8.4.13、Redis 8.10.3
@@ -151,6 +168,13 @@ Sa-Token 的会话默认存 Redis，Redis 没起或者配置里的库号不对�
 - **之后**：C 端小程序、危急值实时推送、体检数据看板
 
 时间不承诺，按实际进度推。
+
+## 边界与限制
+
+- 在线演示为 mock 数据；危急值实时提醒、报告生成等能力在演示环境用模拟数据驱动。
+- 未附压测报告与性能数字；上文数字是结构与版本统计，不是性能数据。
+- 业务层基于体检行业规则重写，通用后台不具备的能力需按实际业务需求二次开发。
+- 项目用于学习与二次开发参考，生产部署前需自行完成安全审计。
 
 ## 八、参与贡献
 
