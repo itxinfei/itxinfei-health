@@ -7,7 +7,7 @@
     <!-- 继承根 POM 拿全部依赖管理，不再自己重复声明一份，避免两处版本漂移 -->
     <parent>
         <groupId>com.itxinfei</groupId>
-        <artifactId>itxinfei-health-vue-plus</artifactId>
+        <artifactId>itxinfei-health</artifactId>
         <version>${revision}</version>
         <relativePath>../../pom.xml</relativePath>
     </parent>
