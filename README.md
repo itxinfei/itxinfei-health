@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/brand/banner.png" alt="心飞健康 · XINFEI HEALTH" width="100%">
+  <img src="docs/brand/banner.png" alt="心飞健康 · ITXINFEI HEALTH" width="100%">
 </p>
 
 <h1 align="center">心飞健康 · itxinfei-health</h1>
