@@ -9,7 +9,7 @@ import java.util.Map;
 /**
  * 流程任务监听
  *
- * @author may
+ * @author itxinfei
  */
 @Data
 public class ProcessTaskEvent implements Serializable {

@@ -21,7 +21,7 @@ import java.util.List;
 /**
  * C 端可约日期（13 §4.2：只回 remain>0 且晚于今天的日期，不回名额原值）
  *
- * @author xinfei
+ * @author itxinfei
  */
 @SaIgnore
 @RequiredArgsConstructor

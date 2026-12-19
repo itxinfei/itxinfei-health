@@ -6,7 +6,7 @@ import com.itxinfei.health.health.assessment.domain.Indicator;
 /**
  * 评估指标库 数据层（09 §2.11）
  *
- * @author xinfei
+ * @author itxinfei
  */
 public interface IndicatorMapper extends BaseMapperPlus<Indicator, Indicator> {
 

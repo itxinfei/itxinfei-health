@@ -9,7 +9,7 @@ import com.itxinfei.health.common.translation.core.TranslationInterface;
 /**
  * 用户昵称翻译实现
  *
- * @author may
+ * @author itxinfei
  */
 @AllArgsConstructor
 @TranslationType(type = TransConstant.USER_ID_TO_NICKNAME)

@@ -9,7 +9,7 @@ import java.util.List;
 /**
  * 角色与菜单关联表 数据层
  *
- * @author Lion Li
+ * @author itxinfei
  */
 public interface SysRoleMenuMapper extends BaseMapperPlus<SysRoleMenu, SysRoleMenu> {
 

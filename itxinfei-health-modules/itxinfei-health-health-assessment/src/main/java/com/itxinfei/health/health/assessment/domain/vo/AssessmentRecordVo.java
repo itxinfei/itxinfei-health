@@ -13,7 +13,7 @@ import java.util.List;
 /**
  * 评估记录 VO（列表展示附会员/问卷名称，详情附作答/因子/人群，09 §6.1）
  *
- * @author xinfei
+ * @author itxinfei
  */
 @Data
 @EqualsAndHashCode(callSuper = true)

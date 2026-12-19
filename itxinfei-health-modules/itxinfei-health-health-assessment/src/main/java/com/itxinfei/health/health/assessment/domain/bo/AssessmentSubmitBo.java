@@ -9,7 +9,7 @@ import java.time.LocalDateTime;
 /**
  * 提交作答（C 端/后台代填共用，09 §5.1）
  *
- * @author xinfei
+ * @author itxinfei
  */
 @Data
 public class AssessmentSubmitBo implements Serializable {

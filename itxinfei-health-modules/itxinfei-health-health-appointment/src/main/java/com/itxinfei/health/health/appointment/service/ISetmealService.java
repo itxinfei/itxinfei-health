@@ -13,7 +13,7 @@ import java.util.List;
 /**
  * 套餐 服务层（08 §3.3）
  *
- * @author xinfei
+ * @author itxinfei
  */
 public interface ISetmealService {
 

@@ -7,7 +7,7 @@ import java.lang.annotation.Target;
 
 /**
  * 批注 此注解仅用于单表头 不支持多层级表头
- * @author guzhouyanyu
+ * @author itxinfei
  */
 @Target({ElementType.FIELD})
 @Retention(RetentionPolicy.RUNTIME)

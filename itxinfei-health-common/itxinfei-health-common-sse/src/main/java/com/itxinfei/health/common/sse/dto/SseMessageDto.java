@@ -9,7 +9,7 @@ import java.util.List;
 /**
  * 消息的dto
  *
- * @author zendwang
+ * @author itxinfei
  */
 @Data
 public class SseMessageDto implements Serializable {

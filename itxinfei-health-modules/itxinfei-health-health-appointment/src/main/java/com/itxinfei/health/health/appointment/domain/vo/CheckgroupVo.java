@@ -13,7 +13,7 @@ import java.util.List;
  *
  * <p>checkItems 仅在「组内检查项」「套餐详情」场景填充，列表查询为 null。
  *
- * @author xinfei
+ * @author itxinfei
  */
 @Data
 @AutoMapper(target = Checkgroup.class)

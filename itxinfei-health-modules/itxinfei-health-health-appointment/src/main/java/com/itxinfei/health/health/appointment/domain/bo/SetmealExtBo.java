@@ -11,7 +11,7 @@ import java.io.Serializable;
  *
  * <p>适用人群四维以结构化字段为准，suitableDesc 仅展示（18 E11）。
  *
- * @author xinfei
+ * @author itxinfei
  */
 @Data
 public class SetmealExtBo implements Serializable {

@@ -16,7 +16,7 @@ import java.time.LocalDateTime;
  * <p>rule_code 语义锚定 18 §3.E；处置档 action 只有 0/1/2 三值，禁止新增。
  * E10（入职禁查乙肝两对半）不入本表，作为知识规则存在。
  *
- * @author xinfei
+ * @author itxinfei
  */
 @Data
 @TableName("t_health_checkitem_forbid")

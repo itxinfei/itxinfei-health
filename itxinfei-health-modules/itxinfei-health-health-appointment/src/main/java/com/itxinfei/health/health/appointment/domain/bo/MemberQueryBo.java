@@ -8,7 +8,7 @@ import java.io.Serializable;
 /**
  * 会员分页查询入参（07 §3.1：name/phone/idCard/fileNumber 模糊、性别、状态、标签）
  *
- * @author xinfei
+ * @author itxinfei
  */
 @Data
 public class MemberQueryBo implements Serializable {

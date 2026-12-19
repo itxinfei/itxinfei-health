@@ -12,7 +12,7 @@ import java.util.List;
 /**
  * 检查项 服务层（08 §3.1、§4.1）
  *
- * @author xinfei
+ * @author itxinfei
  */
 public interface ICheckitemService {
 

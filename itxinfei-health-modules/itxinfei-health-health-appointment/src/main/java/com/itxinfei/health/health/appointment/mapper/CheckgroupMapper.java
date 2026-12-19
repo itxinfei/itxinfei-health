@@ -7,7 +7,7 @@ import com.itxinfei.health.health.appointment.domain.vo.CheckgroupVo;
 /**
  * 检查组 数据层
  *
- * @author xinfei
+ * @author itxinfei
  */
 public interface CheckgroupMapper extends BaseMapperPlus<Checkgroup, CheckgroupVo> {
 

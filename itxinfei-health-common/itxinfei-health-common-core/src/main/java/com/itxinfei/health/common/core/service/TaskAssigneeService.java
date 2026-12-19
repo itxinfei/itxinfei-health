@@ -6,7 +6,7 @@ import com.itxinfei.health.common.core.domain.model.TaskAssigneeBody;
 /**
  * 工作流设计器获取任务执行人
  *
- * @author Lion Li
+ * @author itxinfei
  */
 public interface TaskAssigneeService {
 

@@ -7,7 +7,7 @@ import com.itxinfei.health.health.assessment.domain.vo.QuestionnaireVo;
 /**
  * 问卷/量表定义 数据层（09 §2.1）
  *
- * @author xinfei
+ * @author itxinfei
  */
 public interface QuestionnaireMapper extends BaseMapperPlus<Questionnaire, QuestionnaireVo> {
 

@@ -10,7 +10,7 @@ import java.io.Serializable;
 /**
  * 总检打回某科室入参（07 §3.2 PUT /health/reports/{id}/send-back，18 C9）
  *
- * @author xinfei
+ * @author itxinfei
  */
 @Data
 public class SendBackBo implements Serializable {

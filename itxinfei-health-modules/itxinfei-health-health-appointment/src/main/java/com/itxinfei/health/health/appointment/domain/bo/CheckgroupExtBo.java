@@ -9,7 +9,7 @@ import java.io.Serializable;
 /**
  * 检查组扩展信息入参（08 §2.4、§4.2：并入主请求体）
  *
- * @author xinfei
+ * @author itxinfei
  */
 @Data
 public class CheckgroupExtBo implements Serializable {

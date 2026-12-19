@@ -10,7 +10,7 @@ import java.time.LocalDateTime;
 /**
  * 报告列表/头部视图（07 §3.2 GET /health/reports）
  *
- * @author xinfei
+ * @author itxinfei
  */
 @Data
 public class ReportVo implements Serializable {

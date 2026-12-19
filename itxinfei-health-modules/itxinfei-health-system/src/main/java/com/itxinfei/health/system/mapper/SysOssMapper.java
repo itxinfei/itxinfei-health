@@ -7,7 +7,7 @@ import com.itxinfei.health.system.domain.vo.SysOssVo;
 /**
  * 文件上传 数据层
  *
- * @author Lion Li
+ * @author itxinfei
  */
 public interface SysOssMapper extends BaseMapperPlus<SysOss, SysOssVo> {
 }

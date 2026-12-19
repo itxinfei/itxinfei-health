@@ -11,7 +11,7 @@ import java.util.List;
 /**
  * 检查组 服务层（08 §3.2）
  *
- * @author xinfei
+ * @author itxinfei
  */
 public interface ICheckgroupService {
 

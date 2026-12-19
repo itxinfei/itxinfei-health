@@ -8,7 +8,7 @@ import com.itxinfei.health.common.json.utils.JsonUtils;
 /**
  * JSON 格式校验器
  *
- * @author AprilWind
+ * @author itxinfei
  */
 public class JsonPatternValidator implements ConstraintValidator<JsonPattern, String> {
 

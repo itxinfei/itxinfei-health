@@ -6,7 +6,7 @@ import org.springframework.boot.context.properties.ConfigurationProperties;
 /**
  * 验证码 配置属性
  *
- * @author Lion Li
+ * @author itxinfei
  */
 @Data
 @ConfigurationProperties(prefix = "captcha")

@@ -15,7 +15,7 @@ import java.time.LocalDate;
  * <p>member/ ext 结构与 13 §4.2 对齐：member 为体检人，ext 为禁忌四维 +
  * 延后补检二次确认。禁忌拦截返回 5009；提示档放行；延后补检档须 confirmedDelay=true。
  *
- * @author xinfei
+ * @author itxinfei
  */
 @Data
 public class AppOrderBo implements Serializable {

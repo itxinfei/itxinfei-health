@@ -3,7 +3,7 @@ package com.itxinfei.health.common.log.enums;
 /**
  * 业务操作类型
  *
- * @author ruoyi
+ * @author itxinfei
  */
 public enum BusinessType {
     /**

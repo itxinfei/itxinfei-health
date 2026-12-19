@@ -7,7 +7,7 @@ import com.itxinfei.health.system.domain.vo.SysDictTypeVo;
 /**
  * 字典表 数据层
  *
- * @author Lion Li
+ * @author itxinfei
  */
 public interface SysDictTypeMapper extends BaseMapperPlus<SysDictType, SysDictTypeVo> {
 

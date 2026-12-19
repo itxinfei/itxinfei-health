@@ -3,7 +3,7 @@ package com.itxinfei.health.common.core.constant;
 /**
  * 租户常量信息
  *
- * @author Lion Li
+ * @author itxinfei
  */
 public interface TenantConstants {
 

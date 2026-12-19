@@ -9,7 +9,7 @@ import java.io.Serializable;
 /**
  * 档案缺项标记入参（07 §2.4：标记=已确认缺失，与「留空=未采集」区分）
  *
- * @author xinfei
+ * @author itxinfei
  */
 @Data
 public class MemberMissingBo implements Serializable {

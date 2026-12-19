@@ -13,7 +13,7 @@ import java.time.LocalDateTime;
 /**
  * 检查组元数据扩展 t_health_checkgroup_ext（1:1 t_checkgroup，08 §2.4）
  *
- * @author xinfei
+ * @author itxinfei
  */
 @Data
 @TableName("t_health_checkgroup_ext")

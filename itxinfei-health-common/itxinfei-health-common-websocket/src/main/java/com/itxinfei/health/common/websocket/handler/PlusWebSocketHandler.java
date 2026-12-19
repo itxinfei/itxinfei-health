@@ -18,7 +18,7 @@ import static com.itxinfei.health.common.websocket.constant.WebSocketConstants.L
 /**
  * WebSocketHandler 实现类
  *
- * @author zendwang
+ * @author itxinfei
  */
 @Slf4j
 public class PlusWebSocketHandler extends AbstractWebSocketHandler {

@@ -20,7 +20,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 /**
  * 算分引擎单元测试（09 §10 验收：转化分、TC-A7-1/2、反向计分、严重度六组、阳性严格大于）
  *
- * @author xinfei
+ * @author itxinfei
  */
 @Tag("dev")
 class ScoringEngineTest {

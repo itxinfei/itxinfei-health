@@ -9,7 +9,7 @@ import java.util.Map;
  * <p>优先级：问卷级 t_health_scale_config &gt; sys_config（health:scale: 前缀）&gt; 本类兜底默认。
  * 兜底默认只用于防 NPE，发布校验（7006）仍要求问卷级配置齐备，不得短路。
  *
- * @author xinfei
+ * @author itxinfei
  */
 public final class ScaleConfigKeys {
 

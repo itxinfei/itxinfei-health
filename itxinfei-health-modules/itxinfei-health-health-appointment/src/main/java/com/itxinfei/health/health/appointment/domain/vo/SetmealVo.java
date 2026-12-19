@@ -15,7 +15,7 @@ import java.util.List;
  * <p>checkGroups / imgUrl 仅在详情场景填充，列表查询为 null；
  * imgUrl 由 img（OSS 主键）解析而来，旧种子数据存的是七牛文件名，解析不出时为空。
  *
- * @author xinfei
+ * @author itxinfei
  */
 @Data
 @AutoMapper(target = Setmeal.class)

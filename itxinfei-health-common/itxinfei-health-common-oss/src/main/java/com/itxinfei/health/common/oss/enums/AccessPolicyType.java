@@ -8,7 +8,7 @@ import software.amazon.awssdk.services.s3.model.ObjectCannedACL;
 /**
  * 桶访问策略配置
  *
- * @author 陈賝
+ * @author itxinfei
  */
 @Getter
 @AllArgsConstructor

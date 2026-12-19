@@ -35,7 +35,7 @@ import java.util.List;
 /**
  * 问卷/量表定义 服务层处理（09 §2.1、§5.2）
  *
- * @author xinfei
+ * @author itxinfei
  */
 @RequiredArgsConstructor
 @Service

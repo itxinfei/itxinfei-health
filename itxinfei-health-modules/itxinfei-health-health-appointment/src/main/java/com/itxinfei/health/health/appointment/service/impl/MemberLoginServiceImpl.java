@@ -20,7 +20,7 @@ import org.springframework.stereotype.Service;
  * <p>会话标识 loginId = app_user:{memberId}，与后台 sys_user 体系隔离；
  * 登录仅签发 token 不建会员（13 §4.1，避免用登录接口做会员枚举）。
  *
- * @author xinfei
+ * @author itxinfei
  */
 @RequiredArgsConstructor
 @Service

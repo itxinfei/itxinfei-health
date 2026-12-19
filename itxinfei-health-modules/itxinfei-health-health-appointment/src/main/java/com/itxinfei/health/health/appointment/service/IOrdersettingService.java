@@ -9,7 +9,7 @@ import java.util.List;
 /**
  * 预约名额设置 服务层（08 §4.4、§5.2）
  *
- * @author xinfei
+ * @author itxinfei
  */
 public interface IOrdersettingService {
 

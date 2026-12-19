@@ -10,7 +10,7 @@ import java.io.Serial;
 /**
  * 授权管理对象 sys_client
  *
- * @author Michelle.Chung
+ * @author itxinfei
  * @date 2023-05-15
  */
 @Data

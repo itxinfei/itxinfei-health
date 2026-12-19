@@ -9,7 +9,7 @@ import java.io.Serializable;
 /**
  * 科室小结提交入参（07 §3.2 PUT /health/reports/{id}/dept-summary）
  *
- * @author xinfei
+ * @author itxinfei
  */
 @Data
 public class DeptSummaryBo implements Serializable {

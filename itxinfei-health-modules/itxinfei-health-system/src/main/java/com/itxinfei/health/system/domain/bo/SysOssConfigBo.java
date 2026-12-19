@@ -14,8 +14,8 @@ import lombok.EqualsAndHashCode;
 /**
  * 对象存储配置业务对象 sys_oss_config
  *
- * @author Lion Li
- * @author 孤舟烟雨
+ * @author itxinfei
+ * @author itxinfei
  * @date 2021-08-13
  */
 

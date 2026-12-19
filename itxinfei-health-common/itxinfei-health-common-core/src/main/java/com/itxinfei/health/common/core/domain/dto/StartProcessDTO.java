@@ -13,7 +13,7 @@ import java.util.Objects;
 /**
  * 启动流程对象
  *
- * @author may
+ * @author itxinfei
  */
 @Data
 public class StartProcessDTO implements Serializable {

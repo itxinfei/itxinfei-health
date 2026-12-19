@@ -12,7 +12,7 @@ import java.util.List;
 /**
  * 会员视图（07 §3.1：基础信息 + 状态 + 档案号 + 标签；身份证/手机号脱敏输出）
  *
- * @author xinfei
+ * @author itxinfei
  */
 @Data
 public class MemberVo implements Serializable {

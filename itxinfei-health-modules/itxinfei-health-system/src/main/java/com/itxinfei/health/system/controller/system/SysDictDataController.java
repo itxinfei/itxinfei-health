@@ -26,7 +26,7 @@ import java.util.List;
 /**
  * 数据字典信息
  *
- * @author Lion Li
+ * @author itxinfei
  */
 @Validated
 @RequiredArgsConstructor

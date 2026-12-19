@@ -12,7 +12,7 @@ import static com.itxinfei.health.health.appointment.domain.HealthOrderExt.*;
  *
  * <p>只编码合法迁移边；非法迁移由调用方返回 5006。
  *
- * @author xinfei
+ * @author itxinfei
  */
 public final class OrderFlowStateMachine {
 

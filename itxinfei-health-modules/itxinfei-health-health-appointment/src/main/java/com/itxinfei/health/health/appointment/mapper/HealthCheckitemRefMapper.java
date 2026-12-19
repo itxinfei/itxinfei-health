@@ -9,7 +9,7 @@ import java.util.List;
 /**
  * 检查项参考区间 数据层（08 §2.3）
  *
- * @author xinfei
+ * @author itxinfei
  */
 public interface HealthCheckitemRefMapper extends BaseMapperPlus<HealthCheckitemRef, HealthCheckitemRef> {
 

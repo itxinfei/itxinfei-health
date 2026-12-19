@@ -31,7 +31,7 @@ import java.util.List;
 /**
  * 检查组管理（08 §3.2）
  *
- * @author xinfei
+ * @author itxinfei
  */
 @Validated
 @RequiredArgsConstructor

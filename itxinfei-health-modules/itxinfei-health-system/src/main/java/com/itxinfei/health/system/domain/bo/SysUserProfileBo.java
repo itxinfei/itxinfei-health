@@ -15,7 +15,7 @@ import com.itxinfei.health.common.sensitive.core.SensitiveStrategy;
 /**
  * 个人信息业务处理
  *
- * @author Michelle.Chung
+ * @author itxinfei
  */
 
 @Data

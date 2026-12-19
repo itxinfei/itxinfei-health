@@ -16,7 +16,7 @@ import java.time.LocalDateTime;
  *
  * <p>档案号唯一性只认本表；t_member.fileNumber 仅作冗余展示。
  *
- * @author xinfei
+ * @author itxinfei
  */
 @Data
 @TableName("t_health_member_archive_no")

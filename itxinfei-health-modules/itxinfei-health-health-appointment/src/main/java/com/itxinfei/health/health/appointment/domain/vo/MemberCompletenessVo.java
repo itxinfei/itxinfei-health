@@ -10,7 +10,7 @@ import java.util.List;
  * 档案完整度视图（07 §5.2：已填/应填 实时计算，不落库；
  * unmarkedFields = 空白且未标缺项，missingFields = 已确认缺失）
  *
- * @author xinfei
+ * @author itxinfei
  */
 @Data
 public class MemberCompletenessVo implements Serializable {

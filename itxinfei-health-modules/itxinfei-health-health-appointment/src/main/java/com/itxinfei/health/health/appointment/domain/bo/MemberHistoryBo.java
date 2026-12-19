@@ -11,7 +11,7 @@ import java.time.LocalDate;
 /**
  * 会员病史保存入参（07 §2.5；整组替换语义，见 §3.1 histories 接口）
  *
- * @author xinfei
+ * @author itxinfei
  */
 @Data
 public class MemberHistoryBo implements Serializable {

@@ -9,7 +9,7 @@ import java.util.List;
 /**
  * 通用 参数配置服务
  *
- * @author Lion Li
+ * @author itxinfei
  */
 public interface ConfigService {
 

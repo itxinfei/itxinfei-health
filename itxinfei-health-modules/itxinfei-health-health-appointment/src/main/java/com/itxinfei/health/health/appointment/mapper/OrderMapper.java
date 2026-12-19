@@ -8,7 +8,7 @@ import com.itxinfei.health.health.appointment.domain.Order;
  *
  * <p>本切片只用于套餐删除前的引用校验（08 §4.1 错误码 4001）。
  *
- * @author xinfei
+ * @author itxinfei
  */
 public interface OrderMapper extends BaseMapperPlus<Order, Order> {
 

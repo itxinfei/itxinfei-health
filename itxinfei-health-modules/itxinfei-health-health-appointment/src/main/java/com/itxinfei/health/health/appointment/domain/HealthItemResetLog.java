@@ -13,7 +13,7 @@ import java.time.LocalDateTime;
 /**
  * 项目重置与数据重收留痕 t_health_item_reset_log（04 §5.2、08 §2.8、18 D11，只插入不更新）
  *
- * @author xinfei
+ * @author itxinfei
  */
 @Data
 @TableName("t_health_item_reset_log")

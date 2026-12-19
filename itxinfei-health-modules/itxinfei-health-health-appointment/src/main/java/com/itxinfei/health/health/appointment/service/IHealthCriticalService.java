@@ -10,7 +10,7 @@ import com.itxinfei.health.health.appointment.domain.vo.CriticalLogVo;
 /**
  * 危急值服务（07 §3.2 / §3.2.1 / §5.5）
  *
- * @author xinfei
+ * @author itxinfei
  */
 public interface IHealthCriticalService {
 

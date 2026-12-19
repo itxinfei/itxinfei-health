@@ -7,7 +7,7 @@ import java.util.List;
 /**
  * 社交登录配置
  *
- * @author thiszhc
+ * @author itxinfei
  */
 @Data
 public class SocialLoginConfigProperties {

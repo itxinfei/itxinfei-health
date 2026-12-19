@@ -13,7 +13,7 @@ import java.util.List;
  * <p>关联表无视图对象，泛型 V 与 T 同型（与框架 sys_role_menu 关联表一致的做法），
  * 只使用插入与条件删除，不使用任何 selectVo 方法。
  *
- * @author xinfei
+ * @author itxinfei
  */
 public interface CheckgroupCheckitemMapper extends BaseMapperPlus<CheckgroupCheckitem, CheckgroupCheckitem> {
 

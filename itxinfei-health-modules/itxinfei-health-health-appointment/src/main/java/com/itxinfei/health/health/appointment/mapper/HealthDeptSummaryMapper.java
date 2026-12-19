@@ -6,7 +6,7 @@ import com.itxinfei.health.health.appointment.domain.HealthDeptSummary;
 /**
  * HealthDeptSummary 数据层
  *
- * @author xinfei
+ * @author itxinfei
  */
 public interface HealthDeptSummaryMapper extends BaseMapperPlus<HealthDeptSummary, HealthDeptSummary> {
 

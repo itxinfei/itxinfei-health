@@ -22,7 +22,7 @@ import java.util.TimeZone;
 /**
  * jackson 配置
  *
- * @author Lion Li
+ * @author itxinfei
  */
 @Slf4j
 @AutoConfiguration(before = JacksonAutoConfiguration.class)

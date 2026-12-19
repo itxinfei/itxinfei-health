@@ -16,7 +16,7 @@ import java.util.Set;
 /**
  * 会员病史 t_health_member_history（07 §2.5）
  *
- * @author xinfei
+ * @author itxinfei
  */
 @Data
 @TableName("t_health_member_history")

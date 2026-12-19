@@ -9,7 +9,7 @@ import lombok.AllArgsConstructor;
 /**
  * 部门翻译实现
  *
- * @author Lion Li
+ * @author itxinfei
  */
 @AllArgsConstructor
 @TranslationType(type = TransConstant.DEPT_ID_TO_NAME)

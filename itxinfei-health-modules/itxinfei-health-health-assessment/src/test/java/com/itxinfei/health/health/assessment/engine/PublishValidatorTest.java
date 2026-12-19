@@ -24,7 +24,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 /**
  * 发布校验单元测试（09 §5.2 六项校验、§10 验收：7004/7005/7006 坏数据）
  *
- * @author xinfei
+ * @author itxinfei
  */
 @Tag("dev")
 class PublishValidatorTest {

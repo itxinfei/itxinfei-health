@@ -13,7 +13,7 @@ import java.util.Map;
 /**
  * 评估记录 服务层（09 §5）
  *
- * @author xinfei
+ * @author itxinfei
  */
 public interface IAssessmentService {
 

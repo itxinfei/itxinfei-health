@@ -22,7 +22,7 @@ import java.util.Map;
 /**
  * Web 调用时间统计拦截器，同时记录请求参数并对敏感字段做脱敏处理。
  *
- * @author Lion Li
+ * @author itxinfei
  * @since 3.3.0
  */
 @Slf4j

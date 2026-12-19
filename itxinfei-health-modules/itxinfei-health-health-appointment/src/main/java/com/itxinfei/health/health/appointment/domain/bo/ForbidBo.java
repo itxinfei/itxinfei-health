@@ -11,7 +11,7 @@ import java.io.Serializable;
 /**
  * 禁忌规则新增/编辑入参（08 §4.5：/health/forbids）
  *
- * @author xinfei
+ * @author itxinfei
  */
 @Data
 public class ForbidBo implements Serializable {

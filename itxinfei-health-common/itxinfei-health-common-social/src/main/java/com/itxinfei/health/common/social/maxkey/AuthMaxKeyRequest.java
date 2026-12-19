@@ -12,7 +12,7 @@ import com.itxinfei.health.common.core.utils.SpringUtils;
 import com.itxinfei.health.common.json.utils.JsonUtils;
 
 /**
- *  @author 长春叭哥 2023年03月26日
+ *  @author itxinfei
  */
 public class AuthMaxKeyRequest extends AuthDefaultRequest {
 

@@ -7,7 +7,7 @@ import com.itxinfei.health.health.appointment.domain.vo.CheckitemVo;
 /**
  * 检查项 数据层
  *
- * @author xinfei
+ * @author itxinfei
  */
 public interface CheckitemMapper extends BaseMapperPlus<Checkitem, CheckitemVo> {
 

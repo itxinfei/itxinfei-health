@@ -7,7 +7,7 @@ import com.itxinfei.health.health.assessment.domain.vo.AssessmentRecordVo;
 /**
  * 评估记录 数据层（09 §2.7）
  *
- * @author xinfei
+ * @author itxinfei
  */
 public interface AssessmentRecordMapper extends BaseMapperPlus<AssessmentRecord, AssessmentRecordVo> {
 

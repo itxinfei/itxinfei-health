@@ -6,7 +6,7 @@ import com.itxinfei.health.health.appointment.domain.HealthReportItem;
 /**
  * HealthReportItem 数据层
  *
- * @author xinfei
+ * @author itxinfei
  */
 public interface HealthReportItemMapper extends BaseMapperPlus<HealthReportItem, HealthReportItem> {
 

@@ -30,7 +30,7 @@ import java.util.List;
 /**
  * 量表因子/判定规则/阈值配置（09 §2.4~§2.6）
  *
- * @author xinfei
+ * @author itxinfei
  */
 @Validated
 @RequiredArgsConstructor

@@ -6,7 +6,7 @@ import com.itxinfei.health.health.appointment.domain.HealthMemberMissing;
 /**
  * HealthMemberMissing 数据层
  *
- * @author xinfei
+ * @author itxinfei
  */
 public interface HealthMemberMissingMapper extends BaseMapperPlus<HealthMemberMissing, HealthMemberMissing> {
 

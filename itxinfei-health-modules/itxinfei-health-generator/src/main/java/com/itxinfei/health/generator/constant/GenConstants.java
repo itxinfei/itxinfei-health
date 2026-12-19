@@ -3,7 +3,7 @@ package com.itxinfei.health.generator.constant;
 /**
  * 代码生成通用常量
  *
- * @author ruoyi
+ * @author itxinfei
  */
 public interface GenConstants {
     /**

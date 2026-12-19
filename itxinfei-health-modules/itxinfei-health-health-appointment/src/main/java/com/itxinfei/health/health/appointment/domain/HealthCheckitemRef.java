@@ -17,7 +17,7 @@ import java.time.LocalDateTime;
  * <p>存在理由：参考区间按性别 + 年龄段 + 生理状态多套匹配（18 D2）。
  * 匹配不到任何区间时仅存原值并标记「区间未配置」，不得默认判正常。
  *
- * @author xinfei
+ * @author itxinfei
  */
 @Data
 @TableName("t_health_checkitem_ref")

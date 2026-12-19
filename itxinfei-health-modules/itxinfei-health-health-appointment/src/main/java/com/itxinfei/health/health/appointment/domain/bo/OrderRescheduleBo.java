@@ -10,7 +10,7 @@ import java.time.LocalDate;
 /**
  * 改期入参（08 §5.4）
  *
- * @author xinfei
+ * @author itxinfei
  */
 @Data
 public class OrderRescheduleBo implements Serializable {

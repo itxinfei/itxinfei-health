@@ -9,7 +9,7 @@ import java.io.Serializable;
 /**
  * 禁忌试算入参（08 §6.2：setmealId + 人员四维；13 §4.2 forbid-preview 同构）
  *
- * @author xinfei
+ * @author itxinfei
  */
 @Data
 public class ForbidCheckBo implements Serializable {

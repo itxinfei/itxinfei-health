@@ -27,7 +27,7 @@ import com.itxinfei.health.health.appointment.service.IHealthCriticalService;
 /**
  * 危急值（07 §3.2.1 / §5.5；权限点封闭为 list / add / edit 三点）
  *
- * @author xinfei
+ * @author itxinfei
  */
 @Validated
 @RequiredArgsConstructor

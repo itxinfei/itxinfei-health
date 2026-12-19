@@ -24,7 +24,7 @@ import static org.mockito.Mockito.when;
 /**
  * 检查项删除引用校验（08 §4.1 错误码 3001）
  *
- * @author xinfei
+ * @author itxinfei
  */
 @ExtendWith(MockitoExtension.class)
 @Tag("dev")

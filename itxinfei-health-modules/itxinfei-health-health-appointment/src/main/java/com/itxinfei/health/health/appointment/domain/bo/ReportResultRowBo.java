@@ -12,7 +12,7 @@ import java.io.Serializable;
  * <p>表头映射本期固定为四列中文表头；`health_report_header` 字典尚未建档（12 未种），
  * 待 12 补种后再改为可配置映射。
  *
- * @author xinfei
+ * @author itxinfei
  */
 @Data
 public class ReportResultRowBo implements Serializable {

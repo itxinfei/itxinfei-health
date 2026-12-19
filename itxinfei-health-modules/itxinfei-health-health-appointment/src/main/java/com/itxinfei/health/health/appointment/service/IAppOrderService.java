@@ -10,7 +10,7 @@ import java.time.LocalDate;
 /**
  * C 端预约下单 服务层（08 §5.3、13 §5.2）
  *
- * @author xinfei
+ * @author itxinfei
  */
 public interface IAppOrderService {
 

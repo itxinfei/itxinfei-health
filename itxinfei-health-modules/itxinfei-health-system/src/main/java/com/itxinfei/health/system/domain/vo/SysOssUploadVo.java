@@ -5,7 +5,7 @@ import lombok.Data;
 /**
  * 上传对象信息
  *
- * @author Michelle.Chung
+ * @author itxinfei
  */
 @Data
 public class SysOssUploadVo {

@@ -15,7 +15,7 @@ import org.springframework.scheduling.annotation.EnableScheduling;
 /**
  * 启动定时任务
  *
- * @author opensnail
+ * @author itxinfei
  * @date 2024-05-17
  */
 @AutoConfiguration

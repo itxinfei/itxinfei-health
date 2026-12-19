@@ -16,7 +16,7 @@ import java.time.LocalDate;
  * <p>本切片仅用于套餐删除前的订单引用校验（08 §4.1 错误码 4001），
  * 订单查询与到诊登记由 08 §3.5 的后续切片补齐。
  *
- * @author xinfei
+ * @author itxinfei
  */
 @Data
 @TableName("t_order")

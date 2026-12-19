@@ -24,7 +24,7 @@ import org.springframework.web.bind.annotation.RestController;
  * <p>复用后台套餐服务；详情返回套餐-检查组-检查项三级结构。
  * 适用人群四维结构化字段待 §2.5 扩展表落地后叠加。
  *
- * @author xinfei
+ * @author itxinfei
  */
 @SaIgnore
 @Validated

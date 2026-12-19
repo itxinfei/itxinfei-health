@@ -13,7 +13,7 @@ import org.springframework.stereotype.Component;
  * 广播任务
  * <a href="https://juejin.cn/post/7422948006150438950"></a>
  *
- * @author 老马
+ * @author itxinfei
  */
 @Slf4j
 @Component

@@ -15,7 +15,7 @@ import java.math.BigDecimal;
 /**
  * 量表因子 t_health_scale_factor（09 §2.4；item_count 为 A8 因子分分母，常模 18 A11）
  *
- * @author xinfei
+ * @author itxinfei
  */
 @Data
 @EqualsAndHashCode(callSuper = true)

@@ -9,7 +9,7 @@ import java.time.LocalDateTime;
 /**
  * 危急值处置入参（07 §3.2 PUT /health/criticals/{id}/handle、§6.4）
  *
- * @author xinfei
+ * @author itxinfei
  */
 @Data
 public class CriticalHandleBo implements Serializable {

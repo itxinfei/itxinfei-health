@@ -14,7 +14,7 @@ import java.util.List;
 /**
  * 套餐业务对象（新增/编辑/查询共用）
  *
- * @author xinfei
+ * @author itxinfei
  */
 @Data
 @AutoMapper(target = Setmeal.class, reverseConvertGenerate = false)

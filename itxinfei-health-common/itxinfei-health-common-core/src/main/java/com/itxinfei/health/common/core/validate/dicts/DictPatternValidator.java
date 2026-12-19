@@ -9,7 +9,7 @@ import com.itxinfei.health.common.core.utils.StringUtils;
 /**
  * 自定义字典值校验器
  *
- * @author AprilWind
+ * @author itxinfei
  */
 public class DictPatternValidator implements ConstraintValidator<DictPattern, String> {
 

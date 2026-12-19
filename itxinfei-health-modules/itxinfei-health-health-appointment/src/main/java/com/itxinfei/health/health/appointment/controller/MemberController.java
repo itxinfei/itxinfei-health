@@ -49,7 +49,7 @@ import java.util.List;
  * <p>不提供 DELETE /health/members/{id}（07 §3.1/§5.8：t_member 冻结无 del_flag，
  * 且被 t_order 物理外键引用；不可用一律走停用）。
  *
- * @author xinfei
+ * @author itxinfei
  */
 @Validated
 @RequiredArgsConstructor

@@ -14,7 +14,7 @@ import java.io.Serial;
 /**
  * 结论词库 t_health_conclusion_dict（11 §2.1 的 07 必需子集）
  *
- * @author xinfei
+ * @author itxinfei
  */
 @Data
 @EqualsAndHashCode(callSuper = true)

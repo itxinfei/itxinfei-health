@@ -19,7 +19,7 @@ import java.time.LocalDateTime;
  * <p>判定列（abnormal_flag / ref_configured / critical_flag / abnormal_grade / edge_flag）
  * 只由服务端判定引擎产出，禁止前端写入（07 §7）。
  *
- * @author xinfei
+ * @author itxinfei
  */
 @Data
 @EqualsAndHashCode(callSuper = true)

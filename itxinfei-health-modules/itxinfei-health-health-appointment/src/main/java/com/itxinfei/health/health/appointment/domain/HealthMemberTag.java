@@ -14,7 +14,7 @@ import java.time.LocalDateTime;
 /**
  * 会员标签 t_health_member_tag（07 §2.12）
  *
- * @author xinfei
+ * @author itxinfei
  */
 @Data
 @TableName("t_health_member_tag")

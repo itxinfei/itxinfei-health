@@ -12,7 +12,7 @@ import java.io.Serializable;
  *
  * <p>ext 缺失时新增返回 5007；result_type=0 时 unit 必填。
  *
- * @author xinfei
+ * @author itxinfei
  */
 @Data
 public class CheckitemExtBo implements Serializable {

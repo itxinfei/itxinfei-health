@@ -12,7 +12,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 /**
  * 关联差异计算（08 §4.1「删旧 + 补新」，修正原系统只删不增的缺陷）
  *
- * @author xinfei
+ * @author itxinfei
  */
 @Tag("dev")
 @DisplayName("关联差异计算")

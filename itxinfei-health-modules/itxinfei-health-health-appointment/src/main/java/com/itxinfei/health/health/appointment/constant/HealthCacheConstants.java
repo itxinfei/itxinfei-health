@@ -3,7 +3,7 @@ package com.itxinfei.health.health.appointment.constant;
 /**
  * 预约管理缓存 Key（口径见 03 §8、08 §4.1，禁止另起键名）
  *
- * @author xinfei
+ * @author itxinfei
  */
 public final class HealthCacheConstants {
 

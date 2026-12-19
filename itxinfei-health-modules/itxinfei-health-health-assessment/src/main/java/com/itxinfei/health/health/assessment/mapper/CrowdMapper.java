@@ -6,7 +6,7 @@ import com.itxinfei.health.health.assessment.domain.Crowd;
 /**
  * 人群分类 数据层（09 §2.12）
  *
- * @author xinfei
+ * @author itxinfei
  */
 public interface CrowdMapper extends BaseMapperPlus<Crowd, Crowd> {
 

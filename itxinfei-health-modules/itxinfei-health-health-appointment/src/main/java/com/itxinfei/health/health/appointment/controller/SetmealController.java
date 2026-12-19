@@ -34,7 +34,7 @@ import java.util.List;
 /**
  * 套餐管理（08 §3.3）
  *
- * @author xinfei
+ * @author itxinfei
  */
 @Validated
 @RequiredArgsConstructor

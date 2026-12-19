@@ -11,7 +11,7 @@ import java.time.LocalDateTime;
 /**
  * 会员动态信息保存入参（07 §2.3，1:1 upsert；bmi 服务端计算，前端值忽略）
  *
- * @author xinfei
+ * @author itxinfei
  */
 @Data
 public class MemberProfileBo implements Serializable {

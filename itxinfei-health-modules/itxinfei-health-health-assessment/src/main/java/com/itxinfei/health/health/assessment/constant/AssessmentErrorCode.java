@@ -3,7 +3,7 @@ package com.itxinfei.health.health.assessment.constant;
 /**
  * 健康评估业务错误码 7001~7011（口径见 09 §8，唯一登记处）
  *
- * @author xinfei
+ * @author itxinfei
  */
 public final class AssessmentErrorCode {
 

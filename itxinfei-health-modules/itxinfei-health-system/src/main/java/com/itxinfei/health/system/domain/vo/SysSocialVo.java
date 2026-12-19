@@ -12,7 +12,7 @@ import java.util.Date;
 /**
  * 社会化关系视图对象 sys_social
  *
- * @author thiszhc
+ * @author itxinfei
  */
 @Data
 @AutoMapper(target = SysSocial.class)

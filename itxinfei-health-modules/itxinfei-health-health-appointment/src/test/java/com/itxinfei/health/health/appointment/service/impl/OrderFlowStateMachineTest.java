@@ -19,7 +19,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 /**
  * 流程状态机合法边校验（08 §3.2）
  *
- * @author xinfei
+ * @author itxinfei
  */
 @DisplayName("订单流程状态机")
 @Tag("dev")

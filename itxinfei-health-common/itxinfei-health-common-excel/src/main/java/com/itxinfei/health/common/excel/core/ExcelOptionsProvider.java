@@ -5,7 +5,7 @@ import java.util.Set;
 /**
  * Excel下拉选项数据提供接口
  *
- * @author Angus
+ * @author itxinfei
  */
 public interface ExcelOptionsProvider {
 

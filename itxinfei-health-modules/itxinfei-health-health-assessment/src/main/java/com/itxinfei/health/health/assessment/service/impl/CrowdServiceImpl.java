@@ -23,7 +23,7 @@ import java.util.Set;
 /**
  * 人群分类 服务层处理（09 §2.12；规则条件 7009）
  *
- * @author xinfei
+ * @author itxinfei
  */
 @RequiredArgsConstructor
 @Service

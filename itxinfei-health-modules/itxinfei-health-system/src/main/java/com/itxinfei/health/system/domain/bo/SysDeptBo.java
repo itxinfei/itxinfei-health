@@ -13,7 +13,7 @@ import com.itxinfei.health.system.domain.SysDept;
 /**
  * 部门业务对象 sys_dept
  *
- * @author Michelle.Chung
+ * @author itxinfei
  */
 
 @Data

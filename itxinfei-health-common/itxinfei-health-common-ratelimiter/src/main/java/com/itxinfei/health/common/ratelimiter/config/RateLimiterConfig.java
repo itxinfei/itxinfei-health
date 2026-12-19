@@ -6,7 +6,7 @@ import org.springframework.context.annotation.Bean;
 import org.springframework.data.redis.connection.RedisConfiguration;
 
 /**
- * @author guangxin
+ * @author itxinfei
  * @date 2023/1/18
  */
 @AutoConfiguration(after = RedisConfiguration.class)

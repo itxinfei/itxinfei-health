@@ -29,7 +29,7 @@ import java.time.Duration;
  * <p>验证码位数与有效期读 sys_config 键 health:sms:code_length / health:sms:expire_minutes，
  * 5 分钟一次性，消费在下单事务内（13 R5）。
  *
- * @author xinfei
+ * @author itxinfei
  */
 @Validated
 @SaIgnore

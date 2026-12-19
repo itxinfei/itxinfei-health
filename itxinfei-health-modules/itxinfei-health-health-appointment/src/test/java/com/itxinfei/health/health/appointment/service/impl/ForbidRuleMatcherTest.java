@@ -11,7 +11,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 /**
  * 禁忌规则条件匹配（08 §2.7：键白名单、数组/布尔/年龄段匹配、AND 语义）
  *
- * @author xinfei
+ * @author itxinfei
  */
 @DisplayName("禁忌规则条件匹配器")
 @Tag("dev")

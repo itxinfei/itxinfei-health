@@ -7,7 +7,7 @@ import com.itxinfei.health.system.domain.vo.SysConfigVo;
 /**
  * 参数配置 数据层
  *
- * @author Lion Li
+ * @author itxinfei
  */
 public interface SysConfigMapper extends BaseMapperPlus<SysConfig, SysConfigVo> {
 

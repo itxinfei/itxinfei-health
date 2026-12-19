@@ -22,7 +22,7 @@ import static com.itxinfei.health.common.websocket.constant.WebSocketConstants.W
 /**
  * 工具类
  *
- * @author zendwang
+ * @author itxinfei
  */
 @Slf4j
 @NoArgsConstructor(access = AccessLevel.PRIVATE)

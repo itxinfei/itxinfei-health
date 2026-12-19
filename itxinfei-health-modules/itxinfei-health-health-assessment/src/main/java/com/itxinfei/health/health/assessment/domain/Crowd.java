@@ -14,7 +14,7 @@ import java.io.Serial;
 /**
  * 人群分类 t_health_crowd（09 §2.12）
  *
- * @author xinfei
+ * @author itxinfei
  */
 @Data
 @EqualsAndHashCode(callSuper = true)

@@ -17,7 +17,7 @@ import java.util.Set;
 /**
  * 体检报告 t_health_report（07 §2.6）
  *
- * @author xinfei
+ * @author itxinfei
  */
 @Data
 @EqualsAndHashCode(callSuper = true)

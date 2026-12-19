@@ -21,7 +21,7 @@ import java.util.Map;
  * <p>纯函数实现，不依赖数据库：题号/阈值/记分法全部由入参数据与配置驱动，
  * 代码内不出现任何题号数组与阈值字面量（A13/A14 同源约束）。
  *
- * @author xinfei
+ * @author itxinfei
  */
 public final class ScoringEngine {
 

@@ -13,7 +13,7 @@ import java.util.Set;
  * <p>condition_json 键固定 8 个，值为数组或布尔；多键之间 AND；
  * 空条件对象匹配所有人（运营显式配置的行为）。
  *
- * @author xinfei
+ * @author itxinfei
  */
 public final class ForbidRuleMatcher {
 

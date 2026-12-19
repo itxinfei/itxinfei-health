@@ -9,7 +9,7 @@ import java.util.List;
 /**
  * 量表因子/规则/阈值配置 服务层（09 §2.4~§2.6）
  *
- * @author xinfei
+ * @author itxinfei
  */
 public interface IScaleService {
 

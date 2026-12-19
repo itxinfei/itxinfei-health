@@ -16,7 +16,7 @@ import java.math.BigDecimal;
  * DAG工作流任务-模拟支付宝账单任务
  * <a href="https://juejin.cn/post/7487860254114644019"></a>
  *
- * @author 老马
+ * @author itxinfei
  */
 @Component
 @JobExecutor(name = "alipayBillTask")

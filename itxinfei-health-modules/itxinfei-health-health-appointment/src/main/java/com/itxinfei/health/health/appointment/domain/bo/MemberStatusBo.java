@@ -9,7 +9,7 @@ import java.io.Serializable;
 /**
  * 会员停用/恢复入参（07 §5.8，member_status 0↔1）
  *
- * @author xinfei
+ * @author itxinfei
  */
 @Data
 public class MemberStatusBo implements Serializable {

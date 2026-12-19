@@ -6,7 +6,7 @@ import com.itxinfei.health.health.assessment.domain.CrowdRule;
 /**
  * 人群规则条件 数据层（09 §2.12）
  *
- * @author xinfei
+ * @author itxinfei
  */
 public interface CrowdRuleMapper extends BaseMapperPlus<CrowdRule, CrowdRule> {
 

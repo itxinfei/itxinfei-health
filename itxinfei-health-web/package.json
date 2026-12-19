@@ -3,7 +3,7 @@
   "name": "itxinfei-health-web",
   "version": "2.17.0",
   "description": "心飞健康体检管理系统后台",
-  "author": "LionLi",
+  "author": "itxinfei",
   "license": "MIT",
   "type": "module",
   "scripts": {

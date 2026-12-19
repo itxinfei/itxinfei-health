@@ -10,7 +10,7 @@ import java.lang.reflect.Proxy;
 /**
  * 数据权限匹配切点
  *
- * @author 秋辞未寒
+ * @author itxinfei
  */
 @Slf4j
 @SuppressWarnings("all")

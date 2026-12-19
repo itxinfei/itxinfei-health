@@ -6,7 +6,7 @@ import com.itxinfei.health.health.appointment.domain.HealthMemberTag;
 /**
  * HealthMemberTag 数据层
  *
- * @author xinfei
+ * @author itxinfei
  */
 public interface HealthMemberTagMapper extends BaseMapperPlus<HealthMemberTag, HealthMemberTag> {
 

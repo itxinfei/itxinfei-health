@@ -43,7 +43,7 @@ import java.util.Map;
  * <p>按 08 §4.6：C 端入口只暴露在 /app/**，不在 /health/** 出现。
  * 需登录的订单查询/改期/取消见 13 §4.2 登录态部分，待会员鉴权链路落地后接入。
  *
- * @author xinfei
+ * @author itxinfei
  */
 @Validated
 @SaIgnore

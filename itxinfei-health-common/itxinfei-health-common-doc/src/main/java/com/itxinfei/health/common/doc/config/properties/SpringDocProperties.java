@@ -15,7 +15,7 @@ import java.util.List;
 /**
  * swagger 配置属性
  *
- * @author Lion Li
+ * @author itxinfei
  */
 @Data
 @ConfigurationProperties(prefix = "springdoc")

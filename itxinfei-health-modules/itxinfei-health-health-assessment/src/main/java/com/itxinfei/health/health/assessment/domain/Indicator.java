@@ -15,7 +15,7 @@ import java.math.BigDecimal;
 /**
  * 评估指标库 t_health_indicator（09 §2.11）
  *
- * @author xinfei
+ * @author itxinfei
  */
 @Data
 @EqualsAndHashCode(callSuper = true)

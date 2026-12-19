@@ -15,7 +15,7 @@ import java.time.LocalDate;
  *
  * <p>reservations 可空，所有加减必须 COALESCE（08 §4.3）。
  *
- * @author xinfei
+ * @author itxinfei
  */
 @Data
 @TableName("t_ordersetting")

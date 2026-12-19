@@ -7,7 +7,7 @@ import com.itxinfei.health.common.encrypt.core.encryptor.*;
 /**
  * 算法名称
  *
- * @author 老马
+ * @author itxinfei
  * @version 4.6.0
  */
 @Getter

@@ -9,7 +9,7 @@ import java.time.LocalDate;
 /**
  * C 端下单返回（13 §4.2：orderId/orderDate/setmealName/memberName/noticeText）
  *
- * @author xinfei
+ * @author itxinfei
  */
 @Data
 public class AppOrderVo implements Serializable {

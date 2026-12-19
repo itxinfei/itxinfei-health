@@ -20,7 +20,7 @@ import java.util.List;
 /**
  * 会员与档案服务（07 §3.1，B6 会员/档案侧；报告侧 07 §3.2 留 B7）
  *
- * @author xinfei
+ * @author itxinfei
  */
 public interface IMemberService {
 

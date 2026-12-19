@@ -43,7 +43,7 @@ import java.util.function.Supplier;
 /**
  * 登录校验方法
  *
- * @author Lion Li
+ * @author itxinfei
  */
 @RequiredArgsConstructor
 @Slf4j

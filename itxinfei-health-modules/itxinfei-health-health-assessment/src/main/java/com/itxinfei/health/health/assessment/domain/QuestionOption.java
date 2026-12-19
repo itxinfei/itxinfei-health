@@ -15,7 +15,7 @@ import java.math.BigDecimal;
 /**
  * 题目选项 t_health_question_option（09 §2.3；分值须落 answer_min~max，越界 7011）
  *
- * @author xinfei
+ * @author itxinfei
  */
 @Data
 @EqualsAndHashCode(callSuper = true)

@@ -9,7 +9,7 @@ import java.util.List;
 /**
  * 评估建议 服务层（09 §2.10）
  *
- * @author xinfei
+ * @author itxinfei
  */
 public interface ISuggestionService {
 

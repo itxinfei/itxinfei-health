@@ -15,7 +15,7 @@ import java.util.Map;
 /**
  * Entity基类
  *
- * @author Lion Li
+ * @author itxinfei
  */
 @Data
 public class BaseEntity implements Serializable {

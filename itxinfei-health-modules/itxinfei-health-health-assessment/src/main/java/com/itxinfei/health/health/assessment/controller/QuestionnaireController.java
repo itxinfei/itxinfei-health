@@ -35,7 +35,7 @@ import java.util.List;
 /**
  * 问卷/量表定义管理（09 §6.1、§5.2）
  *
- * @author xinfei
+ * @author itxinfei
  */
 @Validated
 @RequiredArgsConstructor

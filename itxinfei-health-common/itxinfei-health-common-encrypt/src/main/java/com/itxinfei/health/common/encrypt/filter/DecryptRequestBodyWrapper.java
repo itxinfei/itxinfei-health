@@ -18,7 +18,7 @@ import java.nio.charset.StandardCharsets;
 /**
  * 解密请求参数工具类
  *
- * @author wdhcr
+ * @author itxinfei
  */
 public class DecryptRequestBodyWrapper extends HttpServletRequestWrapper {
 

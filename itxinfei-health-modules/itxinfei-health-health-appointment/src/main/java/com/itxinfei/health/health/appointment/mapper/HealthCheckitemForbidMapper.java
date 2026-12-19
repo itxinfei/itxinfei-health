@@ -11,7 +11,7 @@ import java.util.List;
 /**
  * 禁忌规则 数据层（08 §2.7）
  *
- * @author xinfei
+ * @author itxinfei
  */
 public interface HealthCheckitemForbidMapper extends BaseMapperPlus<HealthCheckitemForbid, HealthCheckitemForbid> {
 

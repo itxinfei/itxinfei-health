@@ -15,7 +15,7 @@ import java.math.BigDecimal;
 /**
  * 评估作答明细 t_health_assessment_answer（09 §2.8）
  *
- * @author xinfei
+ * @author itxinfei
  */
 @Data
 @EqualsAndHashCode(callSuper = true)

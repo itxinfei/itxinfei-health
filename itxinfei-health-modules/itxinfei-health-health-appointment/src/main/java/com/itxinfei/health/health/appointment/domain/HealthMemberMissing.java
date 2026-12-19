@@ -16,7 +16,7 @@ import java.time.LocalDateTime;
  *
  * <p>留空 = 未采集；本表行 = 已确认缺失，二者在档案页分别显示，禁止混同。
  *
- * @author xinfei
+ * @author itxinfei
  */
 @Data
 @TableName("t_health_member_missing")

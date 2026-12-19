@@ -50,7 +50,7 @@ import java.util.Set;
 /**
  * 套餐 服务层处理
  *
- * @author xinfei
+ * @author itxinfei
  */
 @Slf4j
 @RequiredArgsConstructor

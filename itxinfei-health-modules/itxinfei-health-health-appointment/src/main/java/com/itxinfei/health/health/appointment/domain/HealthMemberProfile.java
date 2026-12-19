@@ -19,7 +19,7 @@ import java.time.LocalDateTime;
  * <p>member_status 是会员停用/恢复标记的唯一落点（07 §5.8）；
  * bmi 由服务端计算，不信任前端值。
  *
- * @author xinfei
+ * @author itxinfei
  */
 @Data
 @TableName("t_health_member_profile")

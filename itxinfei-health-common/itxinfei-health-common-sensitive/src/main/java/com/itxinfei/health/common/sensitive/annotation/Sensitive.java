@@ -7,7 +7,7 @@ import java.lang.annotation.*;
 /**
  * 数据脱敏注解
  *
- * @author zhujie
+ * @author itxinfei
  */
 @Retention(RetentionPolicy.RUNTIME)
 @Target(ElementType.FIELD)

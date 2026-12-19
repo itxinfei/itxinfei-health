@@ -7,7 +7,7 @@ import com.itxinfei.health.common.core.utils.StringUtils;
 /**
  * 数据库类型
  *
- * @author Lion Li
+ * @author itxinfei
  */
 @Getter
 @AllArgsConstructor

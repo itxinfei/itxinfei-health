@@ -6,7 +6,7 @@ import com.itxinfei.health.health.appointment.domain.HealthItemResetLog;
 /**
  * 项目重置与数据重收留痕 数据层（只插入不更新，04 §5.2）
  *
- * @author xinfei
+ * @author itxinfei
  */
 public interface HealthItemResetLogMapper extends BaseMapperPlus<HealthItemResetLog, HealthItemResetLog> {
 

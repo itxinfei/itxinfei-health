@@ -8,7 +8,7 @@ import com.itxinfei.health.common.encrypt.utils.EncryptUtils;
 /**
  * AES算法实现
  *
- * @author 老马
+ * @author itxinfei
  * @version 4.6.0
  */
 public class AesEncryptor extends AbstractEncryptor {

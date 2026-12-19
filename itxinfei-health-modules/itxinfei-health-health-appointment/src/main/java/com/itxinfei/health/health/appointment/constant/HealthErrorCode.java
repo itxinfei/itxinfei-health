@@ -3,7 +3,7 @@ package com.itxinfei.health.health.appointment.constant;
 /**
  * 预约管理业务错误码（口径见 03 §3、08 §4.1）
  *
- * @author xinfei
+ * @author itxinfei
  */
 public final class HealthErrorCode {
 

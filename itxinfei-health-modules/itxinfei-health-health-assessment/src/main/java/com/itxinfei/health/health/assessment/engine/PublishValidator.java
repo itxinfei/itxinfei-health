@@ -25,7 +25,7 @@ import java.util.stream.Collectors;
  * <p>本类内置的 A14 因子分配表仅用于发布校验比对，不参与算分——
  * 算分引擎的因子归属完全由 t_health_question.factor_code 数据驱动。
  *
- * @author xinfei
+ * @author itxinfei
  */
 public final class PublishValidator {
 

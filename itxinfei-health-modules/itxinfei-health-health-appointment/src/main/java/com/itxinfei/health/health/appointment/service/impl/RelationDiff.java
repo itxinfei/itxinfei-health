@@ -13,7 +13,7 @@ import java.util.Set;
  *
  * @param toRemove 旧关联中不再存在的 id
  * @param toAdd    新关联中新增的 id
- * @author xinfei
+ * @author itxinfei
  */
 record RelationDiff(List<Integer> toRemove, List<Integer> toAdd) {
 

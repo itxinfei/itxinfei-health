@@ -32,7 +32,7 @@ import java.util.List;
 /**
  * 检查项管理（08 §3.1）
  *
- * @author xinfei
+ * @author itxinfei
  */
 @Validated
 @RequiredArgsConstructor

@@ -40,7 +40,7 @@ import java.util.stream.Collectors;
  * <p>ext 并入主请求体：新增须同时落 ext 与至少一条参考区间（缺失 5007）；
  * 编辑 ext 走 upsert、refs 走差异更新；删除级联清理 ext 与 refs。
  *
- * @author xinfei
+ * @author itxinfei
  */
 @RequiredArgsConstructor
 @Service

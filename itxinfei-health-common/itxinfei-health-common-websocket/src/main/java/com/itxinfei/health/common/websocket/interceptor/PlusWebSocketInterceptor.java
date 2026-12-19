@@ -19,7 +19,7 @@ import static com.itxinfei.health.common.websocket.constant.WebSocketConstants.L
 /**
  * WebSocket握手请求的拦截器
  *
- * @author zendwang
+ * @author itxinfei
  */
 @Slf4j
 public class PlusWebSocketInterceptor implements HandshakeInterceptor {

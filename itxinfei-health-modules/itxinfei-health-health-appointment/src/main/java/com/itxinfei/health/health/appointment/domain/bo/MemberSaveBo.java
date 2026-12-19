@@ -14,7 +14,7 @@ import java.time.LocalDate;
  * <p>idCard/phoneNumber 的必填性不在 Bean 校验上判：列表值已脱敏无法回填，
  * 编辑时留空表示「不改原值」（07 §5.1、§5.8），是否必填由服务按新增/编辑分别判定。
  *
- * @author xinfei
+ * @author itxinfei
  */
 @Data
 public class MemberSaveBo implements Serializable {

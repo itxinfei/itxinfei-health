@@ -36,7 +36,7 @@ import org.springframework.stereotype.Service;
 /**
  * 密码认证策略
  *
- * @author Michelle.Chung
+ * @author itxinfei
  */
 @Slf4j
 @Service("password" + IAuthStrategy.BASE_NAME)

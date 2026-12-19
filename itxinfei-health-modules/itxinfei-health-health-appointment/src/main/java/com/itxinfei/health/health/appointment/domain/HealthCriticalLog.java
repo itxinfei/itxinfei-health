@@ -15,7 +15,7 @@ import java.time.LocalDateTime;
 /**
  * 危急值登记 t_health_critical_log（07 §2.11，18 D4~D5）
  *
- * @author xinfei
+ * @author itxinfei
  */
 @Data
 @EqualsAndHashCode(callSuper = true)

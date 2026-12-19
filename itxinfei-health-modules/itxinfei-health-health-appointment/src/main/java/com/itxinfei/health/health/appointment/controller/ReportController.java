@@ -48,7 +48,7 @@ import java.util.Map;
 /**
  * 体检报告（07 §3.2，B7 报告侧）
  *
- * @author xinfei
+ * @author itxinfei
  */
 @Validated
 @RequiredArgsConstructor

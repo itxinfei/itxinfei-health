@@ -7,7 +7,7 @@ import org.springframework.boot.context.properties.EnableConfigurationProperties
 /**
  * 验证码配置
  *
- * @author Lion Li
+ * @author itxinfei
  */
 @AutoConfiguration
 @EnableConfigurationProperties(CaptchaProperties.class)

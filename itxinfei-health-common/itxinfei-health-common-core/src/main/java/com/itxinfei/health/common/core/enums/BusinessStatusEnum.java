@@ -15,7 +15,7 @@ import java.util.stream.Collectors;
 /**
  * 业务状态枚举
  *
- * @author may
+ * @author itxinfei
  */
 @Getter
 @AllArgsConstructor

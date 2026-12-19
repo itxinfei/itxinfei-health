@@ -7,7 +7,7 @@ import com.itxinfei.health.common.mybatis.core.mapper.BaseMapperPlus;
 /**
  * 租户Mapper接口
  *
- * @author Michelle.Chung
+ * @author itxinfei
  */
 public interface SysTenantMapper extends BaseMapperPlus<SysTenant, SysTenantVo> {
 

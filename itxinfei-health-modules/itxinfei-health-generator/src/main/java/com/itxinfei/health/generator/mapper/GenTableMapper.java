@@ -10,7 +10,7 @@ import java.util.List;
 /**
  * 业务 数据层
  *
- * @author Lion Li
+ * @author itxinfei
  */
 @InterceptorIgnore(dataPermission = "true", tenantLine = "true")
 public interface GenTableMapper extends BaseMapperPlus<GenTable, GenTable> {

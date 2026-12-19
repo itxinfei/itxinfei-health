@@ -48,7 +48,7 @@ import static com.itxinfei.health.health.appointment.domain.HealthOrderExt.ORDER
  * <p>事务内顺序：验证码 → 名额 → 重复预约 → 识别/注册会员 → 落单 → 条件扣减 → 流水。
  * 禁忌校验（§5.3 步骤 5）待 §2.7 规则表落地后在扣减名额之前叠加。
  *
- * @author xinfei
+ * @author itxinfei
  */
 @RequiredArgsConstructor
 @Service

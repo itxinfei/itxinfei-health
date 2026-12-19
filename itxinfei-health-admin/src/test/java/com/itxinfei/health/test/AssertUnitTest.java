@@ -7,7 +7,7 @@ import org.junit.jupiter.api.Test;
 /**
  * 断言单元测试案例
  *
- * @author Lion Li
+ * @author itxinfei
  */
 @DisplayName("断言单元测试案例")
 public class AssertUnitTest {

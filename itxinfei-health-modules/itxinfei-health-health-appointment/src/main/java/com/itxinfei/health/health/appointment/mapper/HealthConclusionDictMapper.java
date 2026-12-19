@@ -6,7 +6,7 @@ import com.itxinfei.health.health.appointment.domain.HealthConclusionDict;
 /**
  * HealthConclusionDict 数据层
  *
- * @author xinfei
+ * @author itxinfei
  */
 public interface HealthConclusionDictMapper extends BaseMapperPlus<HealthConclusionDict, HealthConclusionDict> {
 

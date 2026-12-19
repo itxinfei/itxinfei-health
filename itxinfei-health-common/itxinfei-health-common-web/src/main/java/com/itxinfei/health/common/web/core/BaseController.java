@@ -6,7 +6,7 @@ import com.itxinfei.health.common.core.utils.StringUtils;
 /**
  * web层通用数据处理
  *
- * @author Lion Li
+ * @author itxinfei
  */
 public class BaseController {
 

@@ -3,7 +3,7 @@ package com.itxinfei.health.common.ratelimiter.enums;
 /**
  * 限流类型
  *
- * @author ruoyi
+ * @author itxinfei
  */
 
 public enum LimitType {

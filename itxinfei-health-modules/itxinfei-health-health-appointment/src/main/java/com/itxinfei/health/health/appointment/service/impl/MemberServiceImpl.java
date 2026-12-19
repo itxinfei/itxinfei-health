@@ -65,7 +65,7 @@ import java.util.stream.Collectors;
  * <p>一号制：唯一性只认 t_health_member_archive_no（07 §2.2），t_member.fileNumber 仅冗余展示；
  * 停用标记唯一落点 profile.member_status（07 §5.8）；敏感字段输出一律脱敏（07 §9）。
  *
- * @author xinfei
+ * @author itxinfei
  */
 @Slf4j
 @RequiredArgsConstructor

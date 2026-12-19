@@ -14,7 +14,7 @@ import com.itxinfei.health.system.domain.SysSocial;
 /**
  * 社会化关系业务对象 sys_social
  *
- * @author Lion Li
+ * @author itxinfei
  */
 @Data
 @NoArgsConstructor

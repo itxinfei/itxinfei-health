@@ -7,7 +7,7 @@ import lombok.EqualsAndHashCode;
 /**
  * 租户基类
  *
- * @author Michelle.Chung
+ * @author itxinfei
  */
 @Data
 @EqualsAndHashCode(callSuper = true)

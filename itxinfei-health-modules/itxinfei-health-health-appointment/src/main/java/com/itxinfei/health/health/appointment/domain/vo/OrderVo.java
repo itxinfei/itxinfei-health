@@ -12,7 +12,7 @@ import java.util.List;
 /**
  * 订单视图（08 §6.4：主表 + ext + 流水）
  *
- * @author xinfei
+ * @author itxinfei
  */
 @Data
 public class OrderVo implements Serializable {

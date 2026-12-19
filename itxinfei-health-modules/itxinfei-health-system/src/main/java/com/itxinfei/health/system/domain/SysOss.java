@@ -9,7 +9,7 @@ import lombok.EqualsAndHashCode;
 /**
  * OSS对象存储对象
  *
- * @author Lion Li
+ * @author itxinfei
  */
 @Data
 @EqualsAndHashCode(callSuper = true)

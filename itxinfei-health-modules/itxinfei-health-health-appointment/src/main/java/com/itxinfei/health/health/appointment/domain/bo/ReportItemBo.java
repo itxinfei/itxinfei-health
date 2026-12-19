@@ -12,7 +12,7 @@ import java.io.Serializable;
  *
  * <p>abnormalFlag / ref* / criticalFlag 由服务端判定，前端只传原始结果。
  *
- * @author xinfei
+ * @author itxinfei
  */
 @Data
 public class ReportItemBo implements Serializable {

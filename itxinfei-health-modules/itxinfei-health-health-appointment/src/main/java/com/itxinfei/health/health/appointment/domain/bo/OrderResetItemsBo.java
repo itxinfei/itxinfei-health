@@ -10,7 +10,7 @@ import java.util.List;
 /**
  * 项目重置入参（08 §5.7、18 D11）
  *
- * @author xinfei
+ * @author itxinfei
  */
 @Data
 public class OrderResetItemsBo implements Serializable {

@@ -12,7 +12,7 @@ import java.time.LocalDateTime;
 /**
  * 会员-人群关联 t_health_member_crowd（09 §2.12，无审计列）
  *
- * @author xinfei
+ * @author itxinfei
  */
 @Data
 @TableName("t_health_member_crowd")

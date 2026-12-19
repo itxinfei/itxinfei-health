@@ -15,7 +15,7 @@ import java.math.BigDecimal;
 /**
  * 分级/判定规则 t_health_scale_rule（09 §2.5；区间一律左闭右开 [min,max)）
  *
- * @author xinfei
+ * @author itxinfei
  */
 @Data
 @EqualsAndHashCode(callSuper = true)

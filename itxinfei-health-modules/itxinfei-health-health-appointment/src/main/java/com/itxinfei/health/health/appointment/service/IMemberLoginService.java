@@ -5,7 +5,7 @@ import com.itxinfei.health.health.appointment.domain.vo.AppLoginVo;
 /**
  * C 端会员登录 服务层（13 §4.1、R2）
  *
- * @author xinfei
+ * @author itxinfei
  */
 public interface IMemberLoginService {
 

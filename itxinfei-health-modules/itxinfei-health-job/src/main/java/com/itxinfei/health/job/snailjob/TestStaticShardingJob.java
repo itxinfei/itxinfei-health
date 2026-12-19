@@ -11,7 +11,7 @@ import org.springframework.stereotype.Component;
  * 静态分片 根据服务端任务参数分片
  * <a href="https://juejin.cn/post/7426232375703896101"></a>
  *
- * @author 老马
+ * @author itxinfei
  */
 @Component
 @JobExecutor(name = "testStaticShardingJob")

@@ -9,7 +9,7 @@ import java.time.LocalDate;
 /**
  * 订单分页查询入参（08 §4.5）
  *
- * @author xinfei
+ * @author itxinfei
  */
 @Data
 public class OrderQueryBo implements Serializable {

@@ -37,7 +37,7 @@ import java.util.List;
 /**
  * 预约名额设置（08 §4.4）
  *
- * @author xinfei
+ * @author itxinfei
  */
 @Validated
 @RequiredArgsConstructor

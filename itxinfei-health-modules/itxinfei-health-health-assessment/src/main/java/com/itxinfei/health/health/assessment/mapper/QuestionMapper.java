@@ -7,7 +7,7 @@ import com.itxinfei.health.health.assessment.domain.vo.QuestionVo;
 /**
  * 题目 数据层（09 §2.2）
  *
- * @author xinfei
+ * @author itxinfei
  */
 public interface QuestionMapper extends BaseMapperPlus<Question, QuestionVo> {
 

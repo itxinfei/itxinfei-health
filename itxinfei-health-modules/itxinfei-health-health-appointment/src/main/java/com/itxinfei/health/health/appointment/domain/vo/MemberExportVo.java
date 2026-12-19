@@ -15,7 +15,7 @@ import java.time.LocalDate;
  * 会员导出视图（07 §3.1 export：身份证/手机号脱敏，07 §9；
  * 脱敏级别本期约定=部分脱敏，health_export_mask）
  *
- * @author xinfei
+ * @author itxinfei
  */
 @Data
 @ExcelIgnoreUnannotated

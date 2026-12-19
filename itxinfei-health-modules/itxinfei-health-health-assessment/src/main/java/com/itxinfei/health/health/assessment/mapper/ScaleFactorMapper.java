@@ -6,7 +6,7 @@ import com.itxinfei.health.health.assessment.domain.ScaleFactor;
 /**
  * 因子/维度 数据层（09 §2.4）
  *
- * @author xinfei
+ * @author itxinfei
  */
 public interface ScaleFactorMapper extends BaseMapperPlus<ScaleFactor, ScaleFactor> {
 

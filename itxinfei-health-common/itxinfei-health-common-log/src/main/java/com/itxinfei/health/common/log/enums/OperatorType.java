@@ -3,7 +3,7 @@ package com.itxinfei.health.common.log.enums;
 /**
  * 操作人类别
  *
- * @author ruoyi
+ * @author itxinfei
  */
 public enum OperatorType {
     /**

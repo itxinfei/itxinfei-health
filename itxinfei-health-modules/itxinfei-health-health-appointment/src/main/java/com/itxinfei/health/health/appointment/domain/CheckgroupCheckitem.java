@@ -15,7 +15,7 @@ import java.io.Serializable;
  * <p>MP 不支持联合主键，这里只把 checkgroup_id 声明为 INPUT 主键以满足插入语义，
  * 任何按主键的更新/删除都不使用，一律走条件构造器。
  *
- * @author xinfei
+ * @author itxinfei
  */
 @Data
 @TableName("t_checkgroup_checkitem")

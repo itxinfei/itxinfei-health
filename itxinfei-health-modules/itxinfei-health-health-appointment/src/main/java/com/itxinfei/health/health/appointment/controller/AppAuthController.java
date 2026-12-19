@@ -23,7 +23,7 @@ import org.springframework.web.bind.annotation.RestController;
 /**
  * C 端认证（13 §4.1、R2：独立 controller，不占框架 smsAuthStrategy bean 名）
  *
- * @author xinfei
+ * @author itxinfei
  */
 @Validated
 @RequiredArgsConstructor

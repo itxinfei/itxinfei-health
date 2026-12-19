@@ -10,7 +10,7 @@ import java.util.List;
 /**
  * 题库导入回执（逐行标错，形态同 20 §6 行级回执，09 §6.1）
  *
- * @author xinfei
+ * @author itxinfei
  */
 @Data
 public class QuestionImportVo implements Serializable {

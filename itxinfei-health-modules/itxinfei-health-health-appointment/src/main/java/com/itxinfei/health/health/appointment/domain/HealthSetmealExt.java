@@ -16,7 +16,7 @@ import java.time.LocalDateTime;
  * <p>suitable_desc 仅展示文案，不得作为校验依据（18 E11）；
  * 适用人群四维以 married_limit / has_sex_history 等结构化字段为准（18 E11）。
  *
- * @author xinfei
+ * @author itxinfei
  */
 @Data
 @TableName("t_health_setmeal_ext")

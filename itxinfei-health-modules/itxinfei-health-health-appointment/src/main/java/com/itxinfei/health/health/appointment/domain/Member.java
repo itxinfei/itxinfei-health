@@ -16,7 +16,7 @@ import java.time.LocalDate;
  * <p>本模块仅用于下单时的「姓名 + 身份证」识别与注册（08 §5.3 步骤 4）；
  * 会员管理主入口在 07 号文档模块，创建后如迁移以该处为准。
  *
- * @author xinfei
+ * @author itxinfei
  */
 @Data
 @TableName("t_member")

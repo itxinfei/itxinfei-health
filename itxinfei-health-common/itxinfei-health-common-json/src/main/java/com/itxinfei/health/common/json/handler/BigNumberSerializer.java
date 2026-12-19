@@ -8,7 +8,7 @@ import tools.jackson.databind.ser.jdk.NumberSerializer;
 /**
  * 超出 JS 最大最小值 处理
  *
- * @author Lion Li
+ * @author itxinfei
  */
 @JacksonStdImpl
 public class BigNumberSerializer extends NumberSerializer {

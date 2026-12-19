@@ -8,7 +8,7 @@ import com.itxinfei.health.common.core.utils.StringUtils;
 /**
  * sql操作工具类
  *
- * @author Lion Li
+ * @author itxinfei
  */
 @NoArgsConstructor(access = AccessLevel.PRIVATE)
 public class SqlUtil {

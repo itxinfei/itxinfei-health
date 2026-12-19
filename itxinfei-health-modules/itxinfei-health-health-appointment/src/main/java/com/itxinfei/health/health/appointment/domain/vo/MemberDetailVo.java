@@ -13,7 +13,7 @@ import java.util.List;
  *
  * <p>报告概览段随 B7 报告侧表落地后补充。
  *
- * @author xinfei
+ * @author itxinfei
  */
 @Data
 public class MemberDetailVo implements Serializable {

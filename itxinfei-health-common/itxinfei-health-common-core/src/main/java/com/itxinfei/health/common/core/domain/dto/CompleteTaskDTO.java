@@ -12,7 +12,7 @@ import java.util.Objects;
 /**
  * 办理任务请求对象
  *
- * @author may
+ * @author itxinfei
  */
 @Data
 public class CompleteTaskDTO implements Serializable {

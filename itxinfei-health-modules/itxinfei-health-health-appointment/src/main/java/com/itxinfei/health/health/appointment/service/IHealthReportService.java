@@ -26,7 +26,7 @@ import java.util.List;
 /**
  * 体检报告服务（07 §3.2）
  *
- * @author xinfei
+ * @author itxinfei
  */
 public interface IHealthReportService {
 

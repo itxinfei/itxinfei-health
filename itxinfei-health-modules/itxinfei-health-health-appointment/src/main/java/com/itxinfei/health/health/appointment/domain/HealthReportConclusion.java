@@ -16,7 +16,7 @@ import java.io.Serial;
  *
  * <p>末次语义（18 F7）：同一报告仅一组 final_flag=1，改结论时旧组置 0、新组置 1。
  *
- * @author xinfei
+ * @author itxinfei
  */
 @Data
 @EqualsAndHashCode(callSuper = true)

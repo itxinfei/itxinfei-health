@@ -31,7 +31,7 @@ import java.util.stream.Collectors;
 /**
  * 禁忌规则 服务层处理（08 §4.5、§5.3 步骤 5）
  *
- * @author xinfei
+ * @author itxinfei
  */
 @RequiredArgsConstructor
 @Service

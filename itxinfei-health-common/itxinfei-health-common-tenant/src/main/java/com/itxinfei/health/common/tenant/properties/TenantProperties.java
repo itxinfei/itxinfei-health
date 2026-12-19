@@ -8,7 +8,7 @@ import java.util.List;
 /**
  * 租户 配置属性
  *
- * @author Lion Li
+ * @author itxinfei
  */
 @Data
 @ConfigurationProperties(prefix = "tenant")

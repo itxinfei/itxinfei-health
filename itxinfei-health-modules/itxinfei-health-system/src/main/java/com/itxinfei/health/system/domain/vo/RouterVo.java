@@ -8,7 +8,7 @@ import java.util.List;
 /**
  * 路由配置信息
  *
- * @author Lion Li
+ * @author itxinfei
  */
 @Data
 @JsonInclude(JsonInclude.Include.NON_EMPTY)

@@ -8,7 +8,7 @@ import lombok.NoArgsConstructor;
 /**
  * 脱敏工具类
  *
- * @author AprilWind
+ * @author itxinfei
  */
 @NoArgsConstructor(access = AccessLevel.PRIVATE)
 public class DesensitizedUtils extends DesensitizedUtil {
