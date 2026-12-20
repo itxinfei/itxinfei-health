@@ -216,6 +216,9 @@ npm run dev:h5
 - [README.en.md](README.en.md)：English README；[CHANGELOG.md](CHANGELOG.md)：版本变更。
 - 仓库：[Gitee](https://gitee.com/itxinfei/itxinfei-health) · [GitHub 镜像](https://github.com/itxinfei/itxinfei-health) · [Releases](https://gitee.com/itxinfei/itxinfei-health/releases)。
 
+- [03-编码与接口规范.md](docs/requirements/03-编码与接口规范.md)
+- [02-部署与运维.md](docs/wiki/02-部署与运维.md)
+
 ## 边界与限制
 
 - **演示数据为静态 mock**：危急值实时提醒、报告生成、短信下发、会员与评估计算等在演示环境均由模拟数据驱动；接入真实后端与外部服务（短信、推送、SnailJob、Redis 等）后才具备完整能力。
