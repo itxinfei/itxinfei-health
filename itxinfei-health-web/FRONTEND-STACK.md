@@ -21,7 +21,7 @@
 - [x] pinia 3.0.4 -> **4.1.0**（3->4 跨大版本，peer vue 3.5.11+ 实测满足）
 - [x] element-plus 2.13.5 -> **2.14.9**
 - [x] @vitejs/plugin-vue 6.0.4 -> **6.1.1**
-- [x] @vue/compiler-sfc 3.5.30 -> **3.5.46**（与顶层 vue 同版，xfjy 教训）
+- [x] @vue/compiler-sfc 3.5.30 -> **3.5.46**（与顶层 vue 同版，itxinfei-social 教训）
 - [x] typescript ~5.9.3 -> **6.0.3**（tsconfig 同步 ignoreDeprecations: 6.0）
 - [x] vite 7.3.2 -> **8.4.1**
 - [x] eslint 9.39.1 -> **10.16.0**（flat config + `eslint.config.ts` 实测加载正常；同步升 eslint-plugin-vue 9.33.0 -> **10.12.1**（9.x peer 不支持 eslint 10）、@vue/eslint-config-typescript 14.6.0 -> **14.9.0**）
@@ -35,4 +35,4 @@
 
 1. 一次一队，改完 npm build 验证再进下一队
 2. 全部精确版本号（本项目存量价值在 RuoYi 兼容，^ 写法保留但版本值追上基线）
-3. RuoYi 血统注意 vue-i18n/@intlify 双版本风险（xfjy AGENTS.md §7.3 教训）
+3. RuoYi 血统注意 vue-i18n/@intlify 双版本风险（itxinfei-social AGENTS.md §7.3 教训）
