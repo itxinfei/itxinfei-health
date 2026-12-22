@@ -1,5 +1,5 @@
 /** 服务端接口封装（微信小程序端） */
-export const BASE_URL = 'http://192.168.20.130:8180'
+export const BASE_URL = 'http://192.168.20.88:8180'
 
 export interface ApiResult<T = unknown> {
   code: number

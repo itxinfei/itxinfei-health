@@ -13,6 +13,6 @@
 
 ## 使用
 
-- 接口封装在 `src/utils/request.ts`，`BASE_URL` 当前指向 `http://192.168.20.130:8180`（后端容器），接口接入新后端后替换对应路径即可；后端接口就绪前列表页使用占位数据可预览
+- 接口封装在 `src/utils/request.ts`，`BASE_URL` 当前指向 `http://192.168.20.88:8180`（后端容器），接口接入新后端后替换对应路径即可；后端接口就绪前列表页使用占位数据可预览
 - `manifest.json` 中微信小程序 `appid` 留空，发布前填入自己的 appid
 - HBuilderX 导入本目录即可运行到微信开发者工具；CLI 方式：`npm install && npm run dev:mp-weixin`
