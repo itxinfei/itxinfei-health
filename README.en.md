@@ -1,3 +1,19 @@
+<p align="center">
+  <b>GitHub Pages</b>　
+  <a href="https://itxinfei.github.io/itxinfei-health/"><b>🌐 Website</b></a> ·
+  <a href="https://itxinfei.github.io/itxinfei-health/demo/admin/"><b>🖥 Admin demo</b></a> ·
+  <a href="https://itxinfei.github.io/itxinfei-health/demo/app/"><b>📱 Client app</b></a> ·
+  <a href="https://itxinfei.github.io/itxinfei-health/demo/doctor/"><b>👨‍⚕️ Doctor demo</b></a>
+</p>
+
+<p align="center">
+  <b>Cloudflare Pages</b>　
+  <a href="https://itxinfei-health.pages.dev/"><b>🌐 Website</b></a> ·
+  <a href="https://itxinfei-health.pages.dev/demo/admin/"><b>🖥 Admin demo</b></a> ·
+  <a href="https://itxinfei-health.pages.dev/demo/app/"><b>📱 Client app</b></a> ·
+  <a href="https://itxinfei-health.pages.dev/demo/doctor/"><b>👨‍⚕️ Doctor demo</b></a>
+</p>
+
 # ITXINFEI HEALTH · 心飞健康
 
 [简体中文](README.md) · **English**
@@ -15,9 +31,15 @@
   <img src="https://img.shields.io/badge/Redis-7-DC382D?logo=redis&logoColor=white" alt="Redis">
 </p>
 
-The back office for a medical examination center. From maintaining examination items, assembling packages and scheduling appointments, through to report generation, critical-value alerts and health assessments.
+<p><sub>The demos use static mock data and do not connect to a real backend; access code <code>itxinfei</code>, login <code>admin / 123456</code>. Full functionality needs MySQL / Redis plus the imported schema — see §4.</sub></p>
 
-The foundation is RuoYi-Vue-Plus, but the business layer was rewritten. Examination centers have their own rules: packages are assembled from item groups, appointments respect a daily capacity, any critical value in a report must reach a physician immediately, and a client who finishes a checkup expects an assessment they can actually understand. A generic admin panel gives you none of that.
+---
+
+## Overview
+
+ITXINFEI HEALTH is the back office for a medical examination center, covering the full appointment chain: maintaining examination items, assembling packages and scheduling appointments, then report generation, critical-value alerts and health assessments.
+
+The foundation is RuoYi-Vue-Plus (MIT), but the business layer was rewritten. Examination centers have their own rules: packages are assembled from item groups, appointments respect a daily capacity, any critical value in a report must reach a physician immediately, and a client who finishes a checkup expects an assessment they can actually understand. A generic admin panel gives you none of that.
 
 ## 1. Two business lines
 
@@ -77,6 +99,30 @@ mvn clean package -DskipTests
 ```
 
 Setup and schema import steps are in the [Wiki · Quick Start](docs/wiki/01-快速开始.md); version baseline and repo conventions in [AGENTS.md](AGENTS.md).
+
+## Interface preview
+
+Real captures of the repository's own online demo site (`docs/demo/`, static mock data, no real backend):
+
+<div align="center">
+  <img src="docs/screenshots/demo-admin-01.png" alt="Admin console · dashboard" width="100%">
+</div>
+<p align="center"><sub>Admin console · dashboard</sub></p>
+
+<div align="center">
+  <img src="docs/screenshots/demo-admin-02.png" alt="Admin console · appointments" width="100%">
+</div>
+<p align="center"><sub>Admin console · appointment management</sub></p>
+
+<div align="center">
+  <img src="docs/screenshots/demo-admin-03.png" alt="Admin console · doctor shifts" width="100%">
+</div>
+<p align="center"><sub>Admin console · doctor shifts</sub></p>
+
+<div align="center">
+  <img src="docs/screenshots/demo-admin-04.png" alt="Admin console · prescription review" width="100%">
+</div>
+<p align="center"><sub>Admin console · prescription review</sub></p>
 
 ## 5. License
 
