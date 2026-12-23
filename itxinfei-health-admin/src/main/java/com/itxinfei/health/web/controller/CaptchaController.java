@@ -140,7 +140,7 @@ public class CaptchaController {
         }
         WaveAndCircleCaptcha captcha = new WaveAndCircleCaptcha(160, 60);
         // captcha.setBackground(Color.WHITE); // 不设置就是透明底
-        captcha.setFont(new Font("Arial", Font.BOLD, 45));
+        captcha.setFont(new Font(Font.SANS_SERIF, Font.BOLD, 45));
         captcha.setGenerator(codeGenerator);
         captcha.createCode();
         // 如果是数学验证码，使用SpEL表达式处理验证码结果
