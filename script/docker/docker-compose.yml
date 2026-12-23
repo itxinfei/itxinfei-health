@@ -99,9 +99,9 @@ services:
       SNAIL_PORT: 28080
     volumes:
       # 配置文件
-      - /docker/server1/logs/:/ruoyi/server/logs/
+      - /docker/server1/logs/:/itxinfei-health/server/logs/
       # skywalking 探针
-#      - /docker/skywalking/agent/:/ruoyi/skywalking/agent
+#      - /docker/skywalking/agent/:/itxinfei-health/skywalking/agent
     privileged: true
     network_mode: "host"
 
@@ -115,9 +115,9 @@ services:
       SNAIL_PORT: 28081
     volumes:
       # 配置文件
-      - /docker/server2/logs/:/ruoyi/server/logs/
+      - /docker/server2/logs/:/itxinfei-health/server/logs/
       # skywalking 探针
-#      - /docker/skywalking/agent/:/ruoyi/skywalking/agent
+#      - /docker/skywalking/agent/:/itxinfei-health/skywalking/agent
     privileged: true
     network_mode: "host"
 
@@ -129,7 +129,7 @@ services:
       TZ: Asia/Shanghai
     volumes:
       # 配置文件
-      - /docker/monitor/logs/:/ruoyi/monitor/logs
+      - /docker/monitor/logs/:/itxinfei-health/monitor/logs
     privileged: true
     network_mode: "host"
 
@@ -143,6 +143,6 @@ services:
       - "8800:8800"
       - "17888:17888"
     volumes:
-      - /docker/snailjob/logs/:/ruoyi/snailjob/logs
+      - /docker/snailjob/logs/:/itxinfei-health/snailjob/logs
     privileged: true
     network_mode: "host"

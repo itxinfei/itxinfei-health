@@ -5,11 +5,11 @@ FROM eclipse-temurin:25-jre
 
 LABEL maintainer="Lion Li"
 
-RUN mkdir -p /ruoyi/server/logs \
-    /ruoyi/server/temp \
-    /ruoyi/skywalking/agent
+RUN mkdir -p /itxinfei-health/server/logs \
+    /itxinfei-health/server/temp \
+    /itxinfei-health/skywalking/agent
 
-WORKDIR /ruoyi/server
+WORKDIR /itxinfei-health/server
 
 ENV SERVER_PORT=8080 SNAIL_PORT=28080 LANG=C.UTF-8 LC_ALL=C.UTF-8 JAVA_OPTS=""
 
@@ -25,7 +25,7 @@ ENTRYPOINT java -Djava.security.egd=file:/dev/./urandom -Dserver.port=${SERVER_P
            -Dsnail-job.port=${SNAIL_PORT} \
            # 应用名称 如果想区分集群节点监控 改成不同的名称即可
            #-Dskywalking.agent.service_name=itxinfei-health-server \
-           #-javaagent:/ruoyi/skywalking/agent/skywalking-agent.jar \
+           #-javaagent:/itxinfei-health/skywalking/agent/skywalking-agent.jar \
            -XX:+HeapDumpOnOutOfMemoryError -XX:+UseZGC ${JAVA_OPTS} \
            -jar app.jar
 

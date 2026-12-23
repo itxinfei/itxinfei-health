@@ -5,9 +5,9 @@ FROM eclipse-temurin:25-jre
 
 LABEL maintainer="Lion Li"
 
-RUN mkdir -p /ruoyi/monitor/logs
+RUN mkdir -p /itxinfei-health/monitor/logs
 
-WORKDIR /ruoyi/monitor
+WORKDIR /itxinfei-health/monitor
 
 ENV LANG=C.UTF-8 LC_ALL=C.UTF-8 JAVA_OPTS=""
 

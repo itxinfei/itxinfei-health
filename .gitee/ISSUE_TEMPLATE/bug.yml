@@ -19,7 +19,7 @@ body:
     attributes:
       label: 功能不好用不会用是否已经看过项目文档？
       options:
-        - label: https://plus-doc.dromara.org
+        - label: https://gitee.com/itxinfei/itxinfei-health
           required: true
   - type: checkboxes
     attributes:
