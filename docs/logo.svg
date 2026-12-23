@@ -21,10 +21,10 @@
   </g>
 
   <!-- 品牌文字：心飞健康 -->
-  <text x="96" y="62" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif"
+  <text x="96" y="62" font-family="'Noto Sans SC', 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif"
         font-size="40" font-weight="bold" fill="url(#textGrad)">心飞健康</text>
 
   <!-- 英文副标 -->
-  <text x="98" y="84" font-family="Arial,sans-serif" font-size="14" letter-spacing="4"
+  <text x="98" y="84" font-family="'Noto Sans SC', Arial, sans-serif" font-size="14" letter-spacing="4"
         fill="#7FA8D9">XINFEI HEALTH</text>
 </svg>

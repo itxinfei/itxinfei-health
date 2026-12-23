@@ -312,7 +312,7 @@ onMounted(() => {
   width: 100%;
   text-align: center;
   color: rgba(255, 255, 255, 0.75);
-  font-family: Arial, serif;
+  font-family: 'Noto Sans SC', Arial, serif;
   font-size: 12px;
   letter-spacing: 1px;
 }
