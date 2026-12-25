@@ -20,10 +20,10 @@
 
 <p align="center">
   <b>GitHub Pages</b>　
-  <a href="https://itxinfei.github.io/itxinfei-health/"><b>🌐 官网</b></a> ·
-  <a href="https://itxinfei.github.io/itxinfei-health/demo/admin/"><b>🖥 后台演示</b></a> ·
-  <a href="https://itxinfei.github.io/itxinfei-health/demo/app/"><b>📱 用户端</b></a> ·
-  <a href="https://itxinfei.github.io/itxinfei-health/demo/doctor/"><b>👨‍⚕️ 医生端</b></a>
+  <a href="https://itxinfei-health.pages.dev/"><b>🌐 官网</b></a> ·
+  <a href="https://itxinfei-health.pages.dev/demo/admin/"><b>🖥 后台演示</b></a> ·
+  <a href="https://itxinfei-health.pages.dev/demo/app/"><b>📱 用户端</b></a> ·
+  <a href="https://itxinfei-health.pages.dev/demo/doctor/"><b>👨‍⚕️ 医生端</b></a>
 </p>
 
 <p align="center">
@@ -118,7 +118,7 @@
 </div>
 <p align="center"><sub>管理后台 · 处方审核</sub></p>
 
-在线演示入口：[后台 admin](https://itxinfei.github.io/itxinfei-health/demo/admin/) · [用户端 app](https://itxinfei.github.io/itxinfei-health/demo/app/) · [医生端 doctor](https://itxinfei.github.io/itxinfei-health/demo/doctor/)（Cloudflare 镜像：[admin](https://itxinfei-health.pages.dev/demo/admin/) · [app](https://itxinfei-health.pages.dev/demo/app/) · [doctor](https://itxinfei-health.pages.dev/demo/doctor/)）。
+在线演示入口：[后台 admin](https://itxinfei-health.pages.dev/demo/admin/) · [用户端 app](https://itxinfei-health.pages.dev/demo/app/) · [医生端 doctor](https://itxinfei-health.pages.dev/demo/doctor/)（Cloudflare 镜像：[admin](https://itxinfei-health.pages.dev/demo/admin/) · [app](https://itxinfei-health.pages.dev/demo/app/) · [doctor](https://itxinfei-health.pages.dev/demo/doctor/)）。
 
 ## 系统架构
 
@@ -212,11 +212,11 @@ npm run dev:h5
 
 ### 5. 访问在线演示（无需本地后端）
 
-打开 [GitHub Pages 演示站](https://itxinfei.github.io/itxinfei-health/) 或 [Cloudflare 镜像](https://itxinfei-health.pages.dev/)，输入访问码 `itxinfei`，使用 `admin / 123456` 登录各端。演示站为静态 mock，不连接本地后端。
+打开 [GitHub Pages 演示站](https://itxinfei-health.pages.dev/) 或 [Cloudflare 镜像](https://itxinfei-health.pages.dev/)，输入访问码 `itxinfei`，使用 `admin / 123456` 登录各端。演示站为静态 mock，不连接本地后端。
 
 ## 文档与资源
 
-- [项目官网（GitHub Pages）](https://itxinfei.github.io/itxinfei-health/) · [Cloudflare 镜像](https://itxinfei-health.pages.dev/)
+- [项目官网（GitHub Pages）](https://itxinfei-health.pages.dev/) · [Cloudflare 镜像](https://itxinfei-health.pages.dev/)
 - [docs/wiki/](docs/wiki/)：快速开始、部署与运维等 Wiki 文档（目录）。
 - [docs/demo/](docs/demo/)：admin / app / doctor 三端静态演示站源码。
 - [docs/screenshots/](docs/screenshots/)：后台真实截图。
@@ -275,7 +275,7 @@ Sa-Token 会话默认存 Redis。先确认 Redis 可连通、`application.yml` �
 管理后台 `itxinfei-health-web` 的端口由 `.env` 的 `VITE_APP_PORT` 决定（`vite.config` 读取该变量），接口代理目标见 `vite.config` 与 `.env`；移动端 UniApp 按 `npm run dev:h5` 等脚本启动，端口以 UniApp / Vite 输出为准。
 
 **6. 在线演示站怎么进？**
-访问 [GitHub Pages](https://itxinfei.github.io/itxinfei-health/) 或 [Cloudflare 镜像](https://itxinfei-health.pages.dev/)，输入访问码 `itxinfei`，使用 `admin / 123456` 登录；演示数据为静态 mock，刷新后恢复初始状态。
+访问 [GitHub Pages](https://itxinfei-health.pages.dev/) 或 [Cloudflare 镜像](https://itxinfei-health.pages.dev/)，输入访问码 `itxinfei`，使用 `admin / 123456` 登录；演示数据为静态 mock，刷新后恢复初始状态。
 
 ## 参与贡献
 
