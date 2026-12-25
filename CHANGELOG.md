@@ -2,6 +2,34 @@
 
 格式参考 [Keep a Changelog](https://keepachangelog.com/zh-CN/1.0.0/)，版本号遵循语义化版本。
 
+## [4.0.1] - 2026-12-25
+
+### 修复
+
+- fix: dev 数据源凭据对齐部署手册口径，恢复 admin 冒烟测试
+- fix: IE 提示页字体栈去掉宋体，只保留免费与系统回退字体
+- fix: legacy backend commons-fileupload 1.3.1 → 1.6.0
+- fix: SQL 种子去若依品牌，OSS 凭据桶名与 SnailJob 组名改 itxinfei
+- fix: 容器路径、配置、SQL 种子与前端工具去上游 RuoYi 口径
+- fix: 接口 BASE_URL 由已下线的 130 改到 88
+
+### 文档与维护
+
+- chore: 补齐开源协作基建（CODEOWNERS / dependabot / 行为准则）
+- docs(readme): 开头点明克隆后跑不起来是正常的，避免重复提问
+- build: 加 .mvn/jvm.config 抑制 lombok 在 JDK25 的 Unsafe 弃用告警
+- style: 全站字体改用免费可商用的思源黑体（Noto Sans SC），清除商业字体声明
+- style: 全站字体改用免费可商用的思源黑体（Noto Sans SC），清除商业字体声明
+- chore: 环境变量示例注释路径 xfjk-web 改为现目录 itxinfei-health-web
+- chore: 同步 lockfile（依赖去 ^/~ 钉版后）
+- chore: 前端依赖去 ^/~，钉精确版本
+- docs: 清理旧代号，前端栈说明指向现名仓库
+- docs: 英文 README 补双平台演示入口、界面截图与 Overview
+- chore: 补 itxinfei-health-app 缺失的 package-lock.json
+- chore(security): SCA 依赖版本对齐（httpcore5 5.4.3 / httpclient5 5.6.3 / commons-compress 1.28.0 / poi 6.0.0 / minio 8.6.0 / guava 33.7.2-jre / commons-io 2.22.0 / commons-beanutils 1.11.0 / commons-collections 3.2.2 / httpclient 4.5.14）+ 明文凭据改环境变量注入
+- chore(health): 三方授权 client-secret 明文改星号遮蔽
+
+
 ## [4.0.0] - 2026-12-20
 
 本版汇集 v3.0.0（2026-11-30）之后的全部变更：管理端由若依前端迁移至 plus-ui SFC，并落地预约、订单、禁忌、报告、会员与监控等 B1–B9 批次。
