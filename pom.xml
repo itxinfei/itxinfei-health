@@ -30,7 +30,7 @@
         <fesod.version>2.1.0-incubating</fesod.version>
         <velocity.version>2.4.1</velocity.version>
         <satoken.version>1.46.0</satoken.version>
-        <mybatis-plus.version>3.5.18.1</mybatis-plus.version>
+        <mybatis-plus.version>3.5.19</mybatis-plus.version>
         <p6spy.version>3.9.1</p6spy.version>
         <hutool.version>5.8.48</hutool.version>
         <spring-boot-admin.version>4.0.4</spring-boot-admin.version>
