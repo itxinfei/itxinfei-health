@@ -34,7 +34,7 @@
         <p6spy.version>3.9.1</p6spy.version>
         <hutool.version>5.8.48</hutool.version>
         <spring-boot-admin.version>4.0.4</spring-boot-admin.version>
-        <redisson.version>4.8.0</redisson.version>
+        <redisson.version>4.9.0</redisson.version>
         <lock4j.version>2.2.7</lock4j.version>
         <dynamic-ds.version>4.6.0</dynamic-ds.version>
         <snailjob.version>2.0.2</snailjob.version>
