@@ -10,3 +10,10 @@ This product includes software developed by itxinfei
 及贡献者），例如 common-redis 模块的 PlusSpringCacheManager.java 保留了其原始
 版权声明。该部分原始著作权归原作者所有，本仓 LICENSE 仅覆盖我方改写与新增部分，
 不构成对上游代码的再许可。
+
+管理端底座来源与许可边界：
+
+itxinfei-health-web 子目录源自 RuoYi-Vue-Plus（底座），随该底座以 MIT License 授权，
+完整许可文本见 itxinfei-health-web/LICENSE（The MIT License，Copyright (c) 2019
+RuoYi-Vue-Plus）；该子目录按其目录下 LICENSE 对待，与本仓其余部分的 Apache License 2.0
+边界互不混同。底座原始著作权归其作者所有。
