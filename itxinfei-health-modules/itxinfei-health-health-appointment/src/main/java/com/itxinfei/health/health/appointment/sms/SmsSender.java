@@ -9,7 +9,7 @@ import org.springframework.stereotype.Component;
  * <p>真实短信触达待厂商密钥（17 待确认）；开发/测试环境从服务日志取码完成闭环，
  * 禁止复用框架 /resource/sms/code 接口充当业务验证码。
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 @Slf4j
 @Component

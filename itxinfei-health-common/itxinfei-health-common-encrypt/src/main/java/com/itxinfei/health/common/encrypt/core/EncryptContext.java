@@ -7,7 +7,7 @@ import lombok.Data;
 /**
  * 加密上下文 用于encryptor传递必要的参数。
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @version 4.6.0
  */
 @Data

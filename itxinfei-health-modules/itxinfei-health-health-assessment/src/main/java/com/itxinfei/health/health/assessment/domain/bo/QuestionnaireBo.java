@@ -8,7 +8,7 @@ import java.io.Serializable;
 /**
  * 问卷分页查询条件（09 §6.1）
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 @Data
 public class QuestionnaireBo implements Serializable {

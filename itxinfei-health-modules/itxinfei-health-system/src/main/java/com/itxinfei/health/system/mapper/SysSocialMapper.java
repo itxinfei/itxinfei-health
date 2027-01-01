@@ -7,7 +7,7 @@ import com.itxinfei.health.system.domain.vo.SysSocialVo;
 /**
  * 社会化关系Mapper接口
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 public interface SysSocialMapper extends BaseMapperPlus<SysSocial, SysSocialVo> {
 

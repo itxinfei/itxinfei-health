@@ -16,7 +16,7 @@ import java.util.List;
 /**
  * 社会化关系
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @date 2023-06-16
  */
 @Validated

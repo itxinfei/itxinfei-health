@@ -25,8 +25,8 @@ import java.util.List;
 /**
  * 对象存储配置
  *
- * @author itxinfei
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
+ * @author itxinfei（心飞为你飞）
  * @date 2021-08-13
  */
 @Validated

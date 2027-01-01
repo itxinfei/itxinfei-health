@@ -30,7 +30,7 @@ import java.util.List;
 /**
  * 人群分类与规则（09 §2.12）
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 @Validated
 @RequiredArgsConstructor

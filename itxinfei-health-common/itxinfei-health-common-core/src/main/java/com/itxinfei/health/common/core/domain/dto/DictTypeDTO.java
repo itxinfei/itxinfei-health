@@ -9,7 +9,7 @@ import java.io.Serializable;
 /**
  * 字典类型DTO
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 @Data
 @NoArgsConstructor

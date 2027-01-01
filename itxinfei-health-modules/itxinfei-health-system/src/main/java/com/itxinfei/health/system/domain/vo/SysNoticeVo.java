@@ -15,7 +15,7 @@ import java.util.Date;
 /**
  * 通知公告视图对象 sys_notice
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 @Data
 @AutoMapper(target = SysNotice.class)

@@ -13,7 +13,7 @@ import java.util.concurrent.*;
 /**
  * 线程池配置
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  **/
 @Slf4j
 @AutoConfiguration

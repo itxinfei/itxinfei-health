@@ -18,7 +18,7 @@ import java.nio.charset.StandardCharsets;
 /**
  * 构建可重复读取inputStream的request
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 public class RepeatedlyRequestWrapper extends HttpServletRequestWrapper {
     private final byte[] body;

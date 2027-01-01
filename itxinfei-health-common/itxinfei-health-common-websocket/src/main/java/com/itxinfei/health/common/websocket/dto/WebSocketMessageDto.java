@@ -9,7 +9,7 @@ import java.util.List;
 /**
  * 消息的dto
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 @Data
 public class WebSocketMessageDto implements Serializable {

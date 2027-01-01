@@ -9,7 +9,7 @@ import java.time.LocalDate;
 /**
  * 预约名额视图（08 §5.2 月历口径：date/number/reservations/remain）
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 @Data
 public class OrdersettingVo implements Serializable {

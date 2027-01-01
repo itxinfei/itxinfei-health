@@ -10,7 +10,7 @@ import com.itxinfei.health.common.tenant.core.TenantEntity;
 /**
  * 字典数据表 sys_dict_data
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 
 @Data

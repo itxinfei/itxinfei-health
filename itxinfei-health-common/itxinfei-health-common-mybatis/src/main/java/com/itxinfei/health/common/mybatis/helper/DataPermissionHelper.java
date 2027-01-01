@@ -19,7 +19,7 @@ import java.util.function.Supplier;
 /**
  * 数据权限助手
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @version 3.5.0
  */
 @NoArgsConstructor(access = AccessLevel.PRIVATE)

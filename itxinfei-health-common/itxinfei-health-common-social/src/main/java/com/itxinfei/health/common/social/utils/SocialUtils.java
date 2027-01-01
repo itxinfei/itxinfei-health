@@ -17,7 +17,7 @@ import com.itxinfei.health.common.social.topiam.AuthTopIamRequest;
 /**
  * 认证授权工具类
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 public class SocialUtils  {
 

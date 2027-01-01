@@ -11,7 +11,7 @@ import static java.lang.annotation.RetentionPolicy.RUNTIME;
 /**
  * 自定义枚举校验
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @date 2024-12-09
  */
 @Documented

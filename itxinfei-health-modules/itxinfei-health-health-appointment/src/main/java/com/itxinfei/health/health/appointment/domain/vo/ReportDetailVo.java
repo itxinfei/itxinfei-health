@@ -15,7 +15,7 @@ import java.util.List;
 /**
  * 报告详情（07 §3.2 GET /health/reports/{id}：五段 + 结论条目 + 明细 + 小结 + 危急值）
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 @Data
 public class ReportDetailVo implements Serializable {

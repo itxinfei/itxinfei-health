@@ -17,7 +17,7 @@ import java.util.Date;
 /**
  * 岗位信息视图对象 sys_post
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 @Data
 @ExcelIgnoreUnannotated

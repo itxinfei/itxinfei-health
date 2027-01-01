@@ -9,7 +9,7 @@ import java.time.LocalDate;
 /**
  * 报告分页查询入参（07 §3.2）
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 @Data
 public class ReportQueryBo implements Serializable {

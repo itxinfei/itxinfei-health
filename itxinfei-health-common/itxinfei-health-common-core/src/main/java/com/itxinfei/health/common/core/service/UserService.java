@@ -8,7 +8,7 @@ import java.util.Map;
 /**
  * 通用 用户服务
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 public interface UserService {
 

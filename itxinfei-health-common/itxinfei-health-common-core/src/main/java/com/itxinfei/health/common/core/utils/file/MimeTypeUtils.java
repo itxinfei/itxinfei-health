@@ -3,7 +3,7 @@ package com.itxinfei.health.common.core.utils.file;
 /**
  * 媒体类型工具类
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 public class MimeTypeUtils {
     public static final String IMAGE_PNG = "image/png";

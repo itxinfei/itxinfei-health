@@ -11,7 +11,7 @@ import java.time.LocalDateTime;
 /**
  * 危急值登记入参（07 §3.2 POST /health/reports/{id}/critical、§6.4）
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 @Data
 public class CriticalRegisterBo implements Serializable {

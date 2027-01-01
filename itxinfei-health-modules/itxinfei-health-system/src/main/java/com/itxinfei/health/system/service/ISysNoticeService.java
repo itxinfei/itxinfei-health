@@ -10,7 +10,7 @@ import java.util.List;
 /**
  * 公告 服务层
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 public interface ISysNoticeService {
 

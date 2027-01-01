@@ -34,7 +34,7 @@ import java.util.Set;
 /**
  * 接口文档配置
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 @RequiredArgsConstructor
 @AutoConfiguration(before = SpringDocConfiguration.class)
@@ -126,7 +126,7 @@ public class SpringDocConfig {
     /**
      * 单独使用一个类便于判断 解决springdoc路径拼接重复问题
      *
-     * @author itxinfei
+     * @author itxinfei（心飞为你飞）
      */
     static class PlusPaths extends Paths {
 

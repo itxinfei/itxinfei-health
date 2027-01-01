@@ -7,7 +7,7 @@ import com.itxinfei.health.system.domain.vo.SysTenantPackageVo;
 /**
  * 租户套餐Mapper接口
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 public interface SysTenantPackageMapper extends BaseMapperPlus<SysTenantPackage, SysTenantPackageVo> {
 

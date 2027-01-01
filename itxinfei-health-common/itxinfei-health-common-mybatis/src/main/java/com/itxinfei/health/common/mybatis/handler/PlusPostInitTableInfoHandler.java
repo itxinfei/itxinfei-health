@@ -11,7 +11,7 @@ import com.itxinfei.health.common.core.utils.reflect.ReflectUtils;
  * 修改表信息初始化方式
  * 目前用于全局修改是否使用逻辑删除
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 public class PlusPostInitTableInfoHandler implements PostInitTableInfoHandler {
 

@@ -7,7 +7,7 @@ import java.lang.annotation.*;
 /**
  * 字典格式化
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 @Target({ElementType.FIELD})
 @Retention(RetentionPolicy.RUNTIME)

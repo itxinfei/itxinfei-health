@@ -9,7 +9,7 @@ import java.time.LocalDateTime;
 /**
  * 危急值清单行（07 §6.5 出参；handled/confirmed 由服务端派生）
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 @Data
 public class CriticalLogVo implements Serializable {

@@ -25,7 +25,7 @@ import org.springframework.context.annotation.Primary;
 /**
  * 租户配置类
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 @EnableConfigurationProperties(TenantProperties.class)
 @AutoConfiguration(after = {RedisConfig.class})

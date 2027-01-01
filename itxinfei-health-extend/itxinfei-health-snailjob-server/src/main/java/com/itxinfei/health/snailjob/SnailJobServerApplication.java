@@ -6,7 +6,7 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 /**
  * SnailJob Server 启动程序
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @date 2024-05-17
  */
 @SpringBootApplication

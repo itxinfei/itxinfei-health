@@ -15,7 +15,7 @@ import java.util.List;
 /**
  * 防止XSS攻击的过滤器
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 public class XssFilter implements Filter {
     /**

@@ -7,7 +7,7 @@ import cn.hutool.core.lang.RegexPool;
  * <p>
  * 常用正则表达式集合，更多正则见: https://any86.github.io/any-rule/
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 public interface RegexConstants extends RegexPool {
 

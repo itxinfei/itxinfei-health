@@ -11,7 +11,7 @@ import org.springframework.context.annotation.Primary;
 /**
  * 短信配置类
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 @AutoConfiguration(after = {DataRedisAutoConfiguration.class})
 public class SmsAutoConfiguration {

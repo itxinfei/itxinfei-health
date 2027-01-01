@@ -12,7 +12,7 @@ import java.util.concurrent.ConcurrentHashMap;
 /**
  * WebSocketSession 用于保存当前所有在线的会话信息
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 @NoArgsConstructor(access = AccessLevel.PRIVATE)
 public class WebSocketSessionHolder {

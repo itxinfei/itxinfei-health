@@ -8,7 +8,7 @@ import java.io.Serializable;
 /**
  * C 端登录返回（05 §4 / 13 §4.1：accessToken/expireIn/clientId）
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 @Data
 public class AppLoginVo implements Serializable {

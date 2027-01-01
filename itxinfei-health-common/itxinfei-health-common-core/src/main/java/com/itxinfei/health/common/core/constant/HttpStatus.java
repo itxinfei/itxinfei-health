@@ -3,7 +3,7 @@ package com.itxinfei.health.common.core.constant;
 /**
  * 返回状态码
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 public interface HttpStatus {
     /**

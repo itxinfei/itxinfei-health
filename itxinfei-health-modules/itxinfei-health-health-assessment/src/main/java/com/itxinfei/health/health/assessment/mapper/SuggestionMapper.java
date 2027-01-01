@@ -6,7 +6,7 @@ import com.itxinfei.health.health.assessment.domain.Suggestion;
 /**
  * 评估建议 数据层（09 §2.10）
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 public interface SuggestionMapper extends BaseMapperPlus<Suggestion, Suggestion> {
 

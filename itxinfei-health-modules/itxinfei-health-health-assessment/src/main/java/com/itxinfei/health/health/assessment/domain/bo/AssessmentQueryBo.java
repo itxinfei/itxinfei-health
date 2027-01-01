@@ -9,7 +9,7 @@ import java.time.LocalDate;
 /**
  * 评估记录查询条件（09 §6.1；统计区间入参 beginDate/endDate 由服务端解析为闭区间）
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 @Data
 public class AssessmentQueryBo implements Serializable {

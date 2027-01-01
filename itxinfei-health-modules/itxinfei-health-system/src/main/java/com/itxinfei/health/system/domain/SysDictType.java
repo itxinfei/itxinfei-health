@@ -9,7 +9,7 @@ import lombok.EqualsAndHashCode;
 /**
  * 字典类型表 sys_dict_type
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 
 @Data

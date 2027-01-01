@@ -16,7 +16,7 @@ import java.time.LocalDateTime;
 /**
  * 问卷/量表定义 t_health_questionnaire（09 §2.1）
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 @Data
 @EqualsAndHashCode(callSuper = true)

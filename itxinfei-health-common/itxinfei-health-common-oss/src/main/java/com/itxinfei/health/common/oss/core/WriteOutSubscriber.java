@@ -5,7 +5,7 @@ import java.io.IOException;
 /**
  * 写出订阅器
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 @FunctionalInterface
 public interface WriteOutSubscriber<T> {

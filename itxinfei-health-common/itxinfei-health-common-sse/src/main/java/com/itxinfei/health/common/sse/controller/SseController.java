@@ -16,7 +16,7 @@ import org.springframework.web.servlet.mvc.method.annotation.SseEmitter;
 /**
  * SSE 控制器
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 @RestController
 @ConditionalOnProperty(value = "sse.enabled", havingValue = "true")

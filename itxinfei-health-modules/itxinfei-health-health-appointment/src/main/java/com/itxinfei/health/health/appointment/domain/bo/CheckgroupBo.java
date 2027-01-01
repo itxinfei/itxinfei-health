@@ -13,7 +13,7 @@ import java.util.List;
 /**
  * 检查组业务对象（新增/编辑/查询共用）
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 @Data
 @AutoMapper(target = Checkgroup.class, reverseConvertGenerate = false)

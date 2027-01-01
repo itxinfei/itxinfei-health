@@ -13,7 +13,7 @@ import java.nio.charset.StandardCharsets;
 /**
  * 加密响应参数包装类
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 public class EncryptResponseBodyWrapper extends HttpServletResponseWrapper {
 

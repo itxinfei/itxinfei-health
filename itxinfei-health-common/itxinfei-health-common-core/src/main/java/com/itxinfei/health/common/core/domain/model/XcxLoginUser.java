@@ -9,7 +9,7 @@ import java.io.Serial;
 /**
  * 小程序登录用户身份权限
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 @Data
 @EqualsAndHashCode(callSuper = true)

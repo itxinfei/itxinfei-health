@@ -9,7 +9,7 @@ import java.util.List;
 /**
  * 禁忌试算结果（08 §6.2：pass/hitCount/hits/warns/delays）
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 @Data
 public class ForbidCheckVo implements Serializable {

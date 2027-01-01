@@ -14,7 +14,7 @@ import java.io.Serial;
 /**
  * 评估建议 t_health_suggestion（09 §2.10）
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 @Data
 @EqualsAndHashCode(callSuper = true)

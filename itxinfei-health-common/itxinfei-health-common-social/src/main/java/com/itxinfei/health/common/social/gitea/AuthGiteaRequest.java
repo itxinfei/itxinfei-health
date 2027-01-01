@@ -15,7 +15,7 @@ import com.itxinfei.health.common.core.utils.SpringUtils;
 import com.itxinfei.health.common.json.utils.JsonUtils;
 
 /**
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 @Slf4j
 public class AuthGiteaRequest extends AuthDefaultRequest {

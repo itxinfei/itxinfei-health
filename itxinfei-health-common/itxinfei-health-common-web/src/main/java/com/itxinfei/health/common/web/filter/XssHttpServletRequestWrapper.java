@@ -22,7 +22,7 @@ import java.util.Map;
 /**
  * XSS过滤处理
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 public class XssHttpServletRequestWrapper extends HttpServletRequestWrapper {
     /**

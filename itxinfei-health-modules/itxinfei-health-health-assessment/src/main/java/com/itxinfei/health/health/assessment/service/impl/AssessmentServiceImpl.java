@@ -78,7 +78,7 @@ import java.util.stream.Collectors;
 /**
  * 评估记录 服务层处理（09 §5：提交作答 → 算分 → 结论建议 → 人群归类，单事务）
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 @Slf4j
 @RequiredArgsConstructor

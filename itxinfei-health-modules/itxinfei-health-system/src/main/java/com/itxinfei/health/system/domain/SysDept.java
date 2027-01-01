@@ -15,7 +15,7 @@ import java.util.List;
 /**
  * 部门表 sys_dept
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 
 @Data

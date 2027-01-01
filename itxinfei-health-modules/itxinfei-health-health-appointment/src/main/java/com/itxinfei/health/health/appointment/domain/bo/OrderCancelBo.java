@@ -10,7 +10,7 @@ import java.io.Serializable;
 /**
  * 取消订单入参（08 §5.6：reason 必填 ≤255）
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 @Data
 public class OrderCancelBo implements Serializable {

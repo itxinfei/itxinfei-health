@@ -13,7 +13,7 @@ import java.util.concurrent.TimeUnit;
 /**
  * 缓存配置
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 @AutoConfiguration
 @EnableCaching

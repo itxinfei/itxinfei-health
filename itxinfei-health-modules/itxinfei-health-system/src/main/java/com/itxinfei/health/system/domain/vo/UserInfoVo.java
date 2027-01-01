@@ -7,7 +7,7 @@ import java.util.Set;
 /**
  * 登录用户信息
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 @Data
 public class UserInfoVo {

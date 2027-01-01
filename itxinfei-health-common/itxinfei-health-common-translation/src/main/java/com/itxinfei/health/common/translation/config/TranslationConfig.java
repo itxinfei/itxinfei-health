@@ -10,7 +10,7 @@ import java.util.List;
 /**
  * 翻译模块配置类
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 @AutoConfiguration
 public class TranslationConfig {

@@ -9,7 +9,7 @@ import java.time.LocalDate;
 /**
  * 历年同项趋势行（07 §3.1 GET /health/members/{id}/compare，18 D11/G1）
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 @Data
 public class ReportCompareVo implements Serializable {

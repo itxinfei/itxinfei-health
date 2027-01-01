@@ -6,7 +6,7 @@ import com.itxinfei.health.health.appointment.domain.HealthOrderLog;
 /**
  * 订单流水 数据层（只插入不更新，08 §2.9）
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 public interface HealthOrderLogMapper extends BaseMapperPlus<HealthOrderLog, HealthOrderLog> {
 

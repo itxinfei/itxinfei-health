@@ -5,7 +5,7 @@ import lombok.Data;
 /**
  * 当前在线会话
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 @Data
 public class SysUserOnline {

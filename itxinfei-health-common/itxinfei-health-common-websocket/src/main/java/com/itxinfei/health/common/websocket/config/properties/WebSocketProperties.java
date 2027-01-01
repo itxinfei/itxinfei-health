@@ -6,7 +6,7 @@ import org.springframework.boot.context.properties.ConfigurationProperties;
 /**
  * WebSocket 配置项
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 @ConfigurationProperties("websocket")
 @Data

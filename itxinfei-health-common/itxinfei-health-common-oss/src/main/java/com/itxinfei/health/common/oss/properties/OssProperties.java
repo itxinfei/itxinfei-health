@@ -5,7 +5,7 @@ import lombok.Data;
 /**
  * OSS对象存储 配置属性
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 @Data
 public class OssProperties {

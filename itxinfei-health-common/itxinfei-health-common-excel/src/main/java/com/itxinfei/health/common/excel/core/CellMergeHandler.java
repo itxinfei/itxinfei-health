@@ -17,7 +17,7 @@ import java.util.*;
 /**
  * 单元格合并处理器
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 public class CellMergeHandler {
 

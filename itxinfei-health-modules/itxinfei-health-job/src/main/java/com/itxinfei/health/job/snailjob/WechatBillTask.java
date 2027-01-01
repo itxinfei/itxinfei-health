@@ -16,7 +16,7 @@ import java.math.BigDecimal;
  * DAG工作流任务-模拟微信账单任务
  * <a href="https://juejin.cn/post/7487860254114644019"></a>
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 @Component
 @JobExecutor(name = "wechatBillTask")

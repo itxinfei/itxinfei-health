@@ -10,7 +10,7 @@ import java.util.regex.Pattern;
  * <p>初始化的时候将正则表达式加入缓存池当中</p>
  * <p>提高正则表达式的性能，避免重复编译相同的正则表达式</p>
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 public class RegexPatternPoolFactory extends PatternPool {
 

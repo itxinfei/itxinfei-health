@@ -3,7 +3,7 @@ package com.itxinfei.health.common.translation.constant;
 /**
  * 翻译常量
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 public interface TransConstant {
 

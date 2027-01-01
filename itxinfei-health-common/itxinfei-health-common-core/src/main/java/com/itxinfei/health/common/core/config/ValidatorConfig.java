@@ -13,7 +13,7 @@ import java.util.Properties;
 /**
  * 校验框架配置类
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 @AutoConfiguration(before = ValidationAutoConfiguration.class)
 public class ValidatorConfig {

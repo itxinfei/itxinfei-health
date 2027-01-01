@@ -3,7 +3,7 @@ package com.itxinfei.health.common.core.constant;
 /**
  * 全局的key常量 (业务无关的key)
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 public interface GlobalConstants {
 

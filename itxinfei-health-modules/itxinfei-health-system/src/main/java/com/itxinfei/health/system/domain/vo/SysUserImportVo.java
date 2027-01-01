@@ -12,7 +12,7 @@ import java.io.Serializable;
 /**
  * 用户对象导入VO
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 
 @Data

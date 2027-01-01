@@ -17,7 +17,7 @@ import com.itxinfei.health.system.domain.SysMenu;
 /**
  * 菜单权限业务对象 sys_menu
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 
 @Data

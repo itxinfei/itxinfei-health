@@ -33,7 +33,7 @@ import org.springframework.stereotype.Service;
 /**
  * 短信认证策略
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 @Slf4j
 @Service("sms" + IAuthStrategy.BASE_NAME)

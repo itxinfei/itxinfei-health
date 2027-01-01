@@ -19,7 +19,7 @@ import me.zhyd.oauth.utils.UrlBuilder;
  * 企业微信登录父类
  * </p>
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 1.15.9
  */
 public abstract class AbstractAuthWeChatEnterpriseRequest extends AuthDefaultRequest {

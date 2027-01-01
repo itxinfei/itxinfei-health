@@ -9,7 +9,7 @@ import java.util.List;
 /**
  * 禁忌规则 服务层（08 §4.5、§5.3 步骤 5）
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 public interface IForbidService {
 

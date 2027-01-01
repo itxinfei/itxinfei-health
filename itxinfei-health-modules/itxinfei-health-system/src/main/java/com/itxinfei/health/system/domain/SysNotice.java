@@ -10,7 +10,7 @@ import lombok.EqualsAndHashCode;
 /**
  * 通知公告表 sys_notice
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 @Data
 @EqualsAndHashCode(callSuper = true)

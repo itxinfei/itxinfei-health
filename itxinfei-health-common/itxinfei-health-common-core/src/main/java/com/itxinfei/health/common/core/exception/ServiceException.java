@@ -11,7 +11,7 @@ import java.io.Serial;
 /**
  * 业务异常（支持占位符 {} ）
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 @Data
 @EqualsAndHashCode(callSuper = true)

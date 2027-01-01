@@ -11,7 +11,7 @@ import java.lang.annotation.Target;
 /**
  * 字典项校验注解
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 @Constraint(validatedBy = DictPatternValidator.class)
 @Target({ElementType.FIELD, ElementType.PARAMETER})

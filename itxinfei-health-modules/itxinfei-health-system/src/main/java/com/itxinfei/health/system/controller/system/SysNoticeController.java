@@ -20,7 +20,7 @@ import org.springframework.web.bind.annotation.*;
 /**
  * 公告 信息操作处理
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 @Validated
 @RequiredArgsConstructor

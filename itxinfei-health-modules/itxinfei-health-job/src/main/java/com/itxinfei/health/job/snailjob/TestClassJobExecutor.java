@@ -6,7 +6,7 @@ import com.aizuda.snailjob.model.dto.ExecuteResult;
 import org.springframework.stereotype.Component;
 
 /**
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @date 2024-05-17
  */
 @Component

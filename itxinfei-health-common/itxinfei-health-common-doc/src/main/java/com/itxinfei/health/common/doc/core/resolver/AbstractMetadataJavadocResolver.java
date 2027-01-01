@@ -14,7 +14,7 @@ import java.util.function.Supplier;
  * 抽象元数据 Javadoc 解析器
  *
  * @param <M> 元数据类型
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 public abstract class AbstractMetadataJavadocResolver<M> implements JavadocResolver {
 

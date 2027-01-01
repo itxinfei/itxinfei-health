@@ -10,7 +10,7 @@ import java.io.Serializable;
  *
  * <p>ossId 落库到 t_setmeal.img，url 供页面立即回显。
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 @Data
 public class SetmealImageVo implements Serializable {

@@ -10,7 +10,7 @@ import java.util.List;
 /**
  * 人群分类 服务层（09 §2.12）
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 public interface ICrowdService {
 

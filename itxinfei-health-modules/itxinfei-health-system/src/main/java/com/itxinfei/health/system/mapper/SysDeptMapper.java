@@ -16,7 +16,7 @@ import java.util.List;
 /**
  * 部门管理 数据层
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 public interface SysDeptMapper extends BaseMapperPlus<SysDept, SysDeptVo> {
 

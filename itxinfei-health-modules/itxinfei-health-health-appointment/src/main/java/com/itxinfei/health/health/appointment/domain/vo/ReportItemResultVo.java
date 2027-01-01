@@ -8,7 +8,7 @@ import java.io.Serializable;
 /**
  * 单项结果录入响应（07 §6.2：判定结果即时回显）
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 @Data
 public class ReportItemResultVo implements Serializable {

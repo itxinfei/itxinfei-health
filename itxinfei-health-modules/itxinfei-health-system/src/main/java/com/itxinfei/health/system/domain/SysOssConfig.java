@@ -9,7 +9,7 @@ import com.itxinfei.health.common.mybatis.core.domain.BaseEntity;
 /**
  * 对象存储配置对象 sys_oss_config
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 @Data
 @EqualsAndHashCode(callSuper = true)

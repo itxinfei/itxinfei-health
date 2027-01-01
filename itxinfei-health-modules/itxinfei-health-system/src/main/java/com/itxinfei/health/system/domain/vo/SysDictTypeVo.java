@@ -16,7 +16,7 @@ import java.util.Date;
 /**
  * 字典类型视图对象 sys_dict_type
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 @Data
 @ExcelIgnoreUnannotated

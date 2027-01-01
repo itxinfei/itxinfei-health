@@ -7,7 +7,7 @@ import com.itxinfei.health.system.domain.vo.SysOperLogVo;
 /**
  * 操作日志 数据层
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 public interface SysOperLogMapper extends BaseMapperPlus<SysOperLog, SysOperLogVo> {
 

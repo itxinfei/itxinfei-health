@@ -12,7 +12,7 @@ import com.itxinfei.health.system.domain.SysDictData;
 /**
  * 字典数据业务对象 sys_dict_data
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 
 @Data

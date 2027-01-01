@@ -15,7 +15,7 @@ import java.util.Set;
 /**
  * 菜单表 数据层
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 public interface SysMenuMapper extends BaseMapperPlus<SysMenu, SysMenuVo> {
 

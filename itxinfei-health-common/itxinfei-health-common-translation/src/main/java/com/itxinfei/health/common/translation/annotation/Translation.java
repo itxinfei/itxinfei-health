@@ -5,7 +5,7 @@ import java.lang.annotation.*;
 /**
  * 通用翻译注解
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 @Retention(RetentionPolicy.RUNTIME)
 @Target({ElementType.FIELD, ElementType.METHOD})

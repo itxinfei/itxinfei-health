@@ -7,7 +7,7 @@ import com.itxinfei.health.health.appointment.domain.vo.SetmealVo;
 /**
  * 套餐 数据层
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 public interface SetmealMapper extends BaseMapperPlus<Setmeal, SetmealVo> {
 

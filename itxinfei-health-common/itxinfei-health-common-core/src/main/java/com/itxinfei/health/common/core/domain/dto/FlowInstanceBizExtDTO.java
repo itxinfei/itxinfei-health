@@ -8,7 +8,7 @@ import java.io.Serializable;
 /**
  * 流程实例业务扩展对象
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @date 2025-08-05
  */
 @Data

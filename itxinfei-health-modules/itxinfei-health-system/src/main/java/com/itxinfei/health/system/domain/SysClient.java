@@ -10,7 +10,7 @@ import java.io.Serial;
 /**
  * 授权管理对象 sys_client
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @date 2023-05-15
  */
 @Data

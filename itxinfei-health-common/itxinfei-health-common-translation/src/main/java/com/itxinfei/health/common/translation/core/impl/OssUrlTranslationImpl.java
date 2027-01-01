@@ -9,7 +9,7 @@ import lombok.AllArgsConstructor;
 /**
  * OSS翻译实现
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 @AllArgsConstructor
 @TranslationType(type = TransConstant.OSS_ID_TO_URL)

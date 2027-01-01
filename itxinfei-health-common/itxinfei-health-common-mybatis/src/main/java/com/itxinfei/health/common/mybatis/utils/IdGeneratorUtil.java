@@ -9,7 +9,7 @@ import com.itxinfei.health.common.core.utils.SpringUtils;
 /**
  * ID 生成工具类
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 @NoArgsConstructor(access = AccessLevel.PRIVATE)
 public final class IdGeneratorUtil {

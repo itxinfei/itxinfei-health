@@ -8,7 +8,7 @@ import java.lang.annotation.*;
  * 一个注解只能对应一个模板
  * </p>
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @version 3.5.0
  */
 @Target(ElementType.METHOD)

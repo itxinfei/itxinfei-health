@@ -14,7 +14,7 @@ import java.util.List;
 /**
  * 检查项视图对象
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 @Data
 @AutoMapper(target = Checkitem.class)

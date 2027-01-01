@@ -7,7 +7,7 @@ import com.itxinfei.health.health.appointment.domain.HealthSetmealExt;
 /**
  * 套餐扩展 数据层（08 §2.5）
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 public interface HealthSetmealExtMapper extends BaseMapperPlus<HealthSetmealExt, HealthSetmealExt> {
 

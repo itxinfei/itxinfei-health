@@ -15,7 +15,7 @@ import java.util.Map;
  * <p>参考文档：<a href="https://mapstruct.plus/introduction/quick-start.html">mapstruct-plus</a></p>
  *
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 @NoArgsConstructor(access = AccessLevel.PRIVATE)
 public class MapstructUtils {

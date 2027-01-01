@@ -17,7 +17,7 @@ import java.util.List;
  *
  * <p>t_checkitem 是冻结表、无审计列，故不继承框架 BaseEntity。
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 @Data
 @AutoMapper(target = Checkitem.class, reverseConvertGenerate = false)

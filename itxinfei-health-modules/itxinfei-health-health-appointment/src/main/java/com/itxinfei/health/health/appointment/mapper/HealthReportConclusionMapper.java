@@ -6,7 +6,7 @@ import com.itxinfei.health.health.appointment.domain.HealthReportConclusion;
 /**
  * HealthReportConclusion 数据层
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 public interface HealthReportConclusionMapper extends BaseMapperPlus<HealthReportConclusion, HealthReportConclusion> {
 

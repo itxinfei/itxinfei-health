@@ -10,7 +10,7 @@ import java.util.Map;
 /**
  * 通用 工作流服务
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 public interface WorkflowService {
 

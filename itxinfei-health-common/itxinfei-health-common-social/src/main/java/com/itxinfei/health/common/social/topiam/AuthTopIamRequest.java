@@ -24,7 +24,7 @@ import static com.itxinfei.health.common.social.topiam.AuthTopIamSource.TOPIAM;
 /**
  * TopIAM 认证请求
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 2024-01-06
  */
 @Slf4j

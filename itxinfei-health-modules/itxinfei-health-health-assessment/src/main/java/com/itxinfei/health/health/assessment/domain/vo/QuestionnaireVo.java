@@ -10,7 +10,7 @@ import java.util.List;
 /**
  * 问卷详情 VO（附题目数/因子数/规则数统计，09 §6.1；C 端详情附题目列表，09 §6.2）
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 @Data
 @EqualsAndHashCode(callSuper = true)

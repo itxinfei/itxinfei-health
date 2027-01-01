@@ -15,7 +15,7 @@ import java.math.BigDecimal;
 /**
  * 评估因子得分 t_health_assessment_factor（09 §2.9）
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 @Data
 @EqualsAndHashCode(callSuper = true)

@@ -16,7 +16,7 @@ import org.springframework.context.annotation.Bean;
 /**
  * 加解密配置
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @version 4.6.0
  */
 @AutoConfiguration(after = MybatisPlusAutoConfiguration.class)

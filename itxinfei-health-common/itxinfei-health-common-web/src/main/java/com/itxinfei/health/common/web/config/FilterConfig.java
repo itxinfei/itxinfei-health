@@ -14,7 +14,7 @@ import org.springframework.context.annotation.Bean;
 /**
  * Filter配置
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 @AutoConfiguration
 @EnableConfigurationProperties(XssProperties.class)

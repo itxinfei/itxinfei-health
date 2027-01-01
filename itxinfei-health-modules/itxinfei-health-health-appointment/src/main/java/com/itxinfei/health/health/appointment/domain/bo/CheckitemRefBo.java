@@ -10,7 +10,7 @@ import java.math.BigDecimal;
 /**
  * 参考区间入参（08 §2.3、§4.1 refs 子资源）
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 @Data
 public class CheckitemRefBo implements Serializable {

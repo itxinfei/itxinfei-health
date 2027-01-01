@@ -9,7 +9,7 @@ import java.util.function.Function;
 /**
  * 对象工具类
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 @NoArgsConstructor(access = AccessLevel.PRIVATE)
 public class ObjectUtils extends ObjectUtil {

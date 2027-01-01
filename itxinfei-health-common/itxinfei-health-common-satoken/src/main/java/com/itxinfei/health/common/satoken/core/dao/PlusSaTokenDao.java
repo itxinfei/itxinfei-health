@@ -19,7 +19,7 @@ import java.util.concurrent.TimeUnit;
  * <p>
  * SaTokenDaoBySessionFollowObject 是 SaTokenDao 子集简化了session方法处理
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 public class PlusSaTokenDao implements SaTokenDaoBySessionFollowObject {
 

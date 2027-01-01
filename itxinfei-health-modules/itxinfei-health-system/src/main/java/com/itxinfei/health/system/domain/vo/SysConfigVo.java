@@ -16,7 +16,7 @@ import java.util.Date;
 /**
  * 参数配置视图对象 sys_config
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 @Data
 @ExcelIgnoreUnannotated

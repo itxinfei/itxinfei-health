@@ -9,7 +9,7 @@ import java.io.Serializable;
 /**
  * 抄送
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 @Data
 public class FlowCopyDTO implements Serializable {

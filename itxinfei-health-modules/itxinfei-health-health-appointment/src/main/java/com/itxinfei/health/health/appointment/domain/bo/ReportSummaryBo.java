@@ -10,7 +10,7 @@ import java.util.List;
 /**
  * 总检提交入参（07 §3.2 PUT /health/reports/{id}/summary、§6.3）
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 @Data
 public class ReportSummaryBo implements Serializable {

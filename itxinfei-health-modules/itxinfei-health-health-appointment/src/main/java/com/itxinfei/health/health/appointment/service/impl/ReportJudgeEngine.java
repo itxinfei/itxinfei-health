@@ -22,7 +22,7 @@ import java.util.List;
  *
  * <p>判定值只由本引擎产出，前端传入的 abnormalFlag 仅对文本/影像项生效（07 §7）。
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 @Slf4j
 @RequiredArgsConstructor

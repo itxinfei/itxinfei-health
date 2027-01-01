@@ -3,7 +3,7 @@ package com.itxinfei.health.common.core.constant;
 /**
  * 系统常量信息
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 public interface SystemConstants {
 

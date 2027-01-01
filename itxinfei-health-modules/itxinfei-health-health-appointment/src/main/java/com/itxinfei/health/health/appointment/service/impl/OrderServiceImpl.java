@@ -52,7 +52,7 @@ import static com.itxinfei.health.health.appointment.service.impl.OrderFlowState
  *
  * <p>名额增减一律走条件更新（08 §12 禁止先查后改）。
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 @RequiredArgsConstructor
 @Service

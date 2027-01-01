@@ -27,7 +27,7 @@ import org.springframework.stereotype.Service;
 /**
  * 注册校验方法
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 @RequiredArgsConstructor
 @Service

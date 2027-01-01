@@ -6,7 +6,7 @@ import me.zhyd.oauth.request.AuthDefaultRequest;
 /**
  * Oauth2 默认接口说明
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  *
  */
 public enum AuthMaxKeySource implements AuthSource {

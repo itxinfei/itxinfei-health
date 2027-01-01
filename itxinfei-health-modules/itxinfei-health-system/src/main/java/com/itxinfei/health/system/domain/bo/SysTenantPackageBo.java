@@ -14,7 +14,7 @@ import com.itxinfei.health.common.mybatis.core.domain.BaseEntity;
 /**
  * 租户套餐业务对象 sys_tenant_package
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 
 @Data

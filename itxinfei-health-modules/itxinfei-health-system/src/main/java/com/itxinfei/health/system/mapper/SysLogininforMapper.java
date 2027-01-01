@@ -7,7 +7,7 @@ import com.itxinfei.health.system.domain.vo.SysLogininforVo;
 /**
  * 系统访问日志情况信息 数据层
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 public interface SysLogininforMapper extends BaseMapperPlus<SysLogininfor, SysLogininforVo> {
 

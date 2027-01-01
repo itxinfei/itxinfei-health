@@ -22,7 +22,7 @@ import java.util.Date;
 /**
  * 通用配置
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 @AutoConfiguration
 public class ResourcesConfig implements WebMvcConfigurer {

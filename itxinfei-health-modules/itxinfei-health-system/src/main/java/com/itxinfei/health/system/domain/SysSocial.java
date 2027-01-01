@@ -11,7 +11,7 @@ import java.io.Serial;
 /**
  * 社会化关系对象 sys_social
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 @Data
 @EqualsAndHashCode(callSuper = true)

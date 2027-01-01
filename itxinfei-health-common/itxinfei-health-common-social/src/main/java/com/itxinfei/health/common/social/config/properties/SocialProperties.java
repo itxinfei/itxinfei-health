@@ -9,7 +9,7 @@ import java.util.Map;
 /**
  * Social 配置属性
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 @Data
 @Component

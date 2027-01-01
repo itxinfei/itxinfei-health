@@ -10,7 +10,7 @@ import java.util.List;
 /**
  * 结论条目入参（07 §2.9、§5.4）
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 @Data
 public class ReportConclusionBo implements Serializable {

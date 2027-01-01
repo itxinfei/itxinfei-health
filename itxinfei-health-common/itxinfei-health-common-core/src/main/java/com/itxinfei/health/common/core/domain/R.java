@@ -10,7 +10,7 @@ import java.io.Serializable;
 /**
  * 响应信息主体
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 @Data
 @NoArgsConstructor

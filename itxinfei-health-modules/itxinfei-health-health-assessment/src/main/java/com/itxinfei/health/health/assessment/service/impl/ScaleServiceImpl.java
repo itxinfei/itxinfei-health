@@ -23,7 +23,7 @@ import java.util.Set;
 /**
  * 量表因子/规则/阈值配置 服务层处理（09 §2.4~§2.6）
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 @RequiredArgsConstructor
 @Service

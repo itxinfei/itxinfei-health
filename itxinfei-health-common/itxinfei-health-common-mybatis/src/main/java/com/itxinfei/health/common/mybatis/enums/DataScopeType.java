@@ -18,7 +18,7 @@ import com.itxinfei.health.common.mybatis.helper.DataPermissionHelper;
  * 如需扩展服务，可以通过 ISysDataScopeService 自行编写
  * </p>
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @version 3.5.0
  */
 @Getter

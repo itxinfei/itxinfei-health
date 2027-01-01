@@ -35,7 +35,7 @@ import java.io.IOException;
 /**
  * 全局异常处理器
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 @Slf4j
 @RestControllerAdvice

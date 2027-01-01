@@ -16,7 +16,7 @@ import java.math.BigDecimal;
  * <p>img 列原存七牛文件名，新系统存框架 OSS 对象主键 ossId 字符串；
  * 列宽 varchar(128) 足够，语义等价，不改结构（03 §10、04 §2）。
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 @Data
 @TableName("t_setmeal")

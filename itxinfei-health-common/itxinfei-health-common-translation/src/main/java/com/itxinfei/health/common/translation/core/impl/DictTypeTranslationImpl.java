@@ -10,7 +10,7 @@ import lombok.AllArgsConstructor;
 /**
  * 字典翻译实现
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 @AllArgsConstructor
 @TranslationType(type = TransConstant.DICT_TYPE_TO_LABEL)

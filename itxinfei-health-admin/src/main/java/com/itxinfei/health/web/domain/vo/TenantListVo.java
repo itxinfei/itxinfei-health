@@ -7,7 +7,7 @@ import lombok.Data;
 /**
  * 租户列表
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 @Data
 @AutoMapper(target = SysTenantVo.class)

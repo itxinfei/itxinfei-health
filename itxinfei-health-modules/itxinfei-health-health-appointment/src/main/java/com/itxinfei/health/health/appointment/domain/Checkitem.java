@@ -15,7 +15,7 @@ import java.math.BigDecimal;
  *
  * <p>列名全小写但表内混用驼峰列，按 03 §2.1 每个字段显式标注 @TableField。
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 @Data
 @TableName("t_checkitem")

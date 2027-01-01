@@ -21,7 +21,7 @@ import java.util.Map;
 /**
  * 新版钉钉二维码登录
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @since 1.16.7
  */
 public class AuthDingTalkV2Request extends AuthDefaultRequest {

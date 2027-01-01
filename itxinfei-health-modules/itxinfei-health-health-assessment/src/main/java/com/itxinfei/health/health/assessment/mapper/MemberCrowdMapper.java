@@ -6,7 +6,7 @@ import com.itxinfei.health.health.assessment.domain.MemberCrowd;
 /**
  * 会员-人群关联 数据层（09 §2.12）
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 public interface MemberCrowdMapper extends BaseMapperPlus<MemberCrowd, MemberCrowd> {
 

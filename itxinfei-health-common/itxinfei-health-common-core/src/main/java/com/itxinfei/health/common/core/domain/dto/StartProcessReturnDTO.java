@@ -9,7 +9,7 @@ import java.io.Serializable;
 /**
  * 启动流程返回对象
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 @Data
 public class StartProcessReturnDTO implements Serializable {

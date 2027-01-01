@@ -15,7 +15,7 @@ import java.util.Date;
 /**
  * 租户业务对象 sys_tenant
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 
 @Data

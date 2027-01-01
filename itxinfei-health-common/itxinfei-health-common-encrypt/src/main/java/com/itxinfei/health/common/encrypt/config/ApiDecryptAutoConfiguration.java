@@ -13,7 +13,7 @@ import org.springframework.context.annotation.Bean;
 /**
  * api 解密自动配置
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 @AutoConfiguration
 @EnableConfigurationProperties(ApiDecryptProperties.class)

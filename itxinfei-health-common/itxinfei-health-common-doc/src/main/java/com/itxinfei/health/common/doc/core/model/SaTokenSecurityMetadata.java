@@ -12,7 +12,7 @@ import java.util.stream.Collectors;
 /**
  * 存储权限框架注解解析后的权限和角色信息
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 @Data
 @JsonInclude(Include.NON_EMPTY)

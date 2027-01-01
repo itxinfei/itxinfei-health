@@ -9,7 +9,7 @@ import lombok.EqualsAndHashCode;
 /**
  * 岗位表 sys_post
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 
 @Data

@@ -10,7 +10,7 @@ import lombok.AllArgsConstructor;
 /**
  * 用户名翻译实现
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 @AllArgsConstructor
 @TranslationType(type = TransConstant.USER_ID_TO_NAME)

@@ -7,7 +7,7 @@ import lombok.EqualsAndHashCode;
 /**
  * 三方登录对象
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 
 @Data

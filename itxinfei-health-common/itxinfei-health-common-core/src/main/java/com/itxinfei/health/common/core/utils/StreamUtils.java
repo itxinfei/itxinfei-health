@@ -14,7 +14,7 @@ import java.util.stream.Collectors;
 /**
  * stream 流工具类
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 @NoArgsConstructor(access = AccessLevel.PRIVATE)
 public class StreamUtils {

@@ -10,7 +10,7 @@ import java.util.function.Function;
 /**
  * 脱敏策略
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @version 3.6.0
  */
 @AllArgsConstructor

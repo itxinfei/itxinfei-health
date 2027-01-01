@@ -7,7 +7,7 @@ import com.itxinfei.health.health.appointment.domain.HealthCheckitemExt;
 /**
  * 检查项元数据扩展 数据层（08 §2.2）
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 public interface HealthCheckitemExtMapper extends BaseMapperPlus<HealthCheckitemExt, HealthCheckitemExt> {
 

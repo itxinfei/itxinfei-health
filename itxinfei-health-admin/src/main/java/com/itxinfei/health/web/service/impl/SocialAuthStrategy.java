@@ -36,7 +36,7 @@ import java.util.Optional;
 /**
  * 第三方授权策略
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 @Slf4j
 @Service("social" + IAuthStrategy.BASE_NAME)

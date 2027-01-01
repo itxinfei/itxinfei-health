@@ -14,7 +14,7 @@ import java.io.Serial;
 /**
  * 量表阈值配置 t_health_scale_config（09 §2.6，18 A13）
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 @Data
 @EqualsAndHashCode(callSuper = true)

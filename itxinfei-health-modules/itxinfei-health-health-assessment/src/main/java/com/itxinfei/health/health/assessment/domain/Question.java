@@ -14,7 +14,7 @@ import java.io.Serial;
 /**
  * 问卷题目 t_health_question（09 §2.2；标准量表题干禁止改写，18 A14/A16）
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 @Data
 @EqualsAndHashCode(callSuper = true)

@@ -12,7 +12,7 @@ import java.io.Serializable;
 /**
  * 检查组 t_checkgroup（原库冻结表，禁止增删列）
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 @Data
 @TableName("t_checkgroup")

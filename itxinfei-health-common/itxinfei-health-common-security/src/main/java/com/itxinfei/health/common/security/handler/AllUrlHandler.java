@@ -14,7 +14,7 @@ import java.util.regex.Pattern;
 /**
  * 获取所有Url配置
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 @Data
 public class AllUrlHandler implements InitializingBean {

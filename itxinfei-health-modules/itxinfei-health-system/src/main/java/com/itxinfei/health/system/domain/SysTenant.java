@@ -13,7 +13,7 @@ import java.util.Date;
 /**
  * 租户对象 sys_tenant
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 @Data
 @EqualsAndHashCode(callSuper = true)

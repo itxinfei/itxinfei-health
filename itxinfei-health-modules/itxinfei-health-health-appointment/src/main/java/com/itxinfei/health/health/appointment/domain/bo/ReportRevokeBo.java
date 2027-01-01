@@ -9,7 +9,7 @@ import java.io.Serializable;
 /**
  * 总检撤销入参（07 §3.2 PUT /health/reports/{id}/revoke，18 C9）
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 @Data
 public class ReportRevokeBo implements Serializable {

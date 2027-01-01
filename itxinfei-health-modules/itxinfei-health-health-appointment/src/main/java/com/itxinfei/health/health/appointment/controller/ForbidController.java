@@ -30,7 +30,7 @@ import java.util.List;
 /**
  * 禁忌规则（08 §4.5：/health/forbids CRUD + /health/forbid-check 试算）
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 @Validated
 @RequiredArgsConstructor

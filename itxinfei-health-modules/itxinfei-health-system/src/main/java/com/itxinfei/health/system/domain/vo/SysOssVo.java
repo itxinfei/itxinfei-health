@@ -13,7 +13,7 @@ import java.util.Date;
 /**
  * OSS对象存储视图对象 sys_oss
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 @Data
 @AutoMapper(target = SysOss.class)

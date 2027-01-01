@@ -9,7 +9,7 @@ import java.util.List;
 /**
  * 套餐-检查组关联 数据层
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 public interface SetmealCheckgroupMapper extends BaseMapperPlus<SetmealCheckgroup, SetmealCheckgroup> {
 

@@ -12,7 +12,7 @@ import java.time.LocalDate;
  *
  * <p>名额增减一律走条件更新（08 §12 禁止先查后改，防超卖）。
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 public interface OrdersettingMapper extends BaseMapperPlus<Ordersetting, Ordersetting> {
 

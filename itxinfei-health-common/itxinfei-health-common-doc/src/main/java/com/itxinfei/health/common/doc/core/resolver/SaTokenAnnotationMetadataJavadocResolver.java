@@ -15,8 +15,8 @@ import java.util.function.Supplier;
 /**
  * 基于JavaDoc的SaToken权限解析器
  *
- * @author itxinfei
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
+ * @author itxinfei（心飞为你飞）
  */
 @SuppressWarnings("unchecked")
 @Slf4j

@@ -10,7 +10,7 @@ import com.itxinfei.health.common.sse.dto.SseMessageDto;
 /**
  * SSE工具类
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 @Slf4j
 @NoArgsConstructor(access = AccessLevel.PRIVATE)

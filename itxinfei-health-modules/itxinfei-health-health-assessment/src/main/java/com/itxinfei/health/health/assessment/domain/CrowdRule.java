@@ -15,7 +15,7 @@ import java.math.BigDecimal;
 /**
  * 人群规则条件 t_health_crowd_rule（09 §2.12）
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 @Data
 @EqualsAndHashCode(callSuper = true)

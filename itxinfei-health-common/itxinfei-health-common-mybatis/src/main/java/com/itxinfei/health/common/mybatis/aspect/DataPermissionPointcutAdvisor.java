@@ -7,7 +7,7 @@ import org.springframework.aop.support.AbstractPointcutAdvisor;
 /**
  * 数据权限注解切面定义
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 @SuppressWarnings("all")
 public class DataPermissionPointcutAdvisor extends AbstractPointcutAdvisor {

@@ -17,7 +17,7 @@ import java.util.List;
 /**
  * sa-token 权限管理实现类
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 public class SaPermissionImpl implements StpInterface {
 

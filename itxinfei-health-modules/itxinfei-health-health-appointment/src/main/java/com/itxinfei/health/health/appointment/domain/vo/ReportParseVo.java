@@ -10,7 +10,7 @@ import java.util.List;
 /**
  * 结果文件解析响应（07 §4；逐行容错，异常行返回明细 9001）
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 @Data
 public class ReportParseVo implements Serializable {

@@ -13,7 +13,7 @@ import java.util.function.Function;
 /**
  * 翻译接口 (实现类需标注 {@link TranslationType} 注解标明翻译类型)
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 public interface TranslationInterface<T> {
 

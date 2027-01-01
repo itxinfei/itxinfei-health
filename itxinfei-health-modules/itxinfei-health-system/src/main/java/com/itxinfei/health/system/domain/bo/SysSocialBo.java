@@ -14,7 +14,7 @@ import com.itxinfei.health.system.domain.SysSocial;
 /**
  * 社会化关系业务对象 sys_social
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 @Data
 @NoArgsConstructor

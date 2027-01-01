@@ -26,7 +26,7 @@ import java.util.List;
 /**
  * 数据字典信息
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 @Validated
 @RequiredArgsConstructor

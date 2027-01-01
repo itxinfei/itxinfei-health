@@ -18,7 +18,7 @@ import java.util.stream.Stream;
 /**
  * 扩展 hutool TreeUtil 封装系统树构建
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 @NoArgsConstructor(access = AccessLevel.PRIVATE)
 public class TreeBuildUtils extends TreeUtil {

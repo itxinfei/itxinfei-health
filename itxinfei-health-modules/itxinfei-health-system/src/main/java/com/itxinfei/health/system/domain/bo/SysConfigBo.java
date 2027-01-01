@@ -11,7 +11,7 @@ import com.itxinfei.health.system.domain.SysConfig;
 /**
  * 参数配置业务对象 sys_config
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 
 @Data

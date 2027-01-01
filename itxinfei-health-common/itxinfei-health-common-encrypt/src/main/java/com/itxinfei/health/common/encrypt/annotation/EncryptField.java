@@ -8,7 +8,7 @@ import java.lang.annotation.*;
 /**
  * 字段加密注解
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 @Documented
 @Inherited

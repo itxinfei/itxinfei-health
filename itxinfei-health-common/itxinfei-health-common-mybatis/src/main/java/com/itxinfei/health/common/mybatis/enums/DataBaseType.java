@@ -7,7 +7,7 @@ import com.itxinfei.health.common.core.utils.StringUtils;
 /**
  * 数据库类型
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 @Getter
 @AllArgsConstructor

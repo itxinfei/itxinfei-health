@@ -17,7 +17,7 @@ import java.util.List;
 /**
  * 业务表 gen_table
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 
 @Data

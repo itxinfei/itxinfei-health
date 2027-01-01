@@ -15,7 +15,7 @@ import java.util.Date;
 /**
  * 用户对象导出VO
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 
 @Data

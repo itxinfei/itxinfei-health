@@ -18,7 +18,7 @@ import java.util.List;
 /**
  * 分页查询实体类
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 @Data
 public class PageQuery implements Serializable {

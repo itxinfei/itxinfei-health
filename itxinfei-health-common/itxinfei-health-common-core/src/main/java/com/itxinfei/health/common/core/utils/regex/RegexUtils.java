@@ -7,7 +7,7 @@ import com.itxinfei.health.common.core.constant.RegexConstants;
 /**
  * 正则相关工具类
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 public final class RegexUtils extends ReUtil {
 

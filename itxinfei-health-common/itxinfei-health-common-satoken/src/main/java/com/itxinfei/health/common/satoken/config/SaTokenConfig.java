@@ -15,7 +15,7 @@ import org.springframework.context.annotation.PropertySource;
 /**
  * sa-token 配置
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 @AutoConfiguration
 @PropertySource(value = "classpath:common-satoken.yml", factory = YmlPropertySourceFactory.class)

@@ -10,7 +10,7 @@ import java.io.Serializable;
 /**
  * 订单状态迁移入参（08 §4.5：仅允许 §3.2 合法边）
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 @Data
 public class OrderFlowBo implements Serializable {

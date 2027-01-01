@@ -15,7 +15,7 @@ import com.itxinfei.health.system.domain.SysUser;
 /**
  * 用户信息业务对象 sys_user
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 
 @Data

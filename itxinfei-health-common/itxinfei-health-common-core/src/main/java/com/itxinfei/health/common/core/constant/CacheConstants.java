@@ -3,7 +3,7 @@ package com.itxinfei.health.common.core.constant;
 /**
  * 缓存的key 常量
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 public interface CacheConstants {
 

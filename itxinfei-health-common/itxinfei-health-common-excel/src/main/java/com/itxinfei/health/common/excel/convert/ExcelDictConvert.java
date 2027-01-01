@@ -21,7 +21,7 @@ import java.lang.reflect.Field;
 /**
  * 字典格式化转换处理
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 @Slf4j
 public class ExcelDictConvert implements Converter<Object> {

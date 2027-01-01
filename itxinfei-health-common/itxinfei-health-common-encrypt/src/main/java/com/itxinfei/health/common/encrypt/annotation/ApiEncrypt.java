@@ -5,7 +5,7 @@ import java.lang.annotation.*;
 /**
  * 强制加密注解
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 @Documented
 @Target({ElementType.METHOD})

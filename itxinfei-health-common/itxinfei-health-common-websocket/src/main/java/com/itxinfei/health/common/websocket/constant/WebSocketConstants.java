@@ -3,7 +3,7 @@ package com.itxinfei.health.common.websocket.constant;
 /**
  * websocket的常量配置
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 public interface WebSocketConstants {
 

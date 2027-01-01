@@ -9,7 +9,7 @@ import java.io.Serializable;
 /**
  * 归档附属资料入参（07 §3.2 POST /health/reports/{id}/archives、§2.10）
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 @Data
 public class ArchiveBo implements Serializable {

@@ -15,7 +15,7 @@ import java.time.LocalDateTime;
 /**
  * 科室小结 t_health_dept_summary（07 §2.8）
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 @Data
 @EqualsAndHashCode(callSuper = true)

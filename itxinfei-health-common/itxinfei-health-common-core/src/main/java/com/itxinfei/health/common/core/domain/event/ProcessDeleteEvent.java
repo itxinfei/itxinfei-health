@@ -8,7 +8,7 @@ import java.io.Serializable;
 /**
  * 删除流程监听
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 @Data
 public class ProcessDeleteEvent implements Serializable {

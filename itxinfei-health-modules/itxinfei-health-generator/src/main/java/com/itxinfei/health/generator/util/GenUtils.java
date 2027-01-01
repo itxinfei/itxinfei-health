@@ -14,7 +14,7 @@ import java.util.Arrays;
 /**
  * 代码生成器 工具类
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 @NoArgsConstructor(access = AccessLevel.PRIVATE)
 public class GenUtils {

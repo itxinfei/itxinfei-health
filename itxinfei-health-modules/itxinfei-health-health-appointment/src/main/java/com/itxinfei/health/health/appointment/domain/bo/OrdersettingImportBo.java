@@ -9,7 +9,7 @@ import java.io.Serializable;
 /**
  * 预约名额 Excel 导入行（08 §4.4：[日期, 可预约人数]）
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 @Data
 public class OrdersettingImportBo implements Serializable {

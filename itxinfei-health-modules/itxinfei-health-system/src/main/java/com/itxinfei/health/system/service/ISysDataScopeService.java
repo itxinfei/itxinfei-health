@@ -3,7 +3,7 @@ package com.itxinfei.health.system.service;
 /**
  * 通用 数据权限 服务
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 public interface ISysDataScopeService {
 

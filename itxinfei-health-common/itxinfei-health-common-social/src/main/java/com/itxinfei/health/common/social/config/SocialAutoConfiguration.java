@@ -9,7 +9,7 @@ import org.springframework.context.annotation.Bean;
 
 /**
  * Social 配置属性
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 @AutoConfiguration
 @EnableConfigurationProperties(SocialProperties.class)

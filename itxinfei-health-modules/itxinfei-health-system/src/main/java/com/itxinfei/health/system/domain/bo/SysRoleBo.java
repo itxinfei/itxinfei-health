@@ -14,7 +14,7 @@ import com.itxinfei.health.system.domain.SysRole;
 /**
  * 角色信息业务对象 sys_role
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 
 @Data

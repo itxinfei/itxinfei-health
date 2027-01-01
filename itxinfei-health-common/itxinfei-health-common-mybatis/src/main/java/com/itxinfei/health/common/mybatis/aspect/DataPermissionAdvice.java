@@ -12,7 +12,7 @@ import java.lang.reflect.Proxy;
 /**
  * 数据权限注解Advice
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 @Slf4j
 public class DataPermissionAdvice implements MethodInterceptor {

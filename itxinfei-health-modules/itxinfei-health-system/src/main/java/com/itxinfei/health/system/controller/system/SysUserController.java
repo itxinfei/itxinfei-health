@@ -43,7 +43,7 @@ import java.util.List;
 /**
  * 用户信息
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 @Validated
 @RequiredArgsConstructor

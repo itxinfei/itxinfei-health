@@ -7,7 +7,7 @@ import com.itxinfei.health.generator.domain.GenTableColumn;
 /**
  * 业务字段 数据层
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 @InterceptorIgnore(dataPermission = "true", tenantLine = "true")
 public interface GenTableColumnMapper extends BaseMapperPlus<GenTableColumn, GenTableColumn> {

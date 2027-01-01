@@ -5,7 +5,7 @@ import java.lang.annotation.*;
 /**
  * 数据权限组注解，用于标记数据权限配置数组
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @version 3.5.0
  */
 @Target({ElementType.METHOD, ElementType.TYPE})

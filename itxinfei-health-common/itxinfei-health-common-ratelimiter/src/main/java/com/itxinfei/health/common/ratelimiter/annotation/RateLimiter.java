@@ -7,7 +7,7 @@ import java.lang.annotation.*;
 /**
  * 限流注解
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 @Target(ElementType.METHOD)
 @Retention(RetentionPolicy.RUNTIME)

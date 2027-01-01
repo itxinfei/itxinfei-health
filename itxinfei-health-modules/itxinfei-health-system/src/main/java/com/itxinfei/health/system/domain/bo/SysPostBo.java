@@ -12,7 +12,7 @@ import com.itxinfei.health.system.domain.SysPost;
 /**
  * 岗位信息业务对象 sys_post
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 
 @Data

@@ -10,7 +10,7 @@ import com.itxinfei.health.web.domain.vo.LoginVo;
 /**
  * 授权策略
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 public interface IAuthStrategy {
 

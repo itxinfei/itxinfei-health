@@ -9,7 +9,7 @@ import java.util.List;
 /**
  * 单题作答（09 §6.3）
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 @Data
 public class AnswerItemBo implements Serializable {
