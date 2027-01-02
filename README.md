@@ -1,3 +1,5 @@
+> 说明：本文含内网环境地址，仅作演示 / 联调参考。
+
 <p align="center">
   <img src="docs/brand/banner.png" alt="心飞健康 · ITXINFEI HEALTH" width="100%">
 </p>
